@@ -16,6 +16,26 @@ M={ 'cellwallA':('PlasterDado_A',4,{}),'cellwallB':('PlasterDado_B',4,{}),'hallw
  'glass':(None,1,dict(glass=1)),'water':(None,1,dict(water=1)),'ice':(None,1,dict(ice=1)),
  'bulb':(None,1,dict(emit=(1.0,.62,.28),e=55)),'bulboff':(None,1,dict(glass=1)),'tube':(None,1,dict(emit=(.80,.95,1.0),e=14)),'tubedim':(None,1,dict(emit=(.85,.8,.6),e=1.2)),'ember':(None,1,dict(emit=(1,.22,.04),e=9)),'red_led':(None,1,dict(emit=(1,.05,.02),e=6)),
  'sootdecal':(None,1,dict(soot=1)),'black':(None,1,dict(flat=(.012,.011,.010),r=.6)),'food':(None,1,dict(flat=(.23,.15,.07),r=.35)),'cabbage':(None,1,dict(flat=(.16,.22,.07),r=.5)),'signs':(None,1,dict(atlas='T_SignsAtlas_BaseColor.jpg')),'paint_dark':(None,1,dict(dec=(.025,.025,.03))),'paint_white':(None,1,dict(dec=(.55,.53,.46))),'paint_red':(None,1,dict(dec=(.22,.03,.02))),'scratch':(None,1,dict(dec=(.05,.045,.035))),'white':(None,1,dict(flat=(.62,.6,.54),r=.6)),'blood':(None,1,dict(stain=1))}
+# ---- QA pass 1 : materials rebuilt from the TOS packs. '@dado' = plaster above, paint below one constant line; '@panel' = single wall bay overlay; '@mask' = placed wear mark
+def DD(a,b,**k): return ('@dado',2,dict(a=a,b=b,**k))
+M.update({'wingwall':DD('A01_Chalk','B05_Celadon'),'wall_A1':DD('A01_Chalk','B05_Celadon'),'wall_A2':DD('A04_Winter','B03_GreyBlue'),'wall_A3':DD('A02_Oat','B01_River'),'wall_A4':DD('A05_Putty','B02_Willow'),'wall_A5':DD('A07_Marl','B07_Silt'),
+ 'hallwall':DD('A03_Smoke','B06_Lead'),'adminwall':DD('A01_Chalk','B05_Celadon'),'w_kit':DD('A03_Smoke','B07_Silt'),'w_guard':DD('A05_Putty','B05_Celadon'),'w_property':DD('A05_Putty','B07_Silt'),'w_search':DD('A03_Smoke','B06_Lead'),'w_intake':DD('A01_Chalk','B05_Celadon'),
+ 'w_armoury':DD('C08_Render','B06_Lead'),'w_interr':DD('A08_Dust','B06_Lead'),'w_holding':DD('A08_Dust','B07_Silt'),'w_exam':DD('A04_Winter','B08_ChalkGreen'),'w_changing':DD('C04_LimeBlock','B07_Silt'),'w_visit':DD('A04_Winter','B05_Celadon'),'w_waiting':DD('A05_Putty','B02_Willow'),'w_reg':DD('A01_Chalk','B05_Celadon'),
+ 'block':DD('C04_LimeBlock','C04_LimeBlock',tint=(.50,.60,.52)),'blockraw':('C03_CementBlock',2,dict(two=1)),'blockdry':('C04_LimeBlock',2,dict(two=1)),'clinker':('C07_CoalBrick',2,{}),'brick':('C06_KilnBrown',2,{}),'render':('C08_Render',2,dict(gain=1.15)),
+ 'extconc':('C01_Cast',2,dict(two=1,runoff=1)),'extform':('C02_Formwork',2,dict(two=1,runoff=1)),'extrender':('C08_Render',2,dict(two=1,runoff=1)),'conc':('C01_Cast',2,{}),'patch':('C08_Render',2,dict(gain=1.3)),
+ 'ceiling':('A03_Smoke',2,dict(two=1,gain=.85)),'floor':('D01_WornCement',2,dict(two=1,gain=1.05)),'floordry':('D03_StoneDust',2,dict(two=1)),'floordark':('D02_OldScreed',2,dict(two=1,gain=1.1)),'flooragg':('D04_Aggregate',2,dict(two=1)),
+ 'tilewall':('D06_Glaze',2,{}),'floortile':('D05_DrainTile',2,{}),'floorserv':('D08_ServiceTile',2,{}),'floorstaff':('D07_StaffTile',2,{}),
+ 'doorblue':('E01_BlueDoor',1,dict(gain=1.35)),'green':('E02_OliveLocker',1,dict(gain=1.15)),'grey':('E03_UtilityGrey',1,{}),'pipe':('E04_GreenPipe',1,{}),'boilerskin':('E08_Boiler',1,{}),
+ 'cardwood':('F05_CardTable',1.2,dict(var=.1)),'deskwood':('F04_Desk',1.2,dict(var=.12)),'pallet':('F06_Pallet',1.2,dict(var=.2)),
+ 'burlap':('G02_Sacking',.5,{}),'wool':('G03_Blanket',.5,dict(gain=1.3)),'canvas':('G04_Canvas',.5,{}),'linen':('G05_Sheet',.5,{}),'cotton':('G06_Uniform',.5,dict(var=.2)),'cottonpale':('G07_Cotton',.5,dict(var=.2)),
+ 'snow':('H01_Powder',2,dict(two=1,sss=.15)),'snowpack':('H02_PackedSnow',2,dict(two=1)),'mud':('H05_IcyMud',2,dict(two=1,floor2=.55,gain=1.35)),'dig':('H06_DigSite',2,dict(two=1,gain=1.15)),'coaldust':('H07_CoalDust',2,dict(two=1)),'gravel':('H08_Gravel',2,dict(two=1)),'food':(None,1,dict(flat=(.23,.15,.07),r=.35)),'charcoal':(None,1,dict(dec=(.012,.012,.012))),'skin':(None,1,dict(flat=(.42,.42,.44),r=.8)),'skin2':(None,1,dict(flat=(.16,.22,.18),r=.8))})
+M['K07s']=('@mask',1,dict(f='T_K07a_HeatSoot_Mask.png',col=(.03,.026,.022),r=.95,g=.38)); M['yard']=('H02_PackedSnow',2,dict(two=1,over='H05_IcyMud',gain=1.05)); M['rustpaint']=('E05_Steel',1,dict(two=1,over='E07_Oxide',tint=(.50,.17,.12),gain=.95)); M['inlay']=('D03_StoneDust',2,dict(tint=(.52,.44,.30))); M['inlayred']=('D03_StoneDust',2,dict(tint=(.40,.22,.19)))
+KM={'K01':('SaltBloom',(.66,.64,.58),.9,.8),'K02':('PipeRun',(.11,.075,.045),.75,.6),'K03':('PlasterLoss',(.30,.27,.22),.95,.95),'K04':('TrowelPatch',(.50,.48,.43),.92,.9),'K05':('HandPolish',(.20,.17,.13),.32,.38),'K06':('ShoeArc',(.035,.03,.028),.7,.6),'K07':('HeatSoot',(.018,.015,.013),.95,.85),'K08':('DripTrail',(.13,.12,.10),.45,.55),
+ 'K09':('FloorDamp',(.045,.042,.038),.07,.72),'K10':('WheelScuff',(.05,.045,.04),.7,.55),'K11':('BowlRing',(.06,.05,.04),.5,.5),'K12':('MudSpatter',(.085,.06,.04),.6,.85),'K13':('RustBleed',(.20,.075,.025),.85,.75),'K14':('FootWear',(.40,.385,.35),.6,.28),'K15':('MineralLine',(.62,.60,.53),.85,.75),'K16':('DryIsland',(.42,.40,.36),.95,.35)}
+for k_,(n_,c_,r_,g_) in KM.items():
+    for v_ in 'abc': M[k_+v_]=('@mask',1,dict(f=f'T_{k_}{v_}_{n_}_Mask.png',col=c_,r=r_,g=g_))
+M['K04n']=('@mask',1,dict(f='T_K04b_TrowelPatch_Mask.png',col=(.55,.56,.50),r=.9,g=.8)); M['K09m']=('@mask',1,dict(f='T_K09c_FloorDamp_Mask.png',col=(.10,.085,.065),r=.3,g=.6))
+for n_ in('W01_IntakeWhite','W02_IntakeRecoat','W03_IntakeWindow','W04_IntakeScuffs','W05_ColdReturn','W06_ColdJoint','W07_ColdBloom','W08_ColdInfill','W09_A107Quiet','W10_A107Bed','W11_A107Hatch','W12_A107Vent','W13_PatchCrew','W14_PipeSwap','W15_NoticeGhost','W16_BenchScrape','W17_DampBase','W18_BlockedDrain','W19_TrolleyWear','W20_Workshop','W21_VisitCalm','W22_DutyLime','W23_WardWash','W24_PostSmoke'): M[n_[:3]]=('@panel',3,dict(w=n_))
 def img(f,nc):
     k=os.path.basename(f)
     i=bpy.data.images.get(k) or bpy.data.images.load(f,check_existing=True)
@@ -43,7 +63,33 @@ def material(n):
             if hasattr(v,'node'): L.new(v,s)
             else: s.default_value=v
         return q.outputs[2]
+    if '@' in n:   # wall bay laid over a given wall: same plaster and paint underneath, only the bay's own history on top
+        k_,w_=n.split('@'); M[n]=('@panel',3,dict(M[k_][2],**{q:M[w_][2][q] for q in('a','b','tint') if q in M[w_][2]}))
     T,scale,o=M[n]; I=b.inputs
+    if T and T[0]=='@':
+        uv=nd('ShaderNodeUVMap',-1800,0).outputs[0]; ti=lambda f,nc,v,x,y,ext=None:(lambda q:(setattr(q,'image',img(TEX+f,nc)),ext and setattr(q,'extension',ext),L.new(v,q.inputs[0]),q.outputs[0])[-1])(nd('ShaderNodeTexImage',x,y))
+        if T=='@mask':
+            a=math_('MULTIPLY',ti(o['f'],1,uv,-300,0,'CLIP'),o['g'],50,0); I['Base Color'].default_value=(*o['col'],1); I['Roughness'].default_value=o['r']; L.new(a,I['Alpha']); return m
+        geo=nd('ShaderNodeNewGeometry',-1800,-900).outputs['Position']; oi=nd('ShaderNodeObjectInfo',-2100,300).outputs['Random']
+        def nz(s,d,x,y): q=nd('ShaderNodeTexNoise',x,y); q.inputs['Scale'].default_value=s; q.inputs['Detail'].default_value=d; L.new(geo,q.inputs['Vector']); return q.outputs[0]
+        def sm(v,lo,hi,x,y): q=nd('ShaderNodeMapRange',x,y,interpolation_type='SMOOTHSTEP'); L.new(v,q.inputs[0]); q.inputs[1].default_value=lo; q.inputs[2].default_value=hi; return q.outputs[0]
+        sx=nd('ShaderNodeSeparateXYZ',-1600,-300); L.new(uv,sx.inputs[0]); nn=nd('ShaderNodeNormalMap',250,-300); zz=nd('ShaderNodeSeparateXYZ',-1600,-900); L.new(geo,zz.inputs[0])
+        if T=='@panel':
+            uv0=uv; o=dict(dict(a='A02_Oat',b='B01_River'),**o); up=nd('ShaderNodeVectorMath',-1700,200,operation='SCALE'); up.inputs['Scale'].default_value=1.5; L.new(uv0,up.inputs[0]); uv=up.outputs[0]; L.new(uv,sx.inputs[0]); scale=2
+        if 1:
+            cb=nd('ShaderNodeCombineXYZ',-1700,500); L.new(oi,cb.inputs[0]); ad=nd('ShaderNodeVectorMath',-1500,400,operation='ADD'); L.new(uv,ad.inputs[0]); L.new(cb.outputs[0],ad.inputs[1]); v=ad.outputs[0]
+            A,B=[[ti(f'T_{q}_{c}.jpg',nc,v,-1200,yy-i*280) for i,(c,nc) in enumerate((('BaseColor',0),('Roughness',1),('Normal',1),('AO',1)))] for q,yy in((o['a'],900),(o['b'],-300))]
+            if o.get('tint'): B[0]=mix(1.,B[0],(*o['tint'],1),-900,-300,'MULTIPLY')
+            wob=math_('MULTIPLY',math_('SUBTRACT',nz(7.,4,-1400,-1100),.5,-1200,-1100),.010,-1000,-1100); ln=o.get('ln',1.17)/scale; low=sm(math_('ADD',sx.outputs[1],wob,-800,-900),ln+.0012,ln-.0012,-600,-900)
+            c,r,nm,a=[mix(low,p,q,-500,600-i*250) for i,(p,q) in enumerate(zip(A,B))]
+            # rare wear, driven by world position so it never lands on the same place twice
+            wn=nz(.55,4,-1400,-1400); fl=math_('MULTIPLY',sm(nz(6.5,6,-1400,-1600),.665,.672,-1100,-1600),sm(wn,.56,.62,-1100,-1400),-900,-1500); c=mix(math_('MULTIPLY',fl,.85),c,(.36,.33,.28,1),-250,600)
+            dirt=math_('MULTIPLY',sm(math_('ADD',zz.outputs[2],math_('MULTIPLY',nz(2.2,5,-1400,-1900),-.42,-1200,-1900),-1000,-1900),.16,-.16,-800,-1900),.62,-600,-1900); c=mix(dirt,c,(.10,.085,.065,1),-50,600)
+            c=mix(math_('MULTIPLY',sm(nz(.35,3,-1400,-2200),.46,.74,-1200,-2200),.26,-1000,-2200),c,(.30,.26,.20,1),100,600,'MULTIPLY'); c=mix(.6,c,a,250,600,'MULTIPLY')
+        if T=='@panel':
+            w=o['w']; q=nd('ShaderNodeVectorMath',300,900,operation='SCALE'); q.inputs['Scale'].default_value=2.; L.new(ti(f'T_{w}_Ratio.jpg',1,uv0,0,900,'EXTEND'),q.inputs[0]); c=mix(1.,c,q.outputs[0],420,600,'MULTIPLY'); r=mix(.5,r,ti(f'T_{w}_Roughness.jpg',1,uv0,0,600,'EXTEND'),300,300); nm=mix(.5,nm,ti(f'T_{w}_Normal.jpg',1,uv0,0,300,'EXTEND'),300,0)
+            e2=nd('ShaderNodeUVMap',-900,-600); e2.uv_map='Edge'; ex=nd('ShaderNodeSeparateXYZ',-700,-600); L.new(e2.outputs[0],ex.inputs[0]); u=ex.outputs[0]; al=math_('MULTIPLY',sm(u,.0,.10,-500,-600),sm(u,1.,.90,-500,-800),-300,-600); L.new(al,I['Alpha'])
+        L.new(c,I['Base Color']); L.new(r,I['Roughness']); L.new(nm,nn.inputs['Color']); L.new(nn.outputs[0],I['Normal']); return m
     if T is None:
         if 'emit' in o: I['Base Color'].default_value=(*o['emit'],1); I['Emission Color'].default_value=(*o['emit'],1); I['Emission Strength'].default_value=o['e']; I['Roughness'].default_value=.3
         elif 'glass' in o: I['Base Color'].default_value=(.8,.84,.82,1); I['Transmission Weight'].default_value=1; I['Roughness'].default_value=.12; I['IOR'].default_value=1.45
@@ -69,13 +115,20 @@ def material(n):
         q=nd('ShaderNodeTexNoise',x,y); q.inputs['Scale'].default_value=s; q.inputs['Detail'].default_value=d; q.inputs['Roughness'].default_value=rough; L.new(pos,q.inputs['Vector']); return q.outputs[0]
     def ramp(v,lo,hi,x,y): 
         q=nd('ShaderNodeMapRange',x,y,interpolation_type='SMOOTHSTEP'); L.new(v,q.inputs[0]); q.inputs[1].default_value=lo; q.inputs[2].default_value=hi; return q.outputs[0]
-    if (fl and n!='floortile') or n in('snow','extconc','conc'):  # second rotated sample hides tiling on large surfaces
-        mp=nd('ShaderNodeMapping',-1330,900); mp.inputs['Rotation'].default_value=(0,0,.0 if n=='extconc' else 1.1); mp.inputs['Scale'].default_value=(.73,1 if n=='extconc' else .73,1); mp.inputs['Location'].default_value=(.37,0 if n=='extconc' else .21,0); L.new(vec,mp.inputs[0]); v2=mp.outputs[0]
+    ro=o.get('runoff')
+    if o.get('two'):  # second rotated sample hides tiling on large surfaces
+        mp=nd('ShaderNodeMapping',-1330,900); mp.inputs['Rotation'].default_value=(0,0,.0 if ro or 'block' in n else 1.1); mp.inputs['Scale'].default_value=(.73 if 'block' not in n else 1,1 if ro or 'block' in n else .73,1); mp.inputs['Location'].default_value=(.37,.21 if not ro else .5,0); L.new(vec,mp.inputs[0]); v2=mp.outputs[0]
         k=ramp(noise(.45,3,-1150,-1000),.44,.56,-950,-1000); c=mix(k,c,tx('BaseColor',0,1200,v2),-800,900); r=mix(k,r,tx('Roughness',1,1500,v2),-800,1100); nm=mix(k,nm,tx('Normal',1,1800,v2),-800,1300)
+    if 'over' in o:   # trodden ground: frozen mud shows through packed snow where people and wheels go, and in hollows
+        T0=T; T=o['over']; ht=nd('ShaderNodeTexImage',-1150,-2500); ht.image=img(TEX+f'T_{T}_Height.png',1); L.new(vec,ht.inputs[0]); kk=math_('ADD',noise(.33,6,-1150,-2300,.62),math_('MULTIPLY',ht.outputs[0],.16,-950,-2500),-850,-2300); kk=ramp(kk,.545,.66,-700,-2300)
+        c=mix(kk,c,tx('BaseColor',0,2100),-720,900); r=mix(kk,r,tx('Roughness',1,2400),-720,1100); nm=mix(kk,nm,tx('Normal',1,2700),-720,1300); T=T0
     c=mix(.75,c,a,-650,300,'MULTIPLY')
+    if 'tint' in o: c=mix(1.,c,(*o['tint'],1),-600,500,'MULTIPLY')
     # large scale grime and per-object tone
     g=ramp(noise(.8,4,-1150,-1250),.25,.8,-950,-1250); oi=nd('ShaderNodeObjectInfo',-950,-1450); v=o.get('var',.10)
     hs=nd('ShaderNodeHueSaturation',-420,300); L.new(c,hs.inputs['Color']); val=math_('MULTIPLY',g,.30,-700,-1250); val=math_('ADD',val,(.80-v/2)*o.get('gain',1),-560,-1250); q=math_('MULTIPLY',oi.outputs['Random'],v,-700,-1450); val=math_('ADD',val,q,-480,-1300); L.new(val,hs.inputs['Value']); hs.inputs['Saturation'].default_value=.92; c=hs.outputs[0]
+    if ro:   # soft vertical run-off, longest under copings, world driven
+        sw=nd('ShaderNodeMapping',-1330,-2100); sw.inputs['Scale'].default_value=(1.6,1.6,.09); L.new(pos,sw.inputs[0]); qn=nd('ShaderNodeTexNoise',-1150,-2100); qn.inputs['Scale'].default_value=1.; qn.inputs['Detail'].default_value=5; L.new(sw.outputs[0],qn.inputs['Vector']); c=mix(math_('MULTIPLY',ramp(qn.outputs[0],.50,.74,-950,-2100),.55,-750,-2100),c,(.30,.29,.27,1),-300,-300,'MULTIPLY')
     ns=nd('ShaderNodeNormalMap',200,-300); L.new(nm,ns.inputs['Color'])
     if fl:
         f=fl; h=nd('ShaderNodeTexImage',-1150,-600); h.image=img(TEX+f'T_{T}_Height.png',1); L.new(vec,h.inputs[0])
@@ -242,7 +295,7 @@ def light(p,kind='POINT',e=60,col=(1,.72,.42),r=.03,c=None,name='L',**k):
 def wall(mb,p0,p1,z0,z1,t,op=(),ml='hallwall',mr=None,disp=0,step=.45,ext=(0,0),uo=None,cap=True,jit=.005):
     """wall centred on p0->p1. left side gets ml, right side mr. op=[(s0,s1,zb,zt)] along the wall. disp=1 displaces faces with the height maps"""
     p0=Vector((*p0,0));p1=Vector((*p1,0)); d=(p1-p0); Ln=d.length; d/=Ln; nrm=Vector((-d.y,d.x,0)); mr=mr or ml; a0,a1=-ext[0],Ln+ext[1]
-    st=.03 if disp else step
+    st=.16 if disp else step
     def cuts(lo,hi,ks):
         ks=sorted({round(k,4) for k in ks if lo<k<hi}|{lo,hi}); o=[]
         for a,b in zip(ks,ks[1:]): n=max(1,math.ceil((b-a)/st-.01)); o+= [a+(b-a)*i/n for i in range(n)]
@@ -261,8 +314,7 @@ def wall(mb,p0,p1,z0,z1,t,op=(),ml='hallwall',mr=None,disp=0,step=.45,ext=(0,0),
     sides=[]
     for sg,mt in((1,ml),(-1,mr)):
         sc=M[mt][1]; U=(X*(-sg)/sc+u0+(.37 if sg<0 else 0)); W=Z/sc; off=t/2*sg
-        if disp and 'Dado' in (M[mt][0] or ''):
-            h=(hsample(M[mt][0],U,W)*.035-.030).clip(-.024,.004); off=off+sg*h
+        if disp: q=p0.x*3.1+p0.y*1.7+sg; off=off+.0012*np.sin(2.3*X+q)*np.sin(1.9*Z+q*2)+.0009*np.sin(5.1*X+1.3*Z+q*3)+.0005*np.sin(11*X-7*Z+q)
         A=base(off); sides.append(A); uv=np.stack([U,W],-1).reshape(-1,2).tolist()
         mb.raw(A,[f[::-1] if sg>0 else f for f in fl],mt,uv=uv)
     # reveals, ends and tops
@@ -275,7 +327,7 @@ def wall(mb,p0,p1,z0,z1,t,op=(),ml='hallwall',mr=None,disp=0,step=.45,ext=(0,0),
             for (q,w),nb,bd in(((a,b),K[j,i+1],j==0),((b,c),K[j+1,i+2],i==nx-2),((c,e),K[j+2,i+1],j==nz-2),((e,a),K[j+1,i],i==0)):
                 if not nb and (cap or not bd): F.append((q,q+n,w+n,w))
     if F: 
-        used=sorted({i for f in F for i in f}); mp={k:i for i,k in enumerate(used)}; mb.raw(V[used],[tuple(mp[i] for i in f)[::-1] for f in F],'conc' if ml in('extconc',) else ('patch' if 0 else ml if 'wall' not in ml else 'conc'))
+        used=sorted({i for f in F for i in f}); mp={k:i for i,k in enumerate(used)}; mb.raw(V[used],[tuple(mp[i] for i in f)[::-1] for f in F],'conc' if ml[:3]=='ext' or M[ml][0]=='@dado' else ml)
 def poly(mb,P,z,mat,up=True,step=0):
     """flat polygon with world-space uv (tessellated by blender)"""
     from mathutils.geometry import tessellate_polygon
@@ -303,3 +355,25 @@ def atlastext(m,t,hh,T=(0,0,0),r=(0,0,0),mat='paint_dark'):
     w=hh*160/220*.86; m.push(T,r)
     for i,c in enumerate(t): atlasquad(m,'d'+c,hh*160/220,((i-(len(t)-1)/2)*w,0,0),mat=mat)
     m.pop()
+
+def mark(key,w,h,floor=False):
+    """wear mark from the K masks: vertical sheet facing -Y, or flat on the floor"""
+    n=f'SM_Mark_{key}_{int(w*100)}x{int(h*100)}{"_F" if floor else ""}'; me=bpy.data.meshes.get(n)
+    if me: return me
+    m=MB(1); a,b=w/2,h/2; m.quad([(-a,-b,0),(a,-b,0),(a,b,0),(-a,b,0)] if floor else [(-a,0,-b),(a,0,-b),(a,0,b),(-a,0,b)],key); return m.mesh(n)
+def bayon(o,wall):
+    """tie a wall bay to the plaster and paint of the wall behind it"""
+    k=o.data.materials[0].name[2:]; return skin(o,{k:f'{k}@{wall}'})
+def panel(key,w,h=2.9,u0=0.):
+    """one finite wall bay, 3 x 3 m of artwork cropped to w x h, ends fade into the wall behind"""
+    n=f'SM_Bay_{key}_{int(w*100)}x{int(h*100)}'; me=bpy.data.meshes.get(n)
+    if me: return me
+    m=MB(1); k=max(2,int(w/.3)); m.grid(lambda u,v:((u-.5)*w,0,v*h),k,8,key,uv=lambda u,v,p:(u0+u*w/3,v*h/3)); me=m.mesh(n); e=me.uv_layers.new(name='Edge'); co=me.vertices
+    for l in me.loops: e.data[l.index].uv=(co[l.vertex_index].co.x/w+.5,0)
+    me.uv_layers.active_index=0; return me
+def skin(o,mp):
+    """material per wing without duplicating the mesh"""
+    for s_ in o.material_slots:
+        k=s_.material and s_.material.name[2:]
+        if k in mp: s_.link='OBJECT'; s_.material=material(mp[k])
+    return o

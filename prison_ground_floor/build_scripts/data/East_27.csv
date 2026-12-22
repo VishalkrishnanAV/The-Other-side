@@ -1,0 +1,28 @@
+Room,X_m,Y_m,Source_wall,Source_floor,Proposed_palette,Anchor
+kit,31.0,18.5,hallwall,floordry,A03 B07 F06,"Boots under one bench, empty peg"
+duty,39.0,18.5,adminwall,floordry,W22 F04 E02,"Ledger at occupied seat, paired pencil marks"
+staffwc,46.0,18.5,tilewall,floortile,D06 D05 K15,Dry basin rim and folded towel
+property,57.5,18.5,hallwall,floordry,A05 B07 G02,"One re-tied parcel, worn shelf fronts"
+search,66.5,18.5,adminwall,floordry,B06 D03 K14,"Clear table, standing patch"
+reception,88.5,18.5,adminwall,floordry,A06 B05 F04,One counter queue and half-used register
+intake,99.5,18.5,cellwallB,floor,W01 E03 K06,Grille shadow and scuffed threshold
+guard,33.5,6.5,adminwall,floordry,W22 F05 K11,"Cards at one end, coat on empty chair"
+armoury,44.5,6.5,hallwall,floordry,C08 E02 F06,"One worn issue counter, racks toward return"
+interrogation,58.5,6.5,cellwallB,floor,A08 B06 D02,"Quiet wall behind captive, cable to lamp"
+holding,67.5,6.5,cellwallB,floor,B07 D02 K05,Shoulder polish just above bench
+exam,89.0,6.5,tilewall,floortile,W23 D06 G05,"One fresh sheet, dry clear aisle"
+admission,100.0,6.5,adminwall,floordry,W02 F04 K14,Photo backdrop and floor mark
+kitchen,33.5,-6.5,tilewall,floortile,D06 D08 K07,Soot above heat and grease at hand level
+washup,44.5,-6.5,tilewall,floortile,D06 D05 K09,Stack of inverted bowls by drip line
+bath,58.5,-6.5,tilewall,floortile,D05 E04 K15,Hose sweep and mineral band
+changing,67.5,-6.5,block,floor,B07 E02 F02,Dry floor under bench and damp toes
+visiting,89.0,-6.5,adminwall,floordry,W21 F04 K05,"One open contact table, visible hand area"
+parcel,100.0,-6.5,adminwall,floordry,A06 B05 G02,Open string at inspection area
+dry,31.0,-18.5,block,floordry,C04 F06 G02,Empty pallet reveals dry rectangle
+cold,39.0,-18.5,tilewall,floortile,D06 E06 K02,Condensation at door seal only
+waste,46.0,-18.5,block,floor,C03 E03 K10,Wheel arc through threshold
+laundry,57.5,-18.5,tilewall,floortile,D08 G06 K08,Wet hem directly over drip line
+latrines,66.5,-18.5,tilewall,floortile,D05 D06 K15,Partition feet and drain halos
+waiting,88.5,-18.5,adminwall,floordry,W15 F02 K06,Heel arcs under one bench
+registration,99.5,-18.5,adminwall,floordry,A01 B05 F04,Back of queue and in-tray
+Round hall,77.0,0.0,ring,inlaid,C01 D04 K14,Traffic arcs through column ring

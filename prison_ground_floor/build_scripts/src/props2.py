@@ -1,11 +1,11 @@
 from props1 import *
 def padlock(m,p,mt='brass'):
     m.push(p); m.box((.046,.02,.042),(0,0,-.021),mt,b=.005); m.tube([(-.015,0,-.002),(-.015,0,.022),(-.008,0,.034),(.008,0,.034),(.015,0,.022),(.015,0,-.002)],.0042,'steel',8,3); m.box((.004,.002,.012),(0,-.011,-.026),'black',b=0); m.pop()
-@prop(4)
+@prop(5)
 def CellDoor(v):
     """riveted steel leaf .80 x 1.95, hinge at origin, corridor side faces -Y"""
-    m=MB(300+v); W,H,t=.80,1.95,.04; mt='doorsteel'; cx=W/2; o=(v*.23+.1,v*.31)
-    sx0,sx1,sz0,sz1=cx-.12,cx+.12,1.44,1.60; fx0,fx1,fz0,fz1=cx-.16,cx+.16,.86,.98   # inspection slot and food hatch
+    m=MB(300+v); W,H,t=.80,1.95,.04; mt='doorsteel' if v==4 else 'doorblue'; cx=W/2; o=(v*.23+.1,v*.31)   # v4 = hero A107
+    sx0,sx1,sz0,sz1=cx-.12,cx+.12,1.44,1.60; fx0,fx1,fz0,fz1=cx-.17,cx+.17,.84,.99   # inspection slot and food hatch
     def plate(x0,x1,z0,z1): 
         if x1-x0>1e-4 and z1-z0>1e-4: m.box((x1-x0,t,z1-z0),((x0+x1)/2,0,(z0+z1)/2),mt,b=0,off=(o[0]+(x0+x1)/4,o[1]+(z0+z1)/4))
     plate(0,W,.01,fz0); plate(0,fx0,fz0,fz1); plate(fx1,W,fz0,fz1); plate(0,W,fz1,sz0); plate(0,sx0,sz0,sz1); plate(sx1,W,sz0,sz1); plate(0,W,sz1,H)
@@ -18,28 +18,27 @@ def CellDoor(v):
         for x in(sx0-.02,sx1+.02): strap(x,sz0,x,sz1,.04,s=s,n=2)
     for k in range(5): m.cyl(.0075,sz1-sz0,(sx0+.04+k*.04,0,(sz0+sz1)/2),mat='iron',seg=10)
     # sliding shutter in runners
-    sh=[0,.27,.13,.27][v]; m.box((.27,.004,sz1-sz0+.02),(cx+sh*.0+(.0 if v==0 else -.0),-t/2-.013,(sz0+sz1)/2-(0 if v==0 else sh*.72)),mt,b=.001); m.tube([(cx-.03,-t/2-.016,(sz0+sz1)/2-(0 if v==0 else sh*.72)),(cx-.03,-t/2-.035,(sz0+sz1)/2-(0 if v==0 else sh*.72)),(cx+.03,-t/2-.035,(sz0+sz1)/2-(0 if v==0 else sh*.72)),(cx+.03,-t/2-.016,(sz0+sz1)/2-(0 if v==0 else sh*.72))],.004,'steel',8,2)
-    # food hatch flap with ledge
-    m.box((fx1-fx0+.03,.006,fz1-fz0+.03),(cx,-t/2-.004,(fz0+fz1)/2),mt,b=.001); 
-    for x in(-.1,.1): m.cyl(.006,.06,(cx+x,-t/2-.009,fz0-.014),(0,pi/2,0),'iron',10)
-    m.box((.05,.012,.018),(cx,-t/2-.012,fz1+.004),'steel',b=.003); m.box((.34,.07,.006),(cx,-t/2-.035,fz0-.03),mt,b=.002)
-    # heavy slide bolt, hasp and padlock
-    z=1.10; m.box((.20,.008,.09),(W-.13,-t/2-.004,z),mt,b=.002); 
-    for x in(W-.20,W-.12,W-.045): m.box((.022,.036,.05),(x,-t/2-.018,z),'iron',b=.004)
-    m.cyl(.0115,.34,(W-.10,-t/2-.022,z),(0,pi/2,0),'steel',14); m.tube([(W-.16,-t/2-.022,z),(W-.16,-t/2-.05,z-.004),(W-.16,-t/2-.058,z-.03),(W-.16,-t/2-.058,z-.075)],.008,'steel',10); m.box((.05,.007,.03),(W-.165,-t/2-.028,z-.055),'iron',b=.002); m.tube([(W-.185,-t/2-.004,z-.055),(W-.185,-t/2-.045,z-.055),(W-.165,-t/2-.05,z-.055)],.005,'steel',8); padlock(m,(W-.185,-t/2-.045,z-.075),['brass','iron','brass','steel'][v])
+    sh=[0,.27,.13,.27,.27][v]; m.box((.27,.004,sz1-sz0+.02),(cx+sh*.0+(.0 if v==0 else -.0),-t/2-.013,(sz0+sz1)/2-(0 if v==0 else sh*.72)),mt,b=.001); m.tube([(cx-.03,-t/2-.016,(sz0+sz1)/2-(0 if v==0 else sh*.72)),(cx-.03,-t/2-.035,(sz0+sz1)/2-(0 if v==0 else sh*.72)),(cx+.03,-t/2-.035,(sz0+sz1)/2-(0 if v==0 else sh*.72)),(cx+.03,-t/2-.016,(sz0+sz1)/2-(0 if v==0 else sh*.72))],.004,'steel',8,2)
+    # food hatch: real .34 x .15 opening. flap, latch, bolt and padlock are separate objects, see props4
+    m.box((.40,.09,.006),(cx,-t/2-.045,fz0-.012),mt,b=.002); m.box((.40,.07,.006),(cx,t/2+.035,fz0-.012),mt,b=.002)
+    for x in(fx0-.012,fx1+.012): m.box((.02,t+.012,fz1-fz0+.05),(x,0,(fz0+fz1)/2),mt,b=.002)
+    for z_ in(fz0-.006,fz1+.012): m.box((.38,t+.012,.018),(cx,0,z_),mt,b=.002)
+    z=1.10; m.box((.20,.008,.09),(W-.13,-t/2-.004,z),mt,b=.002)
+    for x in(W-.20,W-.12,W-.045): m.box((.022,.010,.05),(x,-t/2-.012,z),'iron',b=.002); m.box((.022,.030,.010),(x,-t/2-.022,z+.02),'iron',b=.002); m.box((.022,.030,.010),(x,-t/2-.022,z-.02),'iron',b=.002)
+    m.tube([(W-.185,-t/2-.004,z-.055),(W-.185,-t/2-.045,z-.055),(W-.165,-t/2-.05,z-.055)],.005,'steel',8)
     m.tube([(W-.075,-t/2,1.36),(W-.075,-t/2-.045,1.365),(W-.075,-t/2-.045,1.50),(W-.075,-t/2,1.505)],.008,'steel',10,3)   # pull handle
     m.lathe([(.022,0),(.022,.005),(.014,.007)],20,'steel',(W-.07,-t/2,.99),(pi/2,0,0)); m.box((.006,.002,.02),(W-.07,-t/2-.0078,.985),'black',b=0)
     for z in(.25,1.0,1.72):
         m.box((.24,.009,.05),(.11,-t/2-.011,z),'iron',b=.002); m.cyl(.014,.10,(-.005,-t/2-.008,z),mat='iron',seg=14)
         for x in(.06,.13,.20): m.rivet((x,-t/2-.0155,z),.008,'y','iron',-1)
     return m
-@prop(1)
+@prop(2)
 def CellDoorFrame(v):   # opening .84 x 1.98 through a .20 wall, centre bottom origin
-    m=MB(310); 
+    m=MB(310+v); dm=['doorblue','doorsteel'][v] 
     for s in(-1,1):
-        m.box((.02,.215,1.98),(s*.41,0,.99),'doorsteel',b=.002); m.box((.055,.008,2.03),(s*.4425,-.106,1.015),'doorsteel',b=.002); m.box((.018,.03,1.96),(s*.392,-.045,.98),'doorsteel',b=.002)
-        for z in(.2,.75,1.3,1.85): m.rivet((s*.445,-.110,z),.007,'y','doorsteel',-1)
-    m.box((.80,.215,.02),(0,0,1.97),'doorsteel',b=.002); m.box((.94,.008,.055),(0,-.106,2.005),'doorsteel',b=.002); m.box((.80,.215,.014),(0,0,.005),'steel',b=.004); m.box((.05,.05,.12),(.43,-.128,1.10),'iron',b=.004); return m
+        m.box((.02,.215,1.98),(s*.41,0,.99),dm,b=.002); m.box((.055,.008,2.03),(s*.4425,-.106,1.015),dm,b=.002); m.box((.018,.03,1.96),(s*.392,-.045,.98),dm,b=.002)
+        for z in(.2,.75,1.3,1.85): m.rivet((s*.445,-.110,z),.007,'y',dm,-1)
+    m.box((.80,.215,.02),(0,0,1.97),dm,b=.002); m.box((.94,.008,.055),(0,-.106,2.005),dm,b=.002); m.box((.80,.215,.014),(0,0,.005),'steel',b=.004); m.box((.05,.05,.12),(.43,-.128,1.10),'iron',b=.004); return m
 @prop(3)
 def CellWindow(v):   # 1.26 x .55, centre, inside faces +Y, wall .35 thick beyond at -Y
     m=MB(320+v); W,H=1.26,.55; m.box((W-.02,.05,.045),(0,-.10,H/2-.025),'planks',b=.004); m.box((W-.02,.05,.045),(0,-.10,-H/2+.025),'planks',b=.004)
@@ -163,11 +162,11 @@ def SackPile(v):
     return m
 @prop(1)
 def Desk(v):   # 1.5 x .75 varnished desk, user sits at +Y
-    m=MB(390); m.box((1.5,.75,.035),(0,0,.755),'wood',b=.006)
+    m=MB(390); m.box((1.5,.75,.035),(0,0,.755),'deskwood',b=.006)
     for s in(-1,1):
-        m.box((.40,.68,.70),(s*.52,0,.385),'wood',b=.004)
-        for k in range(3): m.box((.35,.018,.19),(s*.52,.345,.17+k*.21),'wood',b=.005); m.box((.09,.016,.014),(s*.52,.362,.18+k*.21),'brass',b=.004)
-    m.box((.64,.018,.5),(0,-.32,.48),'wood',b=.003); m.box((.7,.5,.003),(0,.05,.7745),'leather',b=.001); return m
+        m.box((.40,.68,.735),(s*.52,0,.3675),'deskwood',b=.004)
+        for k in range(3): m.box((.35,.018,.19),(s*.52,.345,.17+k*.21),'deskwood',b=.005); m.box((.09,.016,.014),(s*.52,.362,.18+k*.21),'brass',b=.004)
+    m.box((.64,.018,.5),(0,-.32,.48),'deskwood',b=.003); m.box((.7,.5,.003),(0,.05,.7745),'leather',b=.001); return m
 @prop(3)
 def DeskClutter(v):
     m=MB(400+v); r=m.r; docs=[('doc_log','doc_register'),('doc_visit','doc_parcel'),('doc_register','doc_rules')][v]
@@ -234,15 +233,22 @@ def WaterTrough(v):
     m=MB(480); m.box((1.7,.75,.06),(0,0,.03),'conc'); 
     for s in(-1,1): m.box((1.7,.09,.62),(0,s*.33,.36),'tilewall',b=.01); m.box((.09,.57,.62),(s*.805,0,.36),'tilewall',b=.01); m.box((1.72,.11,.03),(0,s*.33,.685),'conc',b=.01); m.box((.11,.57,.03),(s*.805,0,.685),'conc',b=.01)
     m.box((1.52,.57,.01),(0,0,.52),'water',b=0); m.tube([(-.7,-.40,1.5),(-.7,-.40,1.05),(-.7,-.36,1.0),(-.7,-.18,.98),(-.7,-.14,.88)],.016,'pipe',12); m.lathe([(.035,0),(.035,.012)],8,'brass',(-.7,-.30,1.03)); return m
-@prop(1)
+@prop(4)
 def ExamBed(v):   # 1.1 x 2.12 in plan, length along Y
-    m=MB(490); W,L=.78,2.0
+    m=MB(490+v); W,L=.78,2.0   # v0 made, v1 sheet turned down, v2 folded cover at the foot, v3 bare springs
     for sx in(-1,1):
         for sy in(-1,1): m.cyl(.018,.68,(sx*W*.45,sy*L*.44,.34),mat='enamelL',seg=12)
         m.cyl(.016,L*.88,(sx*W*.45,0,.62),(pi/2,0,0),'enamelL',12); m.cyl(.012,L*.88,(sx*W*.45,0,.2),(pi/2,0,0),'enamelL',12)
     for s in(-1,1): m.cyl(.012,W*.9,(0,s*L*.44,.2),(0,pi/2,0),'enamelL',12); m.tube([(-W*.45,s*L*.44,.62),(-W*.45,s*L*.44,.95+.1*(s<0)),(W*.45,s*L*.44,.95+.1*(s<0)),(W*.45,s*L*.44,.62)],.016,'enamelL',12,3)
+    if v==3:
+        for k in range(15): m.cyl(.004,W*.88,(0,-L*.42+k*L*.06,.63),(0,pi/2,0),'steel',6)
+        for k in range(6): m.cyl(.003,L*.86,(-W*.36+k*W*.144,0,.635),(pi/2,0,0),'steel',6)
+        return m
     m.box((W,L*.93,.10),(0,0,.70),'linen',b=.03); m.push((0,-.72,.75)); sack(m,(0,0,0),0,.5,.32,.12,'linen'); m.pop()
-    m.grid(lambda u,w:((u-.5)*W*1.06,-.25+w*1.1,.778+.012*math.sin(u*9+w*6)+.008*math.sin(w*23+u*4)-(.0 if .04<u<.96 else .16)),50,50,'wool'); return m
+    if v==0: m.grid(lambda u,w:((u-.5)*W*1.06,-.25+w*1.1,.778+.012*math.sin(u*9+w*6)+.008*math.sin(w*23+u*4)-(.0 if .04<u<.96 else .16)),50,50,'wool')
+    if v==1: m.grid(lambda u,w:((u-.5)*W*1.05+.10*w*(1-u)*w,-.05+w*.95-.38*u*(1-w)**3,.775+.03*(1-w)**4+.012*math.sin(u*13+w*9)+.008*math.sin(w*19)-(.0 if .05<u<.95 else .15)),44,44,'linen'); m.tube([(-.36,-.07,.80),(-.1,-.2,.82),(.2,-.33,.82),(.4,-.40,.78)],.028,'linen',10)
+    if v==2: [m.box((.50,.32-.01*k,.024),(.01*k,.70,.765+k*.025),'wool',(0,0,.03*(k%2)),b=.011) for k in range(4)]
+    return m
 @prop(1)
 def MedicineCabinet(v):
     m=MB(500); m.box((.9,.02,1.7),(0,.01,.95),'enamelL'); 
@@ -309,7 +315,7 @@ def CoatHooks(v):   # 2 m rail, prison uniforms hanging
     m=MB(600); m.plank(2.0,.12,.025,(0,.013,1.72),(pi/2,0,0),mat='wood')
     for k in range(7):
         x=-.9+k*.3; m.tube([(x,.025,1.74),(x,.07,1.73),(x,.085,1.76)],.005,'steel',8); 
-        if k in(0,1,3,5): garment(m,(x,.10,1.72),['cotton','cotton','wool','canvas'][k%4],k)
+        if k in(0,1,3,5): garment(m,(x,.10,1.72),['cotton','cottonpale','wool','canvas'][k%4],k)
     return m
 def garment(m,p,mat,k=0,L=.78,W=.46):
     ph=k*1.7; 
@@ -320,14 +326,22 @@ def garment(m,p,mat,k=0,L=.78,W=.46):
     m.push(p); m.grid(lambda u,w:f(1)(1-u,w),34,30,mat,uv=lambda u,w,p:(u*W,w*L)); m.grid(f(-1),34,30,mat,uv=lambda u,w,p:(u*W,w*L))
     for s in(-1,1): m.tube([(s*W*.40,0,-.07),(s*W*.53,.01,-.2),(s*W*.57,.02,-.42),(s*W*.54,.03,-.62)],lambda t:.055-.018*t,mat,12)
     m.pop()
-@prop(1)
-def LaundryLine(v):   # 5 m rope with uniforms and sheets, origin centre at rope height
-    m=MB(610); m.tube([(-2.5,0,.12),(-1.2,0,.03),(0,0,0),(1.2,0,.03),(2.5,0,.12)],.004,'rag',6)
-    for i in range(8):
-        x=-2.1+i*.6; 
-        if i%3==2: m.grid(lambda u,w:(x+(u-.5)*.55,.03*math.sin(u*11+i)*(.3+w)+.05*(w>.5)*0,-.0-w*1.0),30,24,'linen',two=0); m.grid(lambda u,w:(x+(.5-u)*.55,.03*math.sin((1-u)*11+i)*(.3+w)-.002,-w*1.0),30,24,'linen')
-        else: garment(m,(x,0,-.0),'cotton',i)
+@prop(3)
+def LaundryLine(v):   # 5 m rope tied to a wall ring at one end and a pipe clamp at the other
+    m=MB(610+v); r=m.r; sag=[.10,.16,.12][v]; zz=lambda x:sag*((x/2.5)**2)-0
+    m.tube([(x,0,zz(x)) for x in np.linspace(-2.5,2.5,15)],.004,'rag',6); m.tube([(-2.5,0,sag),(-2.62,0,sag+.05),(-2.72,0,sag+.10)],.004,'rag',6); m.tube([(2.5,0,sag),(2.60,0,sag+.12),(2.62,0,sag+.34)],.004,'rag',6)
+    m.tube([(-2.72+.03*math.cos(t),0,sag+.10+.03*math.sin(t)) for t in np.linspace(0,2*pi,13)[:-1]],.006,'iron',8,1,True); m.box((.012,.09,.09),(-2.76,0,sag+.10),'iron'); m.box((.09,.05,.012),(2.62,0,sag+.35),'iron'); m.rod((2.62,0,sag+.34),(2.62,0,HBL-2.35),.008,'iron')
+    x=-2.15; L=['u','u','s','u','gap','s','u'] if v==0 else ['s','gap','u','u','u','s'] if v==1 else ['u','s','s','gap','u']
+    for i,k in enumerate(L):
+        if k=='gap': x+=.62; continue
+        if k=='u': garment(m,(x+.2,0,zz(x+.2)+.01),r.choice(['cotton','cottonpale','cotton']),i+v*7,L=r.uniform(.62,.92),W=r.uniform(.40,.50)); x+=r.uniform(.50,.74)
+        else:
+            w_=r.uniform(.5,.8); h_=r.uniform(.8,1.25); ph=r.uniform(0,6); sk=r.uniform(-.06,.06)
+            for sg in(1,-1): m.grid(lambda u,w,sg=sg:(x+(u if sg>0 else 1-u)*w_,.035*math.sin((u if sg>0 else 1-u)*12+ph)*(.25+w)-.002*(sg<0),zz(x+.3)-w*(h_+sk*(u if sg>0 else 1-u))),30,24,'linen',uv=lambda u,w,p:(u*w_*2,w*h_*2))
+            x+=w_+r.uniform(.08,.2)
+    for x_ in(-1.6,-.7,.4,1.5): m.box((.012,.018,.07),(x_,0,zz(x_)+.012),'pallet',b=.002)
     return m
+HBL=3.6
 @prop(1)
 def LaundryTub(v):
     m=MB(620); m.lathe([(.46,0),(.48,.02),(.56,.62),(.575,.63),(.56,.645),(.545,.62),(.465,.04),(.001,.03)],40,'galv',cap=(1,0),dent=.006); m.lathe([(.53,.48),(.001,.48)][::-1],36,'water',cap=(0,0)); m.box((.42,.03,.65),(.1,.3,.55),'planks',(-.45,0,.2)); [m.box((.36,.012,.014),(.1,.27-.0+k*.018,.36+k*.036),'planks',(-.45,0,.2)) for k in range(10)]; m.push((-.15,-.1,.44)); m.grid(lambda u,w:((u-.5)*.6,(w-.5)*.45,.06*math.sin(u*8+w*3)*math.sin(w*7)+.05),26,20,'cotton'); m.pop(); return m
@@ -342,12 +356,12 @@ def merge(m,s,T):
 @prop(1)
 def WashBasin(v):
     m=MB(640); m.lathe([(.001,-.13),(.08,-.125),(.17,-.06),(.21,0),(.235,.005),(.235,-.02),(.19,-.09),(.08,-.16),(.001,-.165)][::-1],36,'porcelain',(0,.27,.82),cap=(0,0)); m.box((.44,.10,.14),(0,.05,.80),'porcelain',b=.02); m.tube([(0,.27,.66),(0,.27,.5),(0,.2,.45),(0,.0,.45)],.018,'pipe',12); m.tube([(0,.03,.95),(0,.1,.97),(0,.17,.96),(0,.18,.92)],.011,'brass',10); m.lathe([(.02,0),(.02,.01)],6,'brass',(0,.08,.99)); m.box((.4,.012,.55),(0,.006,1.45),'steel',b=.004); m.box((.36,.003,.5),(0,.013,1.45),'glass',b=0); return m
-@prop(1)
+@prop(2)
 def VisitScreen(v):   # wire mesh divider for the 3.07 m visiting tables
-    m=MB(650); W,H=3.07,.80
+    m=MB(650+v); W,H=[3.07,1.90][v],.80; v and m.push((-(3.07-W)/2,0,0))
     for z in(0,H): m.box((W,.035,.035),(0,0,.76+z+.017),'planks')
     for x in np.linspace(-W/2+.018,W/2-.018,4): m.box((.035,.035,H),(x,0,.76+H/2),'planks')
-    n=64
+    n=int(64*W/3.07)
     for k in range(n): x=-W/2+W*(k+.5)/n; m.cyl(.0014,H,(x,0,.78+H/2-.02),mat='steel',seg=5,b=0.0003)
     for k in range(16): m.cyl(.0014,W,(0,.002,.80+k*.05),(0,pi/2,0),'steel',5,b=.0003)
     return m
@@ -374,17 +388,6 @@ def WasteBin(v):
     strawblades(m,40,lambda r:(r.gauss(0,.4),r.gauss(0,.4),0.0,.2)); return m
 @prop(1)
 def CoalScuttle(v): m=MB(700); m.lathe([(.12,0),(.13,.01),(.17,.28),(.165,.28),(.125,.02),(.001,.02)],28,'iron',cap=(1,0),dent=.01); [m.lathe([(.001,-.03),(.035,-.01),(.03,.02),(.001,.03)],6,'coal',(m.r.uniform(-.1,.1),m.r.uniform(-.1,.1),.26+m.r.random()*.03),(m.r.random()*3,1,0),cap=(0,0),dent=.2) for _ in range(20)]; return m
-@prop(1)
-def PlayingCards(v):   # scattered hands on the guard's table (3.0 x 1.48)
-    m=MB(710); r=m.r; K=['A','7','K','10','Q','3']
-    def card(x,y,a,k,z): m.push((x,y,z),(0,0,a)); m.box((.063,.09,.0005),(0,0,0),'white',b=0); atlasquad(m,'card_'+k,.062,(0,0,.0006),(-pi/2,0,0),h=.089); m.pop()
-    for i in range(14): card(r.uniform(-.32,.32),r.uniform(-.2,.2),r.uniform(0,6),r.choice(K),.001+i*.0009)
-    for cx,cy,a0 in((-1.0,-.55,0),(1.0,-.55,0),(-1.0,.55,pi),(1.0,.55,pi)):
-        for j in range(5): q=(j-2)*.16; card(cx+.05*math.sin(q)*2,cy-(.0),a0-q,'back',.001+j*.0009)
-    for x in range(9): m.box((.063,.09,.0006),(.5,.05,.001+x*.0007),'white',(0,0,r.uniform(-.05,.05)),b=0)
-    card(.5,.05,.05,'back',.0085)
-    for cx,cy in((-.8,-.3),(.75,.32),(1.2,-.3)): m.lathe([(.03,0),(.034,.075),(.032,.075),(.028,.005),(.001,.005)],20,'glass',(cx,cy,0),cap=(1,0)); m.lathe([(.029,.035),(.001,.035)][::-1],20,'food',(cx,cy,0),cap=(0,0))
-    m.lathe([(.04,0),(.042,.17),(.015,.23),(.014,.29),(.017,.295),(.017,.305)],22,'glass',(-.45,.35,0)); m.lathe([(.055,0),(.06,.02),(.052,.022),(.045,.008),(.001,.008)],24,'steel',(.15,.4,0),cap=(1,0)); [m.cyl(.004,.04,(.15+.02*k,.4,.018),(1.2,0,k*1.7),'white',8) for k in(-1,0,1)]; [m.box((.05,.09,.018),(-.2,-.42,.009),'red',(0,0,.5),b=.002)]; return m
 @prop(1)
 def Kettle(v): m=MB(720); m.lathe([(.09,0),(.10,.01),(.105,.06),(.085,.12),(.04,.145),(.04,.15),(.008,.16),(.012,.18),(.001,.185)],28,'soot',cap=(1,0)); m.tube([(.09,0,.05),(.14,0,.08),(.16,0,.13)],lambda t:.018-.008*t,'soot',10); m.tube([(-.07,0,.12),(-.06,0,.22),(.06,0,.22),(.07,0,.12)],.005,'steel',8); return m
 @prop(1)

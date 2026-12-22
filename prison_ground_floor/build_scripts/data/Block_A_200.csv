@@ -1,0 +1,201 @@
+Cell,Gallery,X_m,Y_m,Local_light,Proposed_upper_lower,One_wall_override,Condition,Bed,Food_props,Optional_mask,Anchor,U_offset_cm
+A001,A1a,8.895,33.155,Yes,A01 / B05,,Recent intake,Flat issued mat,Bowl facing door on bed side,,Leave clear,48
+A002,A1a,9.285,35.625,Yes,A01 / B05,W01,Routine,Smooth folded blanket,Bowl under pallet lip,,No layered decal,132
+A003,A1a,9.675,38.095,Yes,A01 / B05,,Routine,Smooth folded blanket,Bowl under pallet lip,,Leave clear,122
+A004,A1a,10.065,40.565,Yes,A01 / B05,,Recent intake,Flat issued mat,Bowl facing door on bed side,,Leave clear,139
+A005,A1a,10.455,43.035,Yes,A01 / B05,,Routine,Smooth folded blanket,Bowl under pallet lip,,Leave clear,164
+A006,A1a,10.845,45.505,Yes,A01 / B05,,Order,Folded into thirds,Cup nested in bowl near bed foot,K11a,Bowl footprint,169
+A007,A1a,11.235,47.972,Yes,A01 / B05,,Routine,Smooth folded blanket,Bowl under pallet lip,,Leave clear,87
+A008,A1a,11.627,50.44,Yes,A01 / B05,,Scrubbed,Mat lifted at foot,Inverted bowl beside pallet,K16c,Lifted mat,198
+A009,A1a,12.022,52.91,Yes,A01 / B05,,Routine,Smooth folded blanket,Bowl under pallet lip,,Leave clear,168
+A010,A1a,12.415,55.38,Yes,A01 / B05,,Recent intake,Flat issued mat,Bowl facing door on bed side,,Leave clear,59
+A011,A1a,14.815,32.22,Yes,A01 / B05,,Absent,Bare mat rolled tight,Remove loose crockery,,Leave clear,23
+A012,A1a,15.205,34.688,Yes,A01 / B05,,Scrubbed,Mat lifted at foot,Inverted bowl beside pallet,K16a,Lifted mat,109
+A013,A1a,15.6,37.155,Yes,A01 / B05,,Routine,Smooth folded blanket,Bowl under pallet lip,,Leave clear,25
+A014,A1a,15.995,39.625,Yes,A01 / B05,,Routine,Smooth folded blanket,Bowl under pallet lip,,Leave clear,157
+A015,A1a,16.385,42.095,Yes,A01 / B05,W02,Routine,Smooth folded blanket,Bowl under pallet lip,,No layered decal,30
+A016,A1a,16.775,44.565,Yes,A01 / B05,,Absent,Bare mat rolled tight,Remove loose crockery,,Leave clear,40
+A017,A1a,17.165,47.035,No,A01 / B05,,Repair,One stitched hem,Bowl in sheltered rear corner,K04c,Old fastener,121
+A018,A1a,17.555,49.505,Yes,A01 / B05,,Scrubbed,Mat lifted at foot,Inverted bowl beside pallet,K16c,Lifted mat,81
+A019,A1a,17.945,51.972,Yes,A01 / B05,,Scrubbed,Mat lifted at foot,Inverted bowl beside pallet,K16b,Lifted mat,190
+A020,A1a,18.335,54.44,No,A01 / B05,,Scrubbed,Mat lifted at foot,Inverted bowl beside pallet,K16a,Lifted mat,18
+A021,A1b,20.492,28.943,Yes,A01 / B05,,Repair,One stitched hem,Bowl in sheltered rear corner,K04a,Old fastener,144
+A022,A1b,22.438,30.515,Yes,A01 / B05,,Routine,Smooth folded blanket,Bowl under pallet lip,,Leave clear,1
+A023,A1b,24.38,32.087,Yes,A01 / B05,,Routine,Smooth folded blanket,Bowl under pallet lip,,Leave clear,2
+A024,A1b,26.322,33.663,Yes,A01 / B05,W03,Recent intake,Flat issued mat,Bowl facing door on bed side,,No layered decal,28
+A025,A1b,28.265,35.235,Yes,A01 / B05,,Restless,Turned corner at foot,Cup by pillow against wall,K05a,Bed contact,187
+A026,A1b,30.207,36.808,Yes,A01 / B05,,Routine,Smooth folded blanket,Bowl under pallet lip,,Leave clear,142
+A027,A1b,32.15,38.383,Yes,A01 / B05,,Recent intake,Flat issued mat,Bowl facing door on bed side,,Leave clear,120
+A028,A1b,34.093,39.955,Yes,A01 / B05,,Order,Folded into thirds,Cup nested in bowl near bed foot,K11c,Bowl footprint,58
+A029,A1b,36.038,41.528,Yes,A01 / B05,,Order,Folded into thirds,Cup nested in bowl near bed foot,K11a,Bowl footprint,173
+A030,A1b,37.98,43.102,Yes,A01 / B05,,Order,Folded into thirds,Cup nested in bowl near bed foot,K11c,Bowl footprint,141
+A031,A1b,24.27,24.277,Yes,A01 / B05,,Routine,Smooth folded blanket,Bowl under pallet lip,,Leave clear,17
+A032,A1b,26.212,25.852,Yes,A01 / B05,,Routine,Smooth folded blanket,Bowl under pallet lip,,Leave clear,42
+A033,A1b,28.155,27.425,Yes,A01 / B05,,Routine,Smooth folded blanket,Bowl under pallet lip,,Leave clear,12
+A034,A1b,30.098,28.997,Yes,A01 / B05,,Returned,Off-centre fold,Cup set back from door sweep,K06c,Inside sill,131
+A035,A1b,32.04,30.572,Yes,A01 / B05,,Recent intake,Flat issued mat,Bowl facing door on bed side,,Leave clear,76
+A036,A1b,33.983,32.145,Yes,A01 / B05,,Routine,Smooth folded blanket,Bowl under pallet lip,,Leave clear,133
+A037,A1b,35.928,33.718,Yes,A01 / B05,,Recent intake,Flat issued mat,Bowl facing door on bed side,,Leave clear,194
+A038,A1b,37.87,35.292,Yes,A01 / B05,,Repair,One stitched hem,Bowl in sheltered rear corner,K04c,Old fastener,189
+A039,A1b,39.81,36.865,Yes,A01 / B05,W04,Absent,Bare mat rolled tight,Remove loose crockery,,No layered decal,119
+A040,A1b,41.752,38.438,Yes,A01 / B05,,Routine,Smooth folded blanket,Bowl under pallet lip,,Leave clear,184
+A041,A2a,-24.27,24.277,Yes,A04 / B03,,Routine,Smooth folded blanket,Bowl under pallet lip,,Leave clear,10
+A042,A2a,-26.212,25.852,Yes,A04 / B03,,Returned,Off-centre fold,Cup set back from door sweep,K06c,Inside sill,187
+A043,A2a,-28.155,27.425,Yes,A04 / B03,,Absent,Bare mat rolled tight,Remove loose crockery,,Leave clear,5
+A044,A2a,-30.098,28.997,Yes,A04 / B03,,Recent intake,Flat issued mat,Bowl facing door on bed side,,Leave clear,0
+A045,A2a,-32.04,30.572,Yes,A04 / B03,,Recent intake,Flat issued mat,Bowl facing door on bed side,,Leave clear,118
+A046,A2a,-33.983,32.145,Yes,A04 / B03,,Order,Folded into thirds,Cup nested in bowl near bed foot,K11a,Bowl footprint,16
+A047,A2a,-35.928,33.718,Yes,A04 / B03,W05,Order,Folded into thirds,Cup nested in bowl near bed foot,,No layered decal,152
+A048,A2a,-37.87,35.292,Yes,A04 / B03,,Recent intake,Flat issued mat,Bowl facing door on bed side,,Leave clear,99
+A049,A2a,-39.81,36.865,Yes,A04 / B03,,Routine,Smooth folded blanket,Bowl under pallet lip,,Leave clear,48
+A050,A2a,-41.752,38.438,Yes,A04 / B03,,Repair,One stitched hem,Bowl in sheltered rear corner,K04a,Old fastener,108
+A051,A2a,-20.492,28.943,Yes,A04 / B03,,Routine,Smooth folded blanket,Bowl under pallet lip,,Leave clear,169
+A052,A2a,-22.438,30.515,Yes,A04 / B03,,Routine,Smooth folded blanket,Bowl under pallet lip,,Leave clear,96
+A053,A2a,-24.38,32.087,Yes,A04 / B03,,Cold,Double fold under head,Cup tucked under folded end,K01a,Window return,2
+A054,A2a,-26.322,33.663,Yes,A04 / B03,,Scrubbed,Mat lifted at foot,Inverted bowl beside pallet,K16b,Lifted mat,35
+A055,A2a,-28.265,35.235,Yes,A04 / B03,,Routine,Smooth folded blanket,Bowl under pallet lip,,Leave clear,165
+A056,A2a,-30.207,36.808,Yes,A04 / B03,,Routine,Smooth folded blanket,Bowl under pallet lip,,Leave clear,129
+A057,A2a,-32.15,38.383,Yes,A04 / B03,,Routine,Smooth folded blanket,Bowl under pallet lip,,Leave clear,34
+A058,A2a,-34.093,39.955,Yes,A04 / B03,,Routine,Smooth folded blanket,Bowl under pallet lip,,Leave clear,52
+A059,A2a,-36.038,41.528,Yes,A04 / B03,W06,Order,Folded into thirds,Cup nested in bowl near bed foot,,No layered decal,85
+A060,A2a,-37.98,43.102,Yes,A04 / B03,,Routine,Smooth folded blanket,Bowl under pallet lip,,Leave clear,63
+A061,A2b,-14.815,32.22,No,A04 / B03,,Absent,Bare mat rolled tight,Remove loose crockery,,Leave clear,86
+A062,A2b,-15.205,34.688,Yes,A04 / B03,,Cold,Double fold under head,Cup tucked under folded end,K01b,Window return,120
+A063,A2b,-15.6,37.155,Yes,A04 / B03,,Returned,Off-centre fold,Cup set back from door sweep,K06c,Inside sill,117
+A064,A2b,-15.995,39.625,No,A04 / B03,,Order,Folded into thirds,Cup nested in bowl near bed foot,K11a,Bowl footprint,70
+A065,A2b,-16.385,42.095,Yes,A04 / B03,,Recent intake,Flat issued mat,Bowl facing door on bed side,,Leave clear,158
+A066,A2b,-16.775,44.565,Yes,A04 / B03,,Routine,Smooth folded blanket,Bowl under pallet lip,,Leave clear,176
+A067,A2b,-17.165,47.035,Yes,A04 / B03,W07,Scrubbed,Mat lifted at foot,Inverted bowl beside pallet,,No layered decal,18
+A068,A2b,-17.555,49.505,Yes,A04 / B03,,Order,Folded into thirds,Cup nested in bowl near bed foot,K11b,Bowl footprint,80
+A069,A2b,-17.945,51.972,Yes,A04 / B03,,Order,Folded into thirds,Cup nested in bowl near bed foot,K11a,Bowl footprint,90
+A070,A2b,-18.335,54.44,Yes,A04 / B03,,Routine,Smooth folded blanket,Bowl under pallet lip,,Leave clear,70
+A071,A2b,-8.895,33.155,Yes,A04 / B03,,Cold,Double fold under head,Cup tucked under folded end,K01a,Window return,21
+A072,A2b,-9.285,35.625,Yes,A04 / B03,,Absent,Bare mat rolled tight,Remove loose crockery,,Leave clear,81
+A073,A2b,-9.675,38.095,No,A04 / B03,,Routine,Smooth folded blanket,Bowl under pallet lip,,Leave clear,110
+A074,A2b,-10.065,40.565,Yes,A04 / B03,,Absent,Bare mat rolled tight,Remove loose crockery,,Leave clear,14
+A075,A2b,-10.455,43.035,No,A04 / B03,,Routine,Smooth folded blanket,Bowl under pallet lip,,Leave clear,171
+A076,A2b,-10.845,45.505,Yes,A04 / B03,,Restless,Turned corner at foot,Cup by pillow against wall,K05a,Bed contact,53
+A077,A2b,-11.235,47.972,Yes,A04 / B03,,Recent intake,Flat issued mat,Bowl facing door on bed side,,Leave clear,115
+A078,A2b,-11.627,50.44,Yes,A04 / B03,,Scrubbed,Mat lifted at foot,Inverted bowl beside pallet,K16a,Lifted mat,47
+A079,A2b,-12.022,52.91,No,A04 / B03,W08,Routine,Smooth folded blanket,Bowl under pallet lip,,No layered decal,84
+A080,A2b,-12.415,55.38,No,A04 / B03,,Recent intake,Flat issued mat,Bowl facing door on bed side,,Leave clear,55
+A081,A3a,-33.163,-8.88,No,A02 / B01,,Recent intake,Flat issued mat,Bowl facing door on bed side,,Leave clear,147
+A082,A3a,-35.495,-9.775,No,A02 / B01,,Routine,Smooth folded blanket,Bowl under pallet lip,,Leave clear,148
+A083,A3a,-37.828,-10.67,Yes,A02 / B01,,Absent,Bare mat rolled tight,Remove loose crockery,,Leave clear,94
+A084,A3a,-40.163,-11.565,Yes,A02 / B01,,Absent,Bare mat rolled tight,Remove loose crockery,,Leave clear,144
+A085,A3a,-42.495,-12.46,Yes,A02 / B01,,Recent intake,Flat issued mat,Bowl facing door on bed side,,Leave clear,143
+A086,A3a,-44.83,-13.36,No,A02 / B01,,Repair,One stitched hem,Bowl in sheltered rear corner,K04a,Old fastener,65
+A087,A3a,-47.165,-14.255,Yes,A02 / B01,,Routine,Smooth folded blanket,Bowl under pallet lip,,Leave clear,167
+A088,A3a,-49.498,-15.15,Yes,A02 / B01,,Routine,Smooth folded blanket,Bowl under pallet lip,,Leave clear,22
+A089,A3a,-51.832,-16.045,Yes,A02 / B01,,Routine,Smooth folded blanket,Bowl under pallet lip,,Leave clear,104
+A090,A3a,-54.165,-16.94,Yes,A02 / B01,,Routine,Smooth folded blanket,Bowl under pallet lip,,Leave clear,16
+A091,A3a,-35.31,-3.277,Yes,A02 / B01,,Absent,Bare mat rolled tight,Remove loose crockery,,Leave clear,82
+A092,A3a,-37.645,-4.173,No,A02 / B01,,Absent,Bare mat rolled tight,Remove loose crockery,,Leave clear,80
+A093,A3a,-39.977,-5.07,No,A02 / B01,,Scrubbed,Mat lifted at foot,Inverted bowl beside pallet,K16c,Lifted mat,34
+A094,A3a,-42.312,-5.965,No,A02 / B01,,Routine,Smooth folded blanket,Bowl under pallet lip,,Leave clear,28
+A095,A3a,-44.645,-6.86,Yes,A02 / B01,,Routine,Smooth folded blanket,Bowl under pallet lip,,Leave clear,91
+A096,A3a,-46.98,-7.755,No,A02 / B01,,Recent intake,Flat issued mat,Bowl facing door on bed side,,Leave clear,50
+A097,A3a,-49.315,-8.65,Yes,A02 / B01,,Scrubbed,Mat lifted at foot,Inverted bowl beside pallet,K16a,Lifted mat,48
+A098,A3a,-51.648,-9.55,Yes,A02 / B01,,Scrubbed,Mat lifted at foot,Inverted bowl beside pallet,K16c,Lifted mat,167
+A099,A3a,-53.983,-10.445,Yes,A02 / B01,,Routine,Smooth folded blanket,Bowl under pallet lip,,Leave clear,140
+A100,A3a,-56.315,-11.34,No,A02 / B01,,Routine,Smooth folded blanket,Bowl under pallet lip,,Leave clear,147
+A101,A3b,-35.31,3.277,No,A02 / B01,,Repair,One stitched hem,Bowl in sheltered rear corner,K04b,Old fastener,126
+A102,A3b,-37.645,4.173,Yes,A02 / B01,,Restless,Turned corner at foot,Cup by pillow against wall,K05b,Bed contact,29
+A103,A3b,-39.977,5.07,Yes,A02 / B01,,Returned,Off-centre fold,Cup set back from door sweep,K06a,Inside sill,40
+A104,A3b,-42.312,5.965,No,A02 / B01,,Routine,Smooth folded blanket,Bowl under pallet lip,,Leave clear,106
+A105,A3b,-44.645,6.86,Yes,A02 / B01,,Recent intake,Flat issued mat,Bowl facing door on bed side,,Leave clear,194
+A106,A3b,-46.98,7.755,Yes,A02 / B01,,Order,Folded into thirds,Cup nested in bowl near bed foot,K11c,Bowl footprint,115
+A107,A3b,-49.315,8.65,Yes,A02 / B01,W09,Story,Mended G03 near head,Spill after hatch opens,,Keep W09 clear for charcoal,195
+A108,A3b,-51.648,9.55,Yes,A02 / B01,,Order,Folded into thirds,Cup nested in bowl near bed foot,K11b,Bowl footprint,148
+A109,A3b,-53.983,10.445,Yes,A02 / B01,,Routine,Smooth folded blanket,Bowl under pallet lip,,Leave clear,16
+A110,A3b,-56.315,11.34,No,A02 / B01,,Repair,One stitched hem,Bowl in sheltered rear corner,K04c,Old fastener,8
+A111,A3b,-33.163,8.88,Yes,A02 / B01,,Routine,Smooth folded blanket,Bowl under pallet lip,,Leave clear,91
+A112,A3b,-35.495,9.775,Yes,A02 / B01,,Routine,Smooth folded blanket,Bowl under pallet lip,,Leave clear,125
+A113,A3b,-37.828,10.67,No,A02 / B01,,Routine,Smooth folded blanket,Bowl under pallet lip,,Leave clear,91
+A114,A3b,-40.163,11.565,Yes,A02 / B01,,Absent,Bare mat rolled tight,Remove loose crockery,,Leave clear,124
+A115,A3b,-42.495,12.46,Yes,A02 / B01,,Absent,Bare mat rolled tight,Remove loose crockery,,Leave clear,33
+A116,A3b,-44.83,13.36,Yes,A02 / B01,,Recent intake,Flat issued mat,Bowl facing door on bed side,,Leave clear,125
+A117,A3b,-47.165,14.255,Yes,A02 / B01,,Routine,Smooth folded blanket,Bowl under pallet lip,,Leave clear,96
+A118,A3b,-49.498,15.15,No,A02 / B01,,Recent intake,Flat issued mat,Bowl facing door on bed side,,Leave clear,122
+A119,A3b,-51.832,16.045,Yes,A02 / B01,,Routine,Smooth folded blanket,Bowl under pallet lip,,Leave clear,81
+A120,A3b,-54.165,16.94,No,A02 / B01,,Restless,Turned corner at foot,Cup by pillow against wall,K05c,Bed contact,16
+A121,A4a,-8.895,-33.155,Yes,A05 / B02,,Routine,Smooth folded blanket,Bowl under pallet lip,,Leave clear,80
+A122,A4a,-9.285,-35.625,Yes,A05 / B02,,Absent,Bare mat rolled tight,Remove loose crockery,,Leave clear,79
+A123,A4a,-9.675,-38.095,Yes,A05 / B02,,Routine,Smooth folded blanket,Bowl under pallet lip,,Leave clear,73
+A124,A4a,-10.065,-40.565,Yes,A05 / B02,,Recent intake,Flat issued mat,Bowl facing door on bed side,,Leave clear,97
+A125,A4a,-10.455,-43.035,Yes,A05 / B02,W13,Order,Folded into thirds,Cup nested in bowl near bed foot,,No layered decal,82
+A126,A4a,-10.845,-45.505,Yes,A05 / B02,,Scrubbed,Mat lifted at foot,Inverted bowl beside pallet,K16c,Lifted mat,42
+A127,A4a,-11.235,-47.972,No,A05 / B02,,Routine,Smooth folded blanket,Bowl under pallet lip,,Leave clear,106
+A128,A4a,-11.627,-50.44,Yes,A05 / B02,,Returned,Off-centre fold,Cup set back from door sweep,K06b,Inside sill,123
+A129,A4a,-12.022,-52.91,Yes,A05 / B02,,Scrubbed,Mat lifted at foot,Inverted bowl beside pallet,K16c,Lifted mat,122
+A130,A4a,-12.415,-55.38,Yes,A05 / B02,,Routine,Smooth folded blanket,Bowl under pallet lip,,Leave clear,103
+A131,A4a,-14.815,-32.22,Yes,A05 / B02,,Order,Folded into thirds,Cup nested in bowl near bed foot,K11b,Bowl footprint,189
+A132,A4a,-15.205,-34.688,Yes,A05 / B02,,Recent intake,Flat issued mat,Bowl facing door on bed side,,Leave clear,184
+A133,A4a,-15.6,-37.155,Yes,A05 / B02,,Recent intake,Flat issued mat,Bowl facing door on bed side,,Leave clear,67
+A134,A4a,-15.995,-39.625,No,A05 / B02,,Absent,Bare mat rolled tight,Remove loose crockery,,Leave clear,186
+A135,A4a,-16.385,-42.095,Yes,A05 / B02,,Scrubbed,Mat lifted at foot,Inverted bowl beside pallet,K16c,Lifted mat,57
+A136,A4a,-16.775,-44.565,Yes,A05 / B02,,Recent intake,Flat issued mat,Bowl facing door on bed side,,Leave clear,143
+A137,A4a,-17.165,-47.035,Yes,A05 / B02,,Scrubbed,Mat lifted at foot,Inverted bowl beside pallet,K16a,Lifted mat,148
+A138,A4a,-17.555,-49.505,Yes,A05 / B02,,Routine,Smooth folded blanket,Bowl under pallet lip,,Leave clear,145
+A139,A4a,-17.945,-51.972,Yes,A05 / B02,,Scrubbed,Mat lifted at foot,Inverted bowl beside pallet,K16c,Lifted mat,188
+A140,A4a,-18.335,-54.44,Yes,A05 / B02,,Repair,One stitched hem,Bowl in sheltered rear corner,K04b,Old fastener,158
+A141,A4b,-20.492,-28.943,Yes,A05 / B02,,Absent,Bare mat rolled tight,Remove loose crockery,,Leave clear,87
+A142,A4b,-22.438,-30.515,Yes,A05 / B02,,Routine,Smooth folded blanket,Bowl under pallet lip,,Leave clear,192
+A143,A4b,-24.38,-32.087,Yes,A05 / B02,W14,Recent intake,Flat issued mat,Bowl facing door on bed side,,No layered decal,166
+A144,A4b,-26.322,-33.663,Yes,A05 / B02,,Returned,Off-centre fold,Cup set back from door sweep,K06c,Inside sill,182
+A145,A4b,-28.265,-35.235,Yes,A05 / B02,,Order,Folded into thirds,Cup nested in bowl near bed foot,K11a,Bowl footprint,9
+A146,A4b,-30.207,-36.808,Yes,A05 / B02,,Returned,Off-centre fold,Cup set back from door sweep,K06b,Inside sill,115
+A147,A4b,-32.15,-38.383,Yes,A05 / B02,,Order,Folded into thirds,Cup nested in bowl near bed foot,K11a,Bowl footprint,156
+A148,A4b,-34.093,-39.955,Yes,A05 / B02,,Routine,Smooth folded blanket,Bowl under pallet lip,,Leave clear,9
+A149,A4b,-36.038,-41.528,Yes,A05 / B02,,Routine,Smooth folded blanket,Bowl under pallet lip,,Leave clear,193
+A150,A4b,-37.98,-43.102,Yes,A05 / B02,,Recent intake,Flat issued mat,Bowl facing door on bed side,,Leave clear,106
+A151,A4b,-24.27,-24.277,Yes,A05 / B02,,Order,Folded into thirds,Cup nested in bowl near bed foot,K11a,Bowl footprint,92
+A152,A4b,-26.212,-25.852,Yes,A05 / B02,,Routine,Smooth folded blanket,Bowl under pallet lip,,Leave clear,55
+A153,A4b,-28.155,-27.425,Yes,A05 / B02,,Routine,Smooth folded blanket,Bowl under pallet lip,,Leave clear,136
+A154,A4b,-30.098,-28.997,Yes,A05 / B02,,Recent intake,Flat issued mat,Bowl facing door on bed side,,Leave clear,93
+A155,A4b,-32.04,-30.572,Yes,A05 / B02,,Restless,Turned corner at foot,Cup by pillow against wall,K05b,Bed contact,135
+A156,A4b,-33.983,-32.145,Yes,A05 / B02,,Routine,Smooth folded blanket,Bowl under pallet lip,,Leave clear,121
+A157,A4b,-35.928,-33.718,Yes,A05 / B02,,Routine,Smooth folded blanket,Bowl under pallet lip,,Leave clear,197
+A158,A4b,-37.87,-35.292,Yes,A05 / B02,W16,Routine,Smooth folded blanket,Bowl under pallet lip,,No layered decal,57
+A159,A4b,-39.81,-36.865,Yes,A05 / B02,,Absent,Bare mat rolled tight,Remove loose crockery,,Leave clear,22
+A160,A4b,-41.752,-38.438,Yes,A05 / B02,,Restless,Turned corner at foot,Cup by pillow against wall,K05b,Bed contact,198
+A161,A5a,24.27,-24.277,Yes,A07 / B07,,Scrubbed,Mat lifted at foot,Inverted bowl beside pallet,K16c,Lifted mat,44
+A162,A5a,26.212,-25.852,Yes,A07 / B07,,Recent intake,Flat issued mat,Bowl facing door on bed side,,Leave clear,82
+A163,A5a,28.155,-27.425,Yes,A07 / B07,,Order,Folded into thirds,Cup nested in bowl near bed foot,K11c,Bowl footprint,159
+A164,A5a,30.098,-28.997,Yes,A07 / B07,,Cold,Double fold under head,Cup tucked under folded end,K01a,Window return,137
+A165,A5a,32.04,-30.572,Yes,A07 / B07,,Order,Folded into thirds,Cup nested in bowl near bed foot,K11a,Bowl footprint,199
+A166,A5a,33.983,-32.145,Yes,A07 / B07,,Restless,Turned corner at foot,Cup by pillow against wall,K05c,Bed contact,143
+A167,A5a,35.928,-33.718,Yes,A07 / B07,,Order,Folded into thirds,Cup nested in bowl near bed foot,K11a,Bowl footprint,64
+A168,A5a,37.87,-35.292,Yes,A07 / B07,,Recent intake,Flat issued mat,Bowl facing door on bed side,,Leave clear,136
+A169,A5a,39.81,-36.865,Yes,A07 / B07,,Routine,Smooth folded blanket,Bowl under pallet lip,,Leave clear,166
+A170,A5a,41.752,-38.438,Yes,A07 / B07,,Scrubbed,Mat lifted at foot,Inverted bowl beside pallet,K16b,Lifted mat,155
+A171,A5a,20.492,-28.943,Yes,A07 / B07,W17,Recent intake,Flat issued mat,Bowl facing door on bed side,,No layered decal,12
+A172,A5a,22.438,-30.515,Yes,A07 / B07,,Absent,Bare mat rolled tight,Remove loose crockery,,Leave clear,28
+A173,A5a,24.38,-32.087,Yes,A07 / B07,,Recent intake,Flat issued mat,Bowl facing door on bed side,,Leave clear,44
+A174,A5a,26.322,-33.663,Yes,A07 / B07,,Routine,Smooth folded blanket,Bowl under pallet lip,,Leave clear,86
+A175,A5a,28.265,-35.235,Yes,A07 / B07,,Order,Folded into thirds,Cup nested in bowl near bed foot,K11c,Bowl footprint,185
+A176,A5a,30.207,-36.808,Yes,A07 / B07,,Routine,Smooth folded blanket,Bowl under pallet lip,,Leave clear,92
+A177,A5a,32.15,-38.383,Yes,A07 / B07,,Returned,Off-centre fold,Cup set back from door sweep,K06a,Inside sill,68
+A178,A5a,34.093,-39.955,Yes,A07 / B07,,Repair,One stitched hem,Bowl in sheltered rear corner,K04a,Old fastener,130
+A179,A5a,36.038,-41.528,Yes,A07 / B07,,Cold,Double fold under head,Cup tucked under folded end,K01a,Window return,31
+A180,A5a,37.98,-43.102,Yes,A07 / B07,,Order,Folded into thirds,Cup nested in bowl near bed foot,K11c,Bowl footprint,70
+A181,A5b,14.815,-32.22,Yes,A07 / B07,,Routine,Smooth folded blanket,Bowl under pallet lip,,Leave clear,191
+A182,A5b,15.205,-34.688,Yes,A07 / B07,,Cold,Double fold under head,Cup tucked under folded end,K01b,Window return,19
+A183,A5b,15.6,-37.155,Yes,A07 / B07,,Routine,Smooth folded blanket,Bowl under pallet lip,,Leave clear,140
+A184,A5b,15.995,-39.625,Yes,A07 / B07,,Routine,Smooth folded blanket,Bowl under pallet lip,,Leave clear,96
+A185,A5b,16.385,-42.095,Yes,A07 / B07,,Routine,Smooth folded blanket,Bowl under pallet lip,,Leave clear,141
+A186,A5b,16.775,-44.565,No,A07 / B07,,Routine,Smooth folded blanket,Bowl under pallet lip,,Leave clear,182
+A187,A5b,17.165,-47.035,Yes,A07 / B07,,Routine,Smooth folded blanket,Bowl under pallet lip,,Leave clear,62
+A188,A5b,17.555,-49.505,Yes,A07 / B07,,Repair,One stitched hem,Bowl in sheltered rear corner,K04b,Old fastener,182
+A189,A5b,17.945,-51.972,No,A07 / B07,,Order,Folded into thirds,Cup nested in bowl near bed foot,K11b,Bowl footprint,55
+A190,A5b,18.335,-54.44,Yes,A07 / B07,,Routine,Smooth folded blanket,Bowl under pallet lip,,Leave clear,153
+A191,A5b,8.895,-33.155,Yes,A07 / B07,,Routine,Smooth folded blanket,Bowl under pallet lip,,Leave clear,12
+A192,A5b,9.285,-35.625,Yes,A07 / B07,,Scrubbed,Mat lifted at foot,Inverted bowl beside pallet,K16b,Lifted mat,53
+A193,A5b,9.675,-38.095,Yes,A07 / B07,,Order,Folded into thirds,Cup nested in bowl near bed foot,K11b,Bowl footprint,182
+A194,A5b,10.065,-40.565,No,A07 / B07,W18,Cold,Double fold under head,Cup tucked under folded end,,No layered decal,117
+A195,A5b,10.455,-43.035,No,A07 / B07,,Recent intake,Flat issued mat,Bowl facing door on bed side,,Leave clear,110
+A196,A5b,10.845,-45.505,No,A07 / B07,,Returned,Off-centre fold,Cup set back from door sweep,K06b,Inside sill,127
+A197,A5b,11.235,-47.972,Yes,A07 / B07,,Routine,Smooth folded blanket,Bowl under pallet lip,,Leave clear,138
+A198,A5b,11.627,-50.44,No,A07 / B07,,Scrubbed,Mat lifted at foot,Inverted bowl beside pallet,K16c,Lifted mat,52
+A199,A5b,12.022,-52.91,No,A07 / B07,,Routine,Smooth folded blanket,Bowl under pallet lip,,Leave clear,38
+A200,A5b,12.415,-55.38,Yes,A07 / B07,,Recent intake,Flat issued mat,Bowl facing door on bed side,,Leave clear,74

@@ -25,8 +25,10 @@ def rail(m,P,h=1.05,mat='iron'):
 @prop(1)
 def WatchTower(v):   # 3.5 m square plan
     m=MB(820); S=1.75; H=8.2
-    for (a,b),op in((((-S,-S),(S,-S)),[(1.25,2.25,0,2.1)]),(((S,-S),(S,S)),[(1.45,2.05,4.4,5.2)]),(((S,S),(-S,S)),[(1.45,2.05,4.4,5.2)]),(((-S,S),(-S,-S)),[])): wall(m,a,b,0,H,.34,op,'conc','extconc',ext=(.17,.17),step=.5,jit=.02)
+    for (a,b),op in((((-S,-S),(S,-S)),[(1.25,2.25,0,2.1)]),(((S,-S),(S,S)),[(1.45,2.05,4.4,5.2)]),(((S,S),(-S,S)),[(1.45,2.05,4.4,5.2)]),(((-S,S),(-S,-S)),[])): wall(m,a,b,1.1,H,.34,[(o_[0],o_[1],max(o_[2],1.1) if o_[2] else 1.1,o_[3]) for o_ in op],'conc','extconc',ext=(.17,.17),step=.5,jit=.02)
     m.box((5.3,5.3,.26),(0,0,H+.13),'extconc',b=.03)
+    for (a,b),op in((((-S,-S),(S,-S)),[(1.25,2.25,0,1.02)]),(((S,-S),(S,S)),[]),(((S,S),(-S,S)),[]),(((-S,S),(-S,-S)),[])): wall(m,a,b,-.3,1.02,.62,op,'conc','extform',ext=(.31,.31),step=.5,jit=.01)   # separate formed plinth with its own joint
+    for s in(-1,1): m.box((2*S+.74,.10,.07),(0,s*(S+.32),1.055),'conc',b=.012); m.box((.10,2*S+.74,.07),(s*(S+.32),0,1.055),'conc',b=.012); m.grid(lambda a,b,s=s:((a-.5)*(2*S+.7),s*(S+.33+b*.55*(1 if s>0 else 1)),.02+.30*(1-b)**2*(.6+.4*math.sin(a*9+s))) if s<0 else ((.5-a)*(2*S+.7),S+.33+b*.55,.02+.30*(1-b)**2*(.6+.4*math.sin(a*7))),30,8,'snow')
     for a,b in(((-S,-S),(S,-S)),((S,-S),(S,S)),((S,S),(-S,S)),((-S,S),(-S,-S))):
         op=[(.45,3.05,H+1.35,H+1.85)]+([(1.3,2.2,H+.26,H+2.2)] if a==(-S,S) else []); op=[(1.3,2.2,H+.26,H+2.2)] if a==(-S,S) else op
         wall(m,a,b,H+.26,H+2.75,.26,op,'conc','extconc',ext=(.13,.13),step=.5,jit=.015)
@@ -115,7 +117,13 @@ def SteamPipeRun(v):   # 6 m bay of rag-wrapped twin heating mains on a steel st
     [m.lathe([(.0005,-m.r.uniform(.1,.45)),(.012,-.04),(.02,0)],7,'ice',(m.r.uniform(-2.9,2.9),m.r.choice([-.27,.25]),4.18),cap=(0,0)) for _ in range(16)]; return m
 @prop(1)
 def Boiler(v):   # 3.4 m fire tube boiler, length along Y, door at -Y
-    m=MB(890); R=1.0; m.push((0,0,1.35),(pi/2,0,0)); m.lathe([(.001,-1.85),(.5,-1.82),(.85,-1.72),(R,-1.6),(R,-.6),(R+.02,-.58),(R+.02,-.5),(R,-.48),(R,.5),(R+.02,.52),(R+.02,.6),(R,.62),(R,1.6),(R+.05,1.6),(R+.05,1.68),(.001,1.68)],56,'ironL',cap=(0,0)); m.pop()
+    m=MB(890); R=1.0; m.push((0,0,1.35),(pi/2,0,0)); m.lathe([(.001,-1.85),(.5,-1.82),(.85,-1.72),(R,-1.6),(R,-.6),(R+.02,-.58),(R+.02,-.5),(R,-.48),(R,.5),(R+.02,.52),(R+.02,.6),(R,.62),(R,1.6),(R+.05,1.6),(R+.05,1.68),(.001,1.68)],56,'boilerskin',cap=(0,0)); m.pop()
+    U=[]; k_=0; V_=m.v[-1]
+    for f_ in m.f: 
+        ps=V_[list(f_)]; end=max(abs(ps[:,1]))>1.59 and (abs(ps[:,1]).max()-abs(ps[:,1]).min()>1e-6 or ps[:,1].min()>1.6 or ps[:,1].max()<-1.6)
+        U+=[(p_[0]/1.+.5,(p_[2])/1.) for p_ in ps] if end else m.uv[k_:k_+len(f_)]; k_+=len(f_)
+    m.uv=U
+    m.raw([(0,-1.845,1.35)]+[(.52*math.cos(t),-1.822,1.35+.52*math.sin(t)) for t in np.linspace(0,2*pi,37)[:-1]]+[(1.0*math.cos(t),-1.625,1.35+1.0*math.sin(t)) for t in np.linspace(0,2*pi,37)[:-1]] if 0 else [],[],'boilerskin') if 0 else None
     [m.box((1.7,.35,.55),(0,y,.27),'conc',b=.02) for y in(-1.1,1.1)]
     for x,z,s in((-.42,1.0,.30),(.42,1.0,.30)): m.lathe([(s,0),(s,.04),(s-.06,.08),(.001,.09)],30,'soot',(x,-1.68,z),(pi/2,0,0),cap=(0,0)); m.box((.5,.02,.05),(x,-1.79,z),'iron'); [m.box((.26,.004,.012),(x,-1.772,z-.12+k*.022),'ember',b=0) for k in range(4)]
     for k in range(26): a=k*2*pi/26; m.rivet((.98*math.cos(a)+.03*math.cos(a),-1.69,1.35+1.0*math.sin(a)),.016,'y','iron',-1)
@@ -134,7 +142,7 @@ def Workbench(v):
     return m
 @prop(1)
 def ChimneyStack(v):   # 18 m brick stack
-    m=MB(920); m.lathe([(1.15,0),(1.15,1.2),(1.05,1.25),(.72,17.2),(.82,17.3),(.82,17.8),(.70,18),(.55,18),(.55,17)],32,'extconc',cap=(0,0)); [m.lathe([(R:=1.06-.0207*z+.006,z),(R+.012,z),(R+.012,z+.08),(R,z+.08)],32,'iron',cap=(0,0)) for z in(3,6,9,12,15)]; [m.tube([(1.10-.0207*z,-.2,z),(1.28-.0207*z,-.2,z),(1.28-.0207*z,.2,z),(1.10-.0207*z,.2,z)],.012,'iron',6,1) for z in np.arange(2,17,.4)]; return m
+    m=MB(920); XB='clinker'; m.lathe([(1.15,0),(1.15,1.2),(1.05,1.25),(.72,17.2),(.82,17.3),(.82,17.8),(.70,18),(.55,18),(.55,17)],32,'clinker',cap=(0,0)); [m.lathe([(R:=1.06-.0207*z+.006,z),(R+.012,z),(R+.012,z+.08),(R,z+.08)],32,'iron',cap=(0,0)) for z in(3,6,9,12,15)]; [m.tube([(1.10-.0207*z,-.2,z),(1.28-.0207*z,-.2,z),(1.28-.0207*z,.2,z),(1.10-.0207*z,.2,z)],.012,'iron',6,1) for z in np.arange(2,17,.4)]; return m
 @prop(1)
 def RoofChimney(v): m=MB(925); m.box((.62,.62,1.9),(0,0,.95),'extconc',b=.02); m.box((.76,.76,.10),(0,0,1.9),'conc',b=.02); m.lathe([(.13,0),(.12,.4),(.10,.4),(.10,.1)],20,'soot',(0,0,1.95),cap=(1,0)); return m
 @prop(1)
@@ -151,9 +159,12 @@ def Flagpole(v): m=MB(945); m.box((.9,.9,.5),(0,0,.25),'extconc',b=.02); m.lathe
 def Snowdrift(v):
     m=MB(950+v); L,W,H=[(5,1.5,.65),(3.4,1.7,.5),(4.2,1.2,.85)][v]; ph=v*2.1   # against a wall on +Y side
     m.grid(lambda u,w:((u-.5)*L,-(1-w)*W,(H*(math.sin(pi*u)**.6)*w**1.7*(1+.18*math.sin(u*11+ph))+.02*math.sin(u*23)*math.sin(w*9)-.02)),60,26,'snow'); return m
-@prop(2)
+@prop(4)
 def Icicles(v):  # 2.5 m eave strip
-    m=MB(960+v); [m.lathe([(.0006,-m.r.uniform(.12,.65)),(.010,-.08),(.018,0)],7,'ice',(m.r.uniform(-1.25,1.25),m.r.uniform(-.02,.02),0),cap=(0,0),dent=.05) for _ in range(26)]; return m
+    m=MB(960+v); r=m.r; cs=[[-.7],[.2,.9],[-.1],[-.9,.5]][v]   # tight groups under a run-off point, bare eave between
+    for c_ in cs:
+        for _ in range([11,7,6,8][v]): d=r.gauss(0,.20); m.lathe([(.0006,-max(.05,r.uniform(.25,.8)*math.exp(-(d/.22)**2))),(.010,-.05),(.018,0)],7,'ice',(c_+d,r.uniform(-.02,.02),0),cap=(0,0),dent=.05)
+    return m
 @prop(1)
 def FreightLiftCage(v):   # 5.1 x 5.1 shaft with gates, front -> +Y
     m=MB(970); S=2.45; [m.box((.12,.12,3.6),(sx*S,sy*S,1.8),'iron',b=.004) for sx in(-1,1) for sy in(-1,1)]

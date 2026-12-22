@@ -6,8 +6,6 @@ def f(p):
     if '_Height' in n: im=cv2.resize(im,None,fx=.5,fy=.5,interpolation=cv2.INTER_AREA); cv2.imwrite(O+n,im)
     elif n.endswith('png'): cv2.imwrite(O+n,im)
     else:
-        q=88 if '_Normal' in n else 84 if '_AO' in n else 92
-        if 'BaseColor' in n: 
-            import shutil; shutil.copy(p,O+n); return
+        q=88 if '_Normal' in n else 84 if '_AO' in n else 86 if '_Rough' in n else 92
         cv2.imwrite(O+n,im,[cv2.IMWRITE_JPEG_QUALITY,q,cv2.IMWRITE_JPEG_SAMPLING_FACTOR,cv2.IMWRITE_JPEG_SAMPLING_FACTOR_444])
-with ThreadPoolExecutor(4) as e: list(e.map(f,glob.glob('out/textures/*')))
+with ThreadPoolExecutor(4) as e: list(e.map(f,['out/textures/'+u for u in open('used.txt').read().split()]))

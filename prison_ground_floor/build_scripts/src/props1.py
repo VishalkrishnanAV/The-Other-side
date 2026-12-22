@@ -74,7 +74,7 @@ def BlanketDraped(v):
     def f(u,w):
         x=(u-.5)*L;y=(w-.5)*W; z=.30+.07*math.sin(7*x+ph[0]+2*y)*math.sin(6*y+ph[1])+.045*math.sin(15*x+ph[2]-6*y)+.03*math.sin(19*y+ph[3]+5*x)
         k=1-.10*abs(math.sin(4*x+ph[4])); return (cx+x*math.cos(a)*k-y*math.sin(a),cy+x*math.sin(a)*k+y*math.cos(a)*k,z)
-    return simcloth('b',f,84,int(84*W/L),'quilt' if v!=3 else 'wool',[base],50,.011,uvs=lambda u,w,p:(u*L,w*W),stiff=[3,2,4,.8][v])
+    return simcloth('b',f,46,int(46*W/L),'quilt' if v!=3 else 'wool',[base],50,.011,uvs=lambda u,w,p:(u*L,w*W),stiff=[3,2,4,.8][v])
 @prop(2)
 def BlanketFolded(v):
     m=MB(40+v); mat='quilt' if v==0 else 'wool'; w,d=.46,.34; t=.026
@@ -110,7 +110,7 @@ def strawblades(m,n,fn,l=(.05,.26),w=(.0016,.0034)):
     m.raw(V,F,'straw',uv=U)
 @prop(3)
 def StrawBunk(v):
-    m=MB(50+v); strawblades(m,2600,lambda r:(lambda s,t:(s,t,0.0 if abs(s)<1.0 and abs(t)<.38 else -.138,1))(r.gauss(0,.5) if r.random()<.6 else r.uniform(-1.0,1.0),r.gauss(0,.27))); clampx(m,1.12,.47); return m
+    m=MB(50+v); strawblades(m,1500,lambda r:(lambda s,t:(s,t,0.0 if abs(s)<1.0 and abs(t)<.38 else -.138,1))(r.gauss(0,.5) if r.random()<.6 else r.uniform(-1.0,1.0),r.gauss(0,.27))); clampx(m,1.12,.47); return m
 @prop(3)
 def StrawFloor(v):
     m=MB(60+v); cx=[(m.r.uniform(-.5,.5),m.r.uniform(-.4,.4)) for _ in range(5)]
@@ -149,7 +149,7 @@ def SquatToilet(v):
     m.tube([(-L/2+.02,0,.08),(-L/2-.05,0,.10),(-L/2-.07,0,.2),(-L/2-.07,0,1.35)],.019,'pipe',12,3); m.box((.30-.05,.36,.27),(-L/2-.10,0,1.48),'enamelw' if v==0 else 'iron',b=.02); m.box((.27,.38,.02),(-L/2-.10,0,1.625),'enamelw' if v==0 else 'iron',b=.006); m.tube([(-L/2-.02,.14,1.6),(-L/2+.0,.15,1.3),(-L/2-.02,.15,.95)],.0022,'steel',6); m.lathe([(.006,0),(.012,.02),(.008,.05),(.001,.055)],10,'wood',(-L/2-.02,.15,.90)); return m
 @prop(1)
 def LowPartition(v):
-    m=MB(110); a=MB(111); wall(m,(0,0),(.76,0),0,1.05,.11,ml='cellwallB',disp=1,uo=.2); m.box((.79,.15,.05),(.38,0,1.07),'conc',b=.012); return m
+    m=MB(110); a=MB(111); wall(m,(0,0),(.76,0),0,1.05,.11,ml='render',uo=.2); m.box((.79,.15,.05),(.38,0,1.07),'conc',b=.012); return m
 @prop(2)
 def BareBulb(v):   # origin at ceiling
     m=MB(120+v); d=.42; m.lathe([(.045,0),(.045,-.012),(.03,-.026),(.012,-.03)][::-1],20,'bakelite'); r=m.r
@@ -191,7 +191,7 @@ def DrainGrate(v):
     for s in(-1,1): m.box((.50,.035,.02),(0,s*.2325,.004),'iron'); m.box((.035,.43,.02),(s*.2325,0,.004),'iron')
     for k in range(13): m.box((.014,.44,.016),(-.198+k*.033,0,.003),'iron',r=(0,0,m.r.uniform(-.01,.01) if k!=8 else .06))
     m.box((.44,.012,.012),(0,0,-.004),'iron'); m.quad([(-.22,-.22,-.004),(.22,-.22,-.004),(.22,.22,-.004),(-.22,.22,-.004)],'black')
-    for i in range(16): x,y=m.r.uniform(-.24,.24),m.r.uniform(-.24,.24); a=m.r.uniform(0,3); s=m.r.uniform(.015,.05); ph=m.r.uniform(0,6); m.grid(lambda u,w:(x+(u-.5)*s*2*math.cos(a)-(w-.5)*s*math.sin(a),y+(u-.5)*s*2*math.sin(a)+(w-.5)*s*math.cos(a),.016+.012*math.sin(u*5+ph)*math.sin(w*4+ph)+.008),6,4,m.r.choice(['paper','rag','linen']))
+    for i in range(9): x,y=m.r.uniform(-.24,.24),m.r.uniform(-.24,.24); a=m.r.uniform(0,3); s=m.r.uniform(.015,.05); ph=m.r.uniform(0,6); m.grid(lambda u,w:(x+(u-.5)*s*2*math.cos(a)-(w-.5)*s*math.sin(a),y+(u-.5)*s*2*math.sin(a)+(w-.5)*s*math.cos(a),.016+.012*math.sin(u*5+ph)*math.sin(w*4+ph)+.008),6,4,m.r.choice(['mud','rag','mud','straw']))
     strawblades(m,60,lambda r:(r.gauss(0,.12),r.gauss(0,.12),.013,.3),(.04,.12)); return m
 @prop(1)
 def CastIronStove(v):  # flue rises to 2.35 then turns to wall (-Y)
@@ -243,9 +243,9 @@ def PlankTable(v): return tablemb(1.25,.68,.78,seed=190)
 @prop(1)
 def LongTable(v): return tablemb(2.4,.85,.77,seed=191)
 @prop(1)
-def CardTable(v): return tablemb(3.0,1.48,.76,seed=192)
-@prop(1)
-def VisitTable(v): return tablemb(3.07,1.0,.76,seed=193)
+def CardTable(v): return tablemb(1.55,.92,.76,mat='cardwood',seed=192)   # shrunk so every player reaches the centre
+@prop(2)
+def VisitTable(v): return tablemb(3.07,[1.0,.80][v],.76,seed=193+v)   # v1 contact station, 20 cm shallower
 @prop(2)
 def Stool(v):
     m=MB(200+v)
