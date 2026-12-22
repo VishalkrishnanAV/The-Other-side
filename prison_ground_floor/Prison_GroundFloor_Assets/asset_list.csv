@@ -1,0 +1,617 @@
+folder,asset,placed_in_scene,triangles,size_x_m,size_y_m,size_z_m,materials
+Props,SM_AmmoCrates,6,1722,1.24,0.44,0.48,M_green M_steel M_planks M_rag M_paint_white
+Props,SM_BareBulb_A,181,2266,0.84,0.72,0.58,M_bakelite M_rag M_brass M_bulb M_sootdecal
+Props,SM_BareBulb_B,40,2266,0.84,0.72,0.58,M_bakelite M_rag M_brass M_bulboff M_sootdecal
+Props,SM_BarredWindow_312,2,2332,3.22,0.47,1.33,M_planks M_frost M_card M_iron M_conc M_snow
+Props,SM_BarredWindow_415,4,2788,4.26,0.47,1.33,M_planks M_frost M_iron M_conc M_snow
+Props,SM_BarredWindow_468,4,3192,4.78,0.47,1.33,M_planks M_frost M_card M_iron M_conc M_snow
+Props,SM_BarredWindow_571,4,3616,5.82,0.47,1.33,M_planks M_frost M_iron M_conc M_snow
+Props,SM_Bench_A,21,1040,1.8,0.34,0.47,M_planks
+Props,SM_Bench_B,42,1040,2.4,0.34,0.47,M_planks
+Props,SM_BlanketDraped_A,48,92464,1.32,1.01,0.27,M_quilt
+Props,SM_BlanketDraped_B,32,89744,1.35,1.16,0.32,M_quilt
+Props,SM_BlanketDraped_C,35,119664,1.45,1.26,0.24,M_quilt
+Props,SM_BlanketDraped_D,24,76144,1.41,0.87,0.26,M_wool
+Props,SM_BlanketFolded_A,39,12480,0.48,0.37,0.13,M_quilt
+Props,SM_BlanketFolded_B,24,12480,0.48,0.36,0.13,M_wool
+Props,SM_Boiler,3,6288,3.59,4.2,3.78,M_ironL M_conc M_soot M_iron M_ember M_paper M_brass M_black M_rag M_pipe M_rustpaint
+Props,SM_CableSag_A,15,2404,5.02,0.05,0.21,M_rubber M_rag M_iron
+Props,SM_CableSag_B,26,3132,5.02,0.06,0.21,M_rubber M_rag M_iron
+Props,SM_CableSag_C,25,4056,5.02,0.13,0.76,M_rubber M_rag M_iron M_bakelite
+Props,SM_CagedLamp_A,94,2566,0.8,0.8,0.23,M_iron M_bulb M_sootdecal
+Props,SM_CagedLamp_B,5,2566,0.8,0.8,0.23,M_iron M_glass M_sootdecal
+Props,SM_CardTable,1,2824,3.01,1.48,0.77,M_planks
+Props,SM_CastIronStove,14,3996,0.98,0.98,2.65,M_soot M_ember M_steel M_iron M_coal
+Props,SM_CeilingChain,3,4488,0.2,0.2,1.38,M_iron M_steel
+Props,SM_CellCeiling_1,50,3456,2.5,3.34,0.01,M_ceiling
+Props,SM_CellCeiling_2,50,3456,2.5,3.34,0.01,M_ceiling
+Props,SM_CellCeiling_3,50,3456,2.5,3.34,0.01,M_ceiling
+Props,SM_CellCeiling_4,50,3456,2.5,3.34,0.01,M_ceiling
+Props,SM_CellDoorFrame,200,872,0.94,0.26,2.03,M_doorsteel M_steel M_iron
+Props,SM_CellDoor_A,46,10558,0.89,0.12,1.94,M_doorsteel M_iron M_steel M_brass M_black
+Props,SM_CellDoor_B,49,10558,0.89,0.12,1.94,M_doorsteel M_iron M_steel M_black
+Props,SM_CellDoor_C,45,10558,0.89,0.12,1.94,M_doorsteel M_iron M_steel M_brass M_black
+Props,SM_CellDoor_D,60,10558,0.89,0.12,1.94,M_doorsteel M_iron M_steel M_black
+Props,SM_CellShell_1_L,20,113124,2.57,3.65,3.45,M_hallwall M_cellwallA M_conc M_extconc M_cellwallB M_floor
+Props,SM_CellShell_1_R,20,113124,2.57,3.65,3.45,M_cellwallA M_hallwall M_conc M_extconc M_cellwallB M_floor
+Props,SM_CellShell_2_L,20,113124,2.57,3.65,3.45,M_hallwall M_cellwallB M_conc M_extconc M_cellwallA M_floor
+Props,SM_CellShell_2_R,20,113124,2.57,3.65,3.45,M_cellwallB M_hallwall M_conc M_extconc M_cellwallA M_floor
+Props,SM_CellShell_3_L,10,113124,2.57,3.65,3.45,M_hallwall M_cellwallA M_conc M_extconc M_cellwallB M_floor
+Props,SM_CellShell_3_R,10,113124,2.57,3.65,3.45,M_cellwallA M_hallwall M_conc M_extconc M_cellwallB M_floor
+Props,SM_CellShell_4_L,10,113124,2.57,3.65,3.45,M_hallwall M_cellwallB M_conc M_extconc M_cellwallA M_floor
+Props,SM_CellShell_4_R,10,113124,2.57,3.65,3.45,M_cellwallB M_hallwall M_conc M_extconc M_cellwallA M_floor
+Props,SM_CellShell_5_L,10,113124,2.57,3.65,3.45,M_hallwall M_cellwallB M_conc M_extconc M_floor
+Props,SM_CellShell_5_R,10,113124,2.57,3.65,3.45,M_cellwallB M_hallwall M_conc M_extconc M_floor
+Props,SM_CellShell_6_L,10,113124,2.57,3.65,3.45,M_hallwall M_cellwallA M_conc M_extconc M_floor
+Props,SM_CellShell_6_R,10,113124,2.57,3.65,3.45,M_cellwallA M_hallwall M_conc M_extconc M_floor
+Props,SM_CellShell_7_L,10,113124,2.57,3.65,3.45,M_hallwall M_cellwallB M_conc M_extconc M_floor
+Props,SM_CellShell_7_R,10,113124,2.57,3.65,3.45,M_cellwallB M_hallwall M_conc M_extconc M_floor
+Props,SM_CellShell_8_L,10,113124,2.57,3.65,3.45,M_hallwall M_cellwallA M_conc M_extconc M_floor
+Props,SM_CellShell_8_R,10,113124,2.57,3.65,3.45,M_cellwallA M_hallwall M_conc M_extconc M_floor
+Props,SM_CellWindow_A,118,2216,1.29,0.22,0.59,M_planks M_frost M_snow M_iron M_ice
+Props,SM_CellWindow_B,102,2132,1.29,0.22,0.59,M_planks M_frost M_snow M_iron M_ice
+Props,SM_CellWindow_C,82,2164,1.29,0.22,0.59,M_planks M_frost M_snow M_iron M_ice
+Props,SM_CoalPile,3,21960,6.29,4.56,1.7,M_coal M_snow
+Props,SM_CoalScuttle,16,1026,0.34,0.34,0.33,M_iron M_coal
+Props,SM_CoatHooks,7,19904,2.2,0.24,0.84,M_wood M_steel M_cotton M_canvas
+Props,SM_CompoundGateLeaf,4,3340,2.48,0.17,4.29,M_rustpaint M_iron
+Props,SM_ConcertinaWire,157,3376,4.0,0.84,0.68,M_iron M_steel
+Props,SM_CookingRange,1,3134,4.25,1.13,3.6,M_tilewall M_conc M_soot M_food M_steel M_ember M_galv M_planks
+Signs_Decals,SM_Decal_key_scratch,1,2,0.42,0.0,0.29,M_scratch
+Signs_Decals,SM_Decal_msg1_scratch,29,2,0.42,0.0,0.29,M_scratch
+Signs_Decals,SM_Decal_msg2_scratch,29,2,0.42,0.0,0.29,M_scratch
+Signs_Decals,SM_Decal_msg3_scratch,25,2,0.42,0.0,0.29,M_scratch
+Signs_Decals,SM_Decal_msg4_scratch,29,2,0.42,0.0,0.29,M_scratch
+Signs_Decals,SM_Decal_stain0_scratch,1,2,1.2,0.0,0.82,M_scratch
+Signs_Decals,SM_Decal_stain1_scratch,1,2,1.2,0.0,0.82,M_scratch
+Signs_Decals,SM_Decal_sun_scratch,30,2,0.42,0.0,0.29,M_scratch
+Signs_Decals,SM_Decal_tally1_scratch,25,2,0.42,0.0,0.29,M_scratch
+Signs_Decals,SM_Decal_tally2_scratch,32,2,0.42,0.0,0.29,M_scratch
+Signs_Decals,SM_Decal_wall0_paint_red,13,2,2.1,0.0,0.24,M_paint_red
+Signs_Decals,SM_Decal_wall1_paint_red,6,2,2.1,0.0,0.24,M_paint_red
+Signs_Decals,SM_Decal_wall2_paint_red,6,2,2.1,0.0,0.24,M_paint_red
+Props,SM_Desk,9,748,1.5,0.75,0.74,M_wood M_brass M_leather
+Props,SM_DeskClutter_A,9,1462,1.31,0.47,0.41,M_signs M_card M_leather M_black M_glass M_steel M_white M_green M_bulb
+Props,SM_DeskClutter_B,9,1462,1.31,0.52,0.41,M_signs M_card M_leather M_black M_glass M_steel M_white M_green M_bulb
+Props,SM_DeskClutter_C,9,1462,1.31,0.55,0.41,M_signs M_card M_leather M_black M_glass M_steel M_white M_green M_bulb
+Props,SM_DieselGenerator,3,4008,4.46,1.5,3.42,M_iron M_green M_steel M_soot M_paper M_red_led M_white M_rubber
+Props,SM_DrainGrate,70,2282,0.55,0.6,0.05,M_iron M_black M_paper M_rag M_linen M_straw
+Props,SM_ElectricFence,122,3368,5.18,0.51,3.51,M_extconc M_porcelain M_steel M_signs
+Props,SM_EnamelBowl_A,79,2336,0.21,0.21,0.06,M_enamelb M_enamelw
+Props,SM_EnamelBowl_B,70,2396,0.21,0.21,0.06,M_enamelb M_food M_enamelw
+Props,SM_EnamelBowl_C,65,2336,0.21,0.21,0.06,M_enamelw M_black
+Props,SM_ExamBed,4,8148,0.84,1.86,1.11,M_enamelL M_linen M_wool
+Props,SM_FieldRadio,2,1236,0.69,0.38,1.25,M_green M_iron M_paper M_black M_bakelite M_rubber M_steel
+Props,SM_FilingCabinet_A,8,444,0.46,0.63,1.32,M_green M_steel M_paper
+Props,SM_FilingCabinet_B,7,444,0.46,0.85,1.32,M_green M_steel M_paper
+Props,SM_FireBucketStand,13,2300,1.1,0.31,0.55,M_planks M_rustpaint M_steel M_conc
+Props,SM_FireHose,1,4132,1.26,2.13,1.55,M_rustpaint M_canvas M_brass
+Props,SM_FloodlightMast,6,2264,1.79,0.55,8.17,M_iron M_extconc M_green M_glass M_bulb
+Props,SM_FloorRepairPatch,1,235,1.23,0.86,0.01,M_patch
+Props,SM_FluorescentFixture_A,61,1320,1.26,0.26,0.18,M_enamelL M_tube M_white M_steel M_iron M_rubber
+Props,SM_FluorescentFixture_B,26,1320,1.26,0.26,0.18,M_enamelL M_tube M_white M_steel M_iron M_rubber
+Props,SM_FluorescentFixture_C,5,1320,1.26,0.26,0.18,M_enamelL M_tubedim M_white M_steel M_iron M_rubber
+Props,SM_GalleryCeiling,10,16740,25.1,2.7,0.01,M_ceiling
+Props,SM_GalleryEndWalls,10,1888,25.55,9.98,3.42,M_cellwallA M_extconc M_conc
+Props,SM_GalleryFloor,10,35112,25.1,2.54,0.0,M_floor
+Props,SM_GalleryRoof,10,218016,25.9,10.85,2.02,M_roof M_snow M_extconc M_conc
+Props,SM_GateAFrame,1,3480,3.96,0.51,3.2,M_rustpaint M_steel M_iron M_red_led M_signs
+Props,SM_GateALeaf,2,6912,1.82,0.32,2.78,M_rustpaint M_steel M_iron
+Props,SM_GrilleGate,10,3860,2.52,1.13,2.88,M_iron M_green M_steel M_black
+Props,SM_HandCart,5,5912,2.36,1.1,0.81,M_planks M_iron M_burlap
+Props,SM_HeightChart,2,60,1.9,0.01,2.3,M_white M_signs M_linen
+Props,SM_IVStand,2,1080,0.38,0.43,1.8,M_steel M_glass M_rubber
+Props,SM_Icicles_A,171,728,2.33,0.07,0.61,M_ice
+Props,SM_Icicles_B,173,728,2.4,0.07,0.61,M_ice
+Props,SM_InstrumentTrolley,3,2984,0.66,0.46,0.9,M_enamelL M_rubber M_steel M_linen
+Props,SM_Kettle,3,854,0.27,0.21,0.24,M_soot M_steel
+Props,SM_KeyBoard,1,10644,0.9,0.05,0.7,M_wood M_brass M_steel
+Props,SM_LatrineRow,11,1976,1.19,1.25,1.74,M_conc M_porcelain M_black M_water M_pipe M_iron M_steel M_wood M_tilewall
+Props,SM_LaundryLine,3,34136,5.0,0.24,1.12,M_rag M_cotton M_linen
+Props,SM_LaundryTub,5,2194,1.15,1.15,0.85,M_galv M_water M_planks M_cotton
+Props,SM_Lockers_A,4,1232,2.19,0.52,1.92,M_green M_black M_steel M_paper
+Props,SM_Lockers_B,5,1244,2.19,0.96,1.92,M_green M_black M_steel M_paper
+Props,SM_Lockers_C,4,1848,2.19,0.52,1.92,M_green M_black M_steel M_paper M_brass
+Props,SM_LongTable,14,2124,2.41,0.85,0.78,M_planks
+Props,SM_Loudspeaker,14,982,0.34,0.48,0.33,M_green M_iron
+Props,SM_LowPartition,200,3928,0.79,0.15,1.1,M_cellwallB M_conc
+Props,SM_MeatRail,4,3660,3.0,0.31,2.05,M_iron M_steel M_linen M_ice
+Props,SM_MedicineCabinet,2,3308,0.9,0.39,1.8,M_enamelL M_glass M_paper
+Signs_Decals,SM_Number_001_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_002_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_003_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_004_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_005_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_006_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_007_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_008_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_009_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_010_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_011_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_012_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_013_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_014_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_015_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_016_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_017_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_018_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_019_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_020_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_021_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_022_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_023_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_024_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_025_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_026_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_027_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_028_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_029_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_030_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_031_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_032_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_033_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_034_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_035_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_036_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_037_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_038_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_039_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_040_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_041_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_042_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_043_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_044_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_045_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_046_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_047_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_048_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_049_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_050_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_051_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_052_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_053_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_054_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_055_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_056_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_057_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_058_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_059_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_060_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_061_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_062_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_063_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_064_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_065_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_066_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_067_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_068_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_069_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_070_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_071_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_072_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_073_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_074_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_075_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_076_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_077_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_078_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_079_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_080_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_081_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_082_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_083_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_084_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_085_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_086_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_087_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_088_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_089_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_090_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_091_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_092_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_093_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_094_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_095_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_096_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_097_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_098_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_099_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_100_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_101_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_102_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_103_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_104_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_105_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_106_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_107_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_108_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_109_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_110_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_111_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_112_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_113_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_114_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_115_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_116_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_117_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_118_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_119_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_120_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_121_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_122_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_123_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_124_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_125_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_126_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_127_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_128_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_129_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_130_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_131_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_132_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_133_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_134_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_135_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_136_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_137_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_138_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_139_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_140_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_141_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_142_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_143_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_144_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_145_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_146_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_147_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_148_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_149_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_150_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_151_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_152_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_153_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_154_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_155_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_156_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_157_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_158_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_159_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_160_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_161_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_162_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_163_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_164_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_165_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_166_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_167_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_168_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_169_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_170_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_171_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_172_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_173_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_174_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_175_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_176_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_177_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_178_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_179_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_180_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_181_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_182_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_183_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_184_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_185_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_186_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_187_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_188_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_189_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_190_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_191_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_192_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_193_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_194_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_195_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_196_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_197_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_198_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_199_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Signs_Decals,SM_Number_200_paint_white,1,6,0.3,0.0,0.15,M_paint_white
+Props,SM_OilDrum_A,11,1694,0.58,0.58,0.92,M_rustpaint M_steel M_snow
+Props,SM_OilDrum_B,13,1694,0.58,0.59,0.92,M_iron M_steel M_snow
+Props,SM_OilDrum_C,10,1694,0.58,0.58,0.92,M_green M_steel M_snow
+Props,SM_OverheadWires,13,1144,20.0,1.71,0.82,M_rubber
+Props,SM_PalletBunk_A,78,7776,2.05,0.83,0.15,M_planks M_iron
+Props,SM_PalletBunk_B,64,7312,2.05,0.82,0.15,M_planks M_iron
+Props,SM_PalletBunk_C,58,7776,2.06,0.82,0.15,M_planks M_iron
+Props,SM_ParcelScale,1,608,0.32,0.31,0.42,M_green M_steel M_paper M_black
+Props,SM_Parcels_A,2,792,1.44,0.39,0.41,M_card M_rag M_linen M_paper
+Props,SM_Parcels_B,1,776,1.37,0.36,0.22,M_card M_rag M_linen M_galv M_white
+Props,SM_PhotoFlood,3,490,0.54,0.62,2.1,M_steel M_bulb
+Props,SM_PipeStraight_A,124,1524,2.52,0.18,0.49,M_pipe M_iron
+Props,SM_PipeStraight_B,59,2692,2.52,0.18,0.57,M_iron M_rag M_steel
+Props,SM_PipeStraight_C,28,204,2.5,0.13,0.03,M_iron M_galv M_steel
+Props,SM_PlankTable,12,1984,1.26,0.68,0.79,M_planks
+Props,SM_PlateCamera,1,1544,0.75,0.66,1.6,M_wood M_brass M_leather M_glass M_black
+Props,SM_PlayingCards,1,1950,2.31,1.21,0.31,M_white M_signs M_glass M_food M_steel M_red
+Props,SM_PostDoorLeaf,2,4728,0.85,0.17,2.12,M_green M_iron M_frost M_steel
+Props,SM_PowerPole_A,8,976,0.63,2.0,8.4,M_planks M_porcelain M_iron
+Props,SM_PowerPole_B,7,976,0.66,2.0,8.4,M_extconc M_planks M_porcelain M_iron
+Props,SM_Radiator,30,7804,1.24,0.13,2.6,M_pipe M_brass M_iron
+Props,SM_RefuseContainer,8,5628,1.63,2.55,1.39,M_rustpaint M_rag M_planks M_galv M_card M_linen
+Props,SM_RestraintChair,1,5348,0.64,0.64,1.25,M_iron M_planks M_steel M_leather
+Props,SM_RifleRack,6,9908,2.44,0.38,1.35,M_planks M_black M_wood M_canvas M_steel M_brass
+Props,SM_RoofChimney,20,226,0.76,0.76,2.35,M_extconc M_conc M_soot
+Props,SM_RoomDoorFrame,30,440,1.47,0.23,2.22,M_green M_steel
+Props,SM_RoomDoor_A,25,4728,1.31,0.17,2.12,M_green M_iron M_frost M_steel
+Props,SM_RoomDoor_B,5,4256,1.31,0.17,2.12,M_rustpaint M_steel M_iron
+Props,SM_RotaryPhone,17,4444,0.38,0.29,0.16,M_bakelite M_steel M_paper M_black M_rubber
+Props,SM_RoundColumn,8,572,0.8,0.8,3.6,M_conc M_green
+Props,SM_SackPile_A,5,10272,1.28,0.71,0.58,M_burlap
+Props,SM_SackPile_B,1,6848,0.9,0.69,0.4,M_burlap
+Props,SM_SackPile_C,3,15408,1.81,0.71,0.59,M_burlap
+Props,SM_SawnTimber,2,3220,2.77,1.01,0.28,M_planks
+Props,SM_ServiceDoorLeaf_200_250,2,5248,0.99,0.19,2.45,M_rustpaint M_iron M_frost M_steel
+Props,SM_ServiceDoorLeaf_200_250_Frame,1,176,2.05,0.44,2.51,M_iron M_steel
+Props,SM_ServiceDoorLeaf_210_250,4,5248,1.04,0.19,2.45,M_rustpaint M_iron M_frost M_steel
+Props,SM_ServiceDoorLeaf_210_250_Frame,1,176,2.15,0.44,2.51,M_iron M_steel
+Props,SM_ServiceDoorLeaf_210_250_Frame.001,1,176,2.15,0.44,2.51,M_iron M_steel
+Props,SM_ServiceDoorLeaf_400_275,2,5680,1.99,0.19,2.7,M_rustpaint M_iron M_frost M_steel
+Props,SM_ServiceDoorLeaf_400_275_Frame,1,176,4.05,0.44,2.76,M_iron M_steel
+Props,SM_ServingCounter,1,28718,3.0,0.7,1.5,M_planks M_enamelb M_enamelw M_galv M_food M_steel
+Props,SM_ShedDoorLeaf_32,4,5856,1.6,0.18,3.25,M_rustpaint M_steel M_iron
+Props,SM_ShedDoorLeaf_36,2,5856,1.8,0.18,3.25,M_rustpaint M_steel M_iron
+Props,SM_ShedDoorLeaf_42,4,5856,2.1,0.18,3.25,M_rustpaint M_steel M_iron
+Props,SM_Shelving_A,6,8272,2.2,0.55,2.1,M_iron M_leather M_paper M_green M_card M_red
+Props,SM_Shelving_B,12,4004,2.28,0.55,2.1,M_iron M_leather M_brass M_card M_paper M_wool M_canvas
+Props,SM_Shelving_C,5,27788,2.27,0.55,2.1,M_iron M_planks M_burlap
+Props,SM_Shelving_D,5,5412,2.2,0.55,2.1,M_iron M_linen M_cotton
+Props,SM_Shelving_E,13,3392,2.2,0.55,2.1,M_iron M_steel M_green M_planks M_galv
+Signs_Decals,SM_Sign_arm_A1,4,46,0.42,0.01,0.42,M_iron M_signs
+Signs_Decals,SM_Sign_arm_A2,4,46,0.42,0.01,0.42,M_iron M_signs
+Signs_Decals,SM_Sign_arm_A3,4,46,0.42,0.01,0.42,M_iron M_signs
+Signs_Decals,SM_Sign_arm_A4,4,46,0.42,0.01,0.42,M_iron M_signs
+Signs_Decals,SM_Sign_arm_A5,4,46,0.42,0.01,0.42,M_iron M_signs
+Signs_Decals,SM_Sign_danger,1,46,0.6,0.01,0.38,M_iron M_signs
+Signs_Decals,SM_Sign_doc_parcel,1,46,0.45,0.01,0.63,M_iron M_signs
+Signs_Decals,SM_Sign_doc_rules,6,46,0.45,0.01,0.63,M_iron M_signs
+Signs_Decals,SM_Sign_doc_visit,1,46,0.45,0.01,0.63,M_iron M_signs
+Signs_Decals,SM_Sign_map_block,3,46,1.1,0.01,0.78,M_iron M_signs
+Signs_Decals,SM_Sign_nosmoke,1,46,0.6,0.01,0.38,M_iron M_signs
+Signs_Decals,SM_Sign_poster_star,5,46,1.3,0.01,1.67,M_iron M_signs
+Signs_Decals,SM_Sign_room_admission,1,46,0.66,0.01,0.2,M_iron M_signs
+Signs_Decals,SM_Sign_room_armoury,1,46,0.66,0.01,0.2,M_iron M_signs
+Signs_Decals,SM_Sign_room_bath,1,46,0.66,0.01,0.2,M_iron M_signs
+Signs_Decals,SM_Sign_room_boiler,1,46,1.1,0.01,0.33,M_iron M_signs
+Signs_Decals,SM_Sign_room_changing,1,46,0.66,0.01,0.2,M_iron M_signs
+Signs_Decals,SM_Sign_room_cold,1,46,0.66,0.01,0.2,M_iron M_signs
+Signs_Decals,SM_Sign_room_delivery,1,46,1.1,0.01,0.33,M_iron M_signs
+Signs_Decals,SM_Sign_room_dry,1,46,0.66,0.01,0.2,M_iron M_signs
+Signs_Decals,SM_Sign_room_duty,1,46,0.66,0.01,0.2,M_iron M_signs
+Signs_Decals,SM_Sign_room_exam,1,46,0.66,0.01,0.2,M_iron M_signs
+Signs_Decals,SM_Sign_room_generator,1,46,1.1,0.01,0.33,M_iron M_signs
+Signs_Decals,SM_Sign_room_guard,2,46,0.66,0.01,0.2,M_iron M_signs
+Signs_Decals,SM_Sign_room_holding,1,46,0.66,0.01,0.2,M_iron M_signs
+Signs_Decals,SM_Sign_room_intake,1,46,0.66,0.01,0.2,M_iron M_signs
+Signs_Decals,SM_Sign_room_interrogation,1,46,0.66,0.01,0.2,M_iron M_signs
+Signs_Decals,SM_Sign_room_kit,1,46,0.66,0.01,0.2,M_iron M_signs
+Signs_Decals,SM_Sign_room_kitchen,2,46,0.66,0.01,0.2,M_iron M_signs
+Signs_Decals,SM_Sign_room_latrines,1,46,0.66,0.01,0.2,M_iron M_signs
+Signs_Decals,SM_Sign_room_laundry,1,46,0.66,0.01,0.2,M_iron M_signs
+Signs_Decals,SM_Sign_room_lift,1,46,0.7,0.01,0.21,M_iron M_signs
+Signs_Decals,SM_Sign_room_parcel,1,46,0.66,0.01,0.2,M_iron M_signs
+Signs_Decals,SM_Sign_room_post,1,46,0.7,0.01,0.21,M_iron M_signs
+Signs_Decals,SM_Sign_room_property,1,46,0.66,0.01,0.2,M_iron M_signs
+Signs_Decals,SM_Sign_room_reception,1,46,0.66,0.01,0.2,M_iron M_signs
+Signs_Decals,SM_Sign_room_refuse,1,46,1.1,0.01,0.33,M_iron M_signs
+Signs_Decals,SM_Sign_room_registration,1,46,0.66,0.01,0.2,M_iron M_signs
+Signs_Decals,SM_Sign_room_search,1,46,0.66,0.01,0.2,M_iron M_signs
+Signs_Decals,SM_Sign_room_staffwc,1,46,0.66,0.01,0.2,M_iron M_signs
+Signs_Decals,SM_Sign_room_store,1,46,0.62,0.01,0.19,M_iron M_signs
+Signs_Decals,SM_Sign_room_transfer,1,46,1.1,0.01,0.33,M_iron M_signs
+Signs_Decals,SM_Sign_room_visiting,2,46,0.66,0.01,0.2,M_iron M_signs
+Signs_Decals,SM_Sign_room_waiting,1,46,0.66,0.01,0.2,M_iron M_signs
+Signs_Decals,SM_Sign_room_washup,1,46,0.66,0.01,0.2,M_iron M_signs
+Signs_Decals,SM_Sign_room_waste,1,46,0.66,0.01,0.2,M_iron M_signs
+Signs_Decals,SM_Sign_room_workshop,1,46,1.1,0.01,0.33,M_iron M_signs
+Signs_Decals,SM_Sign_slogan_s1,2,46,3.4,0.01,0.43,M_iron M_signs
+Signs_Decals,SM_Sign_slogan_s2,2,46,4.2,0.01,0.52,M_iron M_signs
+Signs_Decals,SM_Sign_slogan_s3,2,46,4.2,0.01,0.52,M_iron M_signs
+Signs_Decals,SM_Sign_slogan_s4,2,46,3.4,0.01,0.43,M_iron M_signs
+Signs_Decals,SM_Sign_stop,3,46,0.55,0.01,0.35,M_iron M_signs
+Props,SM_SinkTrough_A,4,2284,2.4,0.63,1.26,M_galv M_conc M_pipe M_brass M_water
+Props,SM_SinkTrough_B,6,2284,2.4,0.63,1.26,M_conc M_pipe M_brass M_water
+Props,SM_SleepingMat_A,64,11924,1.86,0.72,0.06,M_mat M_linen
+Props,SM_SleepingMat_B,59,11924,1.86,0.72,0.06,M_mat M_linen
+Props,SM_SleepingMat_C,77,11924,1.86,0.72,0.06,M_mat M_linen
+Props,SM_SlopBucket_A,72,3172,0.33,0.33,0.45,M_galv M_water M_steel
+Props,SM_SlopBucket_B,62,3172,0.33,0.33,0.34,M_galv M_water M_steel
+Props,SM_SlopBucket_C,75,3172,0.34,0.33,0.32,M_galv M_food M_steel
+Props,SM_Snowdrift_A,72,3120,5.0,1.5,0.71,M_snow
+Props,SM_Snowdrift_B,55,3120,3.4,1.7,0.6,M_snow
+Props,SM_Snowdrift_C,51,3120,4.2,1.2,0.96,M_snow
+Props,SM_SquatToilet_A,117,1872,0.75,0.38,1.67,M_porcelain M_black M_water M_pipe M_enamelw M_steel M_wood
+Props,SM_SquatToilet_B,83,1872,0.75,0.38,1.67,M_porcelain M_black M_water M_pipe M_iron M_steel M_wood
+Props,SM_SteamPipeRun,8,12716,6.16,1.3,4.59,M_iron M_extconc M_rag M_steel M_snow M_ice
+Props,SM_SteelBeam,182,100,1.0,0.12,0.22,M_iron
+Props,SM_SteelBeam_Gallery,40,100,0.12,2.62,0.22,M_iron
+Props,SM_Stool_A,9,900,0.36,0.36,0.47,M_planks
+Props,SM_Stool_B,11,900,0.36,0.36,0.47,M_wood
+Props,SM_StrawBunk_A,61,31200,2.24,0.94,0.24,M_straw
+Props,SM_StrawBunk_B,62,31200,2.24,0.94,0.22,M_straw
+Props,SM_StrawBunk_C,77,31200,2.24,0.94,0.23,M_straw
+Props,SM_StrawFloor_A,83,5040,1.48,1.34,0.02,M_straw
+Props,SM_StrawFloor_B,82,5040,1.56,1.21,0.02,M_straw
+Props,SM_StrawFloor_C,79,5040,1.6,1.39,0.02,M_straw
+Props,SM_StrawPillow_A,69,14080,0.57,0.37,0.12,M_burlap
+Props,SM_StrawPillow_B,71,14080,0.58,0.36,0.11,M_burlap
+Props,SM_StrawPillow_C,60,14080,0.58,0.37,0.13,M_burlap
+Props,SM_Switchboard,3,5628,1.1,0.6,1.52,M_green M_bakelite M_brass M_white M_red_led M_rubber
+Props,SM_TinMug_A,119,1196,0.12,0.09,0.09,M_galv
+Props,SM_TinMug_B,89,1196,0.12,0.09,0.09,M_enamelw
+Props,SM_TrianglePier,4,792,3.79,3.79,3.6,M_block M_conc M_iron
+Props,SM_Typewriter,4,5008,0.4,0.32,0.44,M_green M_rubber M_bakelite M_steel M_signs
+Props,SM_UtilityTruck,4,35782,2.47,6.41,2.66,M_iron M_rubber M_green M_steel M_glass M_black M_canvas M_leather M_bakelite M_planks M_snow
+Props,SM_VisitScreen,4,3144,3.07,0.04,0.84,M_planks M_steel
+Props,SM_VisitTable,4,2264,3.07,1.0,0.77,M_planks
+Props,SM_WallClock,6,644,0.33,0.06,0.33,M_green M_paper M_black
+Props,SM_WallTelephone,10,720,0.23,0.15,0.54,M_bakelite M_steel M_rubber
+Props,SM_WashBasin,5,1260,0.47,0.51,1.3,M_porcelain M_pipe M_brass M_steel M_glass
+Props,SM_WasteBin_A,10,1438,2.06,2.29,0.85,M_iron M_food M_straw
+Props,SM_WasteBin_B,10,1268,1.77,2.07,0.74,M_galv M_straw
+Props,SM_WatchTower,6,9762,5.45,5.3,11.98,M_conc M_extconc M_iron M_roof M_planks M_green M_glass M_bulb M_snow
+Props,SM_WaterTrough,3,840,1.72,0.8,1.5,M_conc M_tilewall M_water M_pipe M_brass
+Props,SM_WoodChair,36,1136,0.42,0.45,0.94,M_wood
+Props,SM_WoodenCrate_A,16,4124,0.81,0.5,0.44,M_planks M_rag M_iron
+Props,SM_WoodenCrate_B,18,4124,0.99,0.77,0.39,M_planks M_rag M_iron
+Props,SM_WoodenCrate_C,18,4900,0.64,0.59,0.53,M_planks M_rag M_iron
+Props,SM_Workbench,12,2532,2.61,0.95,2.0,M_planks M_iron M_steel M_wood M_card
+Structure,SM_A1_StemCeiling,1,14,16.82,20.44,0.3,M_ceiling M_snow
+Structure,SM_A1_StemFloor,1,7,16.82,20.44,0.0,M_floor
+Structure,SM_A1_StemWalls,1,6520,17.09,20.68,3.6,M_block M_extconc
+Structure,SM_A2_StemCeiling,1,14,16.82,20.44,0.3,M_ceiling M_snow
+Structure,SM_A2_StemFloor,1,7,16.82,20.44,0.0,M_floor
+Structure,SM_A2_StemWalls,1,6520,17.09,20.68,3.6,M_block M_extconc
+Structure,SM_A3_StemCeiling,1,14,19.55,13.78,0.3,M_ceiling M_snow
+Structure,SM_A3_StemFloor,1,7,19.55,13.78,0.0,M_floor
+Structure,SM_A3_StemWalls,1,6520,19.79,14.06,3.6,M_block M_extconc
+Structure,SM_A4_StemCeiling,1,14,16.82,20.44,0.3,M_ceiling M_snow
+Structure,SM_A4_StemFloor,1,7,16.82,20.44,0.0,M_floor
+Structure,SM_A4_StemWalls,1,6520,17.09,20.68,3.6,M_block M_extconc
+Structure,SM_A5_StemCeiling,1,14,16.82,20.44,0.3,M_ceiling M_snow
+Structure,SM_A5_StemFloor,1,7,16.82,20.44,0.0,M_floor
+Structure,SM_A5_StemWalls,1,6520,17.09,20.68,3.6,M_block M_extconc
+Structure,SM_Boiler_Roof,1,195264,22.9,21.2,2.54,M_roof M_snow M_extconc M_conc
+Structure,SM_Boiler_Shell,1,7486,20.3,22.3,5.5,M_block M_extconc M_floor
+Structure,SM_Boiler_Trusses,1,624,20.02,18.14,2.31,M_planks
+Structure,SM_ChimneyStack,1,3144,2.4,2.3,18.0,M_extconc M_iron
+Structure,SM_DeliveryCourt_Ground,1,7956,15.4,23.4,0.22,M_mud
+Structure,SM_DeliveryCourt_Walls,1,2568,14.3,22.3,3.0,M_extconc M_conc
+Structure,SM_DeliveryPath,1,1806,6.4,13.1,0.24,M_mud
+Structure,SM_East_ExteriorWalls,1,24964,81.6,46.6,4.55,M_hallwall M_extconc M_conc M_adminwall M_tilewall M_cellwallB M_block
+Structure,SM_East_HallCeilings,1,134,81.0,46.0,0.0,M_ceiling
+Structure,SM_East_HallFloors,1,30,81.0,46.0,0.0,M_floor
+Structure,SM_East_RoofSlab_until_floor2,1,16,81.4,46.4,0.0,M_snow
+Structure,SM_ExteriorSteelStair,1,1852,1.3,6.69,5.15,M_iron
+Structure,SM_Flagpole,1,276,0.9,0.9,11.16,M_extconc M_steel M_rag
+Structure,SM_FreightLiftCage,1,7708,5.04,5.11,3.9,M_iron M_steel M_planks M_green M_bakelite M_red_led M_white
+Structure,SM_GateHouse_N,1,132,0.9,6.4,6.2,M_extconc
+Structure,SM_GateHouse_S,1,132,0.9,6.4,6.2,M_extconc
+Structure,SM_Generator_Roof,1,195264,22.9,17.2,2.04,M_roof M_snow M_extconc M_conc
+Structure,SM_Generator_Shell,1,6098,16.3,22.3,4.5,M_block M_extconc M_floor
+Structure,SM_Generator_Trusses,1,624,16.02,18.14,1.81,M_planks
+Structure,SM_HoldingBars,1,6020,10.7,0.05,3.55,M_iron
+Structure,SM_HubStore_Walls,1,1916,6.4,4.4,3.6,M_block M_conc
+Structure,SM_Hub_Ceiling,1,32,28.98,28.98,0.42,M_ceiling M_snow
+Structure,SM_Hub_Floor,1,10,28.98,28.98,0.0,M_floor
+Structure,SM_Hub_Walls,1,13132,29.4,29.4,4.3,M_block M_extconc
+Structure,SM_IntakeRoad,1,4094,27.0,7.0,0.45,M_mud
+Structure,SM_NorthTrack,1,5324,36.4,6.8,0.35,M_mud
+Structure,SM_Passage,1,2618,12.8,4.1,3.7,M_floor M_extconc M_block M_conc
+Structure,SM_Passage_Ceiling,1,4,12.8,4.1,0.22,M_ceiling M_snow
+Structure,SM_PerimeterWall,1,39452,192.9,128.9,6.37,M_extconc M_conc
+Structure,SM_Podium,1,2504,6.2,2.4,2.23,M_extconc M_iron M_wood M_steel M_snow
+Structure,SM_Post01_Floor,1,6,12.57,12.57,0.0,M_floordry
+Structure,SM_Post01_Glazing,1,15680,12.71,12.97,1.27,M_green M_conc M_glass M_iron
+Structure,SM_Post01_Walls,1,3888,13.01,13.01,3.6,M_adminwall M_block M_conc
+Structure,SM_Refuse_Roof,1,195264,22.9,16.2,1.73,M_roof M_snow M_extconc M_conc
+Structure,SM_Refuse_Shell,1,5014,15.3,22.3,4.1,M_block M_extconc M_floor
+Structure,SM_Refuse_Trusses,1,624,15.02,18.14,1.51,M_planks
+Structure,SM_RollCallPath,1,1806,6.4,13.1,0.33,M_mud
+Structure,SM_RollCallRail,1,704,39.05,0.05,1.25,M_iron
+Structure,SM_RollCallYard_Ground,1,20904,40.4,23.4,0.36,M_mud
+Structure,SM_Room_admission_Ceiling,1,2,10.0,9.0,0.0,M_ceiling
+Structure,SM_Room_admission_Floor,1,2,10.0,9.0,0.0,M_floordry
+Structure,SM_Room_admission_Walls,1,2252,10.2,9.2,3.65,M_adminwall M_hallwall M_conc
+Structure,SM_Room_armoury_Ceiling,1,2,9.0,9.0,0.0,M_ceiling
+Structure,SM_Room_armoury_Floor,1,2,9.0,9.0,0.0,M_floordry
+Structure,SM_Room_armoury_Walls,1,2108,9.2,9.2,3.65,M_hallwall M_conc
+Structure,SM_Room_bath_Ceiling,1,2,11.0,9.0,0.0,M_ceiling
+Structure,SM_Room_bath_Floor,1,2,11.0,9.0,0.0,M_floortile
+Structure,SM_Room_bath_Walls,1,3076,11.2,9.2,3.65,M_tilewall M_hallwall M_conc M_block
+Structure,SM_Room_changing_Ceiling,1,2,7.0,9.0,0.0,M_ceiling
+Structure,SM_Room_changing_Floor,1,2,7.0,9.0,0.0,M_floor
+Structure,SM_Room_changing_Walls,1,1820,7.2,9.2,3.65,M_block M_hallwall
+Structure,SM_Room_cold_Ceiling,1,2,8.0,9.0,0.0,M_ceiling
+Structure,SM_Room_cold_Floor,1,2,8.0,9.0,0.0,M_floortile
+Structure,SM_Room_cold_Walls,1,1320,8.2,9.1,3.65,M_tilewall M_hallwall M_conc M_block
+Structure,SM_Room_dry_Ceiling,1,2,8.0,9.0,0.0,M_ceiling
+Structure,SM_Room_dry_Floor,1,2,8.0,9.0,0.0,M_floordry
+Structure,SM_Room_dry_Walls,1,1320,8.2,9.1,3.65,M_block M_hallwall M_tilewall
+Structure,SM_Room_duty_Ceiling,1,2,8.0,9.0,0.0,M_ceiling
+Structure,SM_Room_duty_Floor,1,2,8.0,9.0,0.0,M_floordry
+Structure,SM_Room_duty_Walls,1,1320,8.2,9.1,3.65,M_adminwall M_hallwall M_conc M_tilewall
+Structure,SM_Room_exam_Ceiling,1,2,12.0,9.0,0.0,M_ceiling
+Structure,SM_Room_exam_Floor,1,2,12.0,9.0,0.0,M_floortile
+Structure,SM_Room_exam_Walls,1,3220,12.2,9.2,3.65,M_tilewall M_hallwall M_conc M_adminwall
+Structure,SM_Room_guard_Ceiling,1,2,13.0,9.0,0.0,M_ceiling
+Structure,SM_Room_guard_Floor,1,2,13.0,9.0,0.0,M_floordry
+Structure,SM_Room_guard_Walls,1,2680,13.2,9.2,3.65,M_adminwall M_hallwall M_conc
+Structure,SM_Room_holding_Ceiling,1,2,7.0,9.0,0.0,M_ceiling
+Structure,SM_Room_holding_Floor,1,2,7.0,9.0,0.0,M_floor
+Structure,SM_Room_holding_Walls,1,1820,7.2,9.2,3.65,M_cellwallB M_hallwall M_conc
+Structure,SM_Room_intake_Ceiling,1,2,11.0,9.0,0.0,M_ceiling
+Structure,SM_Room_intake_Floor,1,2,11.0,9.0,0.0,M_floor
+Structure,SM_Room_intake_Walls,1,1536,11.2,9.1,3.65,M_cellwallB M_hallwall M_conc
+Structure,SM_Room_interrogation_Ceiling,1,2,11.0,9.0,0.0,M_ceiling
+Structure,SM_Room_interrogation_Floor,1,2,11.0,9.0,0.0,M_floor
+Structure,SM_Room_interrogation_Walls,1,3076,11.2,9.2,3.65,M_cellwallB M_hallwall M_conc
+Structure,SM_Room_kit_Ceiling,1,2,8.0,9.0,0.0,M_ceiling
+Structure,SM_Room_kit_Floor,1,2,8.0,9.0,0.0,M_floordry
+Structure,SM_Room_kit_Walls,1,1320,8.2,9.1,3.65,M_hallwall M_conc M_adminwall
+Structure,SM_Room_kitchen_Ceiling,1,2,13.0,9.0,0.0,M_ceiling
+Structure,SM_Room_kitchen_Floor,1,2,13.0,9.0,0.0,M_floortile
+Structure,SM_Room_kitchen_Walls,1,2644,13.2,9.2,3.65,M_tilewall M_hallwall M_conc
+Structure,SM_Room_latrines_Ceiling,1,2,9.0,9.0,0.0,M_ceiling
+Structure,SM_Room_latrines_Floor,1,2,9.0,9.0,0.0,M_floortile
+Structure,SM_Room_latrines_Walls,1,1392,9.2,9.1,3.65,M_tilewall M_hallwall M_conc
+Structure,SM_Room_laundry_Ceiling,1,2,9.0,9.0,0.0,M_ceiling
+Structure,SM_Room_laundry_Floor,1,2,9.0,9.0,0.0,M_floortile
+Structure,SM_Room_laundry_Walls,1,2072,9.2,9.1,3.65,M_tilewall M_hallwall M_conc
+Structure,SM_Room_parcel_Ceiling,1,2,10.0,9.0,0.0,M_ceiling
+Structure,SM_Room_parcel_Floor,1,2,10.0,9.0,0.0,M_floordry
+Structure,SM_Room_parcel_Walls,1,2252,10.2,9.2,3.65,M_adminwall M_hallwall M_conc
+Structure,SM_Room_property_Ceiling,1,2,9.0,9.0,0.0,M_ceiling
+Structure,SM_Room_property_Floor,1,2,9.0,9.0,0.0,M_floordry
+Structure,SM_Room_property_Walls,1,2072,9.2,9.1,3.65,M_hallwall M_conc M_adminwall
+Structure,SM_Room_reception_Ceiling,1,2,11.0,9.0,0.0,M_ceiling
+Structure,SM_Room_reception_Floor,1,2,11.0,9.0,0.0,M_floordry
+Structure,SM_Room_reception_Walls,1,2216,11.2,9.1,3.65,M_adminwall M_hallwall M_conc M_cellwallB
+Structure,SM_Room_registration_Ceiling,1,2,11.0,9.0,0.0,M_ceiling
+Structure,SM_Room_registration_Floor,1,2,11.0,9.0,0.0,M_floordry
+Structure,SM_Room_registration_Walls,1,1536,11.2,9.1,3.65,M_adminwall M_hallwall M_conc
+Structure,SM_Room_search_Ceiling,1,2,9.0,9.0,0.0,M_ceiling
+Structure,SM_Room_search_Floor,1,2,9.0,9.0,0.0,M_floordry
+Structure,SM_Room_search_Walls,1,1392,9.2,9.1,3.65,M_adminwall M_hallwall M_conc
+Structure,SM_Room_staffwc_Ceiling,1,2,6.0,9.0,0.0,M_ceiling
+Structure,SM_Room_staffwc_Floor,1,2,6.0,9.0,0.0,M_floortile
+Structure,SM_Room_staffwc_Walls,1,1176,6.2,9.1,3.65,M_tilewall M_hallwall M_conc
+Structure,SM_Room_visiting_Ceiling,1,2,12.0,9.0,0.0,M_ceiling
+Structure,SM_Room_visiting_Floor,1,2,12.0,9.0,0.0,M_floordry
+Structure,SM_Room_visiting_Walls,1,3180,12.2,9.2,3.65,M_adminwall M_hallwall M_conc
+Structure,SM_Room_waiting_Ceiling,1,2,11.0,9.0,0.0,M_ceiling
+Structure,SM_Room_waiting_Floor,1,2,11.0,9.0,0.0,M_floordry
+Structure,SM_Room_waiting_Walls,1,2216,11.2,9.1,3.65,M_adminwall M_hallwall M_conc
+Structure,SM_Room_washup_Ceiling,1,2,9.0,9.0,0.0,M_ceiling
+Structure,SM_Room_washup_Floor,1,2,9.0,9.0,0.0,M_floortile
+Structure,SM_Room_washup_Walls,1,2108,9.2,9.2,3.65,M_tilewall M_hallwall M_conc
+Structure,SM_Room_waste_Ceiling,1,2,6.0,9.0,0.0,M_ceiling
+Structure,SM_Room_waste_Floor,1,2,6.0,9.0,0.0,M_floor
+Structure,SM_Room_waste_Walls,1,1176,6.2,9.1,3.65,M_block M_hallwall
+Structure,SM_RoundHall,1,1136,11.72,11.72,3.6,M_floortile M_brass M_red M_conc
+Structure,SM_S1_Stair,1,2176,4.9,4.48,5.23,M_conc M_steel M_iron
+Structure,SM_S1_Walls,1,1320,5.3,4.8,3.6,M_block
+Structure,SM_S2_Stair,1,2176,5.2,5.43,5.23,M_conc M_steel M_iron
+Structure,SM_S2_Walls,1,1500,5.6,5.75,3.6,M_adminwall M_conc
+Structure,SM_ServiceTrack,1,8736,62.4,6.4,0.31,M_mud
+Structure,SM_ShowerRun,1,5096,9.6,0.51,1.63,M_pipe M_steel M_iron M_brass
+Structure,SM_TEMP_S1_ShaftCap_until_floor2,1,1588,5.1,4.8,3.12,M_adminwall M_extconc M_conc M_ceiling M_snow
+Structure,SM_TEMP_S2_ShaftCap_until_floor2,1,1716,5.4,5.75,3.12,M_adminwall M_extconc M_conc M_ceiling M_snow
+Structure,SM_Terrain_Snow,1,243200,285.0,216.0,3.79,M_snow
+Structure,SM_Transfer_Roof,1,195264,22.9,15.2,1.95,M_roof M_snow M_extconc M_conc
+Structure,SM_Transfer_Shell,1,5998,14.3,22.3,4.9,M_block M_extconc M_floor
+Structure,SM_Transfer_Trusses,1,624,14.02,18.14,1.71,M_planks
+Structure,SM_VisitorsRoad,1,4094,27.0,7.0,0.54,M_mud
+Structure,SM_Workshop_Roof,1,195264,22.9,16.2,2.05,M_roof M_snow M_extconc M_conc
+Structure,SM_Workshop_Shell,1,6018,15.3,22.3,4.5,M_block M_extconc M_floor
+Structure,SM_Workshop_Trusses,1,624,15.02,18.14,1.81,M_planks

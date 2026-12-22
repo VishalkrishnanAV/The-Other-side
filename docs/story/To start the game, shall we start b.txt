@@ -1,0 +1,2196 @@
+To start the game, shall we start by making the first part of the story (which fully takes place inside walls) The story starts out with you being sentanced to prison for life in north korea, (you were caught hosting south korean drugs in your medical store) you start out the game in a court room, and the judge announces your name and crime, the chief justice sentances you to life in pyongyang's prison and guards arrive to escort you out, before which you get to meetyour friend , who promises to help you out of that hellhole, you then get the first movement that you can do manually(it was all a cutcene until then) you start out by punching the guard who try to detain yo, you obviously fail and are beaten till unconsious , then you are moved into the prison and you wakeup in the prison , where you are beaten everyday, sometimes the guards ask you to recite the poems of the supreme leader (interactive options) failing to do it properly will result in beatings but the mission continues, then a cutscene plays where you memorize the key pattern on the guards keychain and draw them out on paper, then during the visitor meeting (your friend is a high ranking nk official which is why he got to meet you)  he recieves the paper and makes a fake key, and he hands it to you in the form of food, the next meeting, you then use the key to open the door, kill the guard take his gun and shoot the guards one by one while simulataneously opening doors for other prisoners, yo do this till all the guards in the block are dead then the pov switches to the nk soldier.
+Yes. I think this is a strong way to open the game. It gives the player a reason to hate the prison, introduces the protagonist's desperation, establishes the brutality of the environment, and gives the escape a personal motivation.
+
+Most importantly, the player doesn't begin as an action hero. They begin as an ordinary person who has been stripped of almost everything.
+
+I'd develop your sequence into the first chapter like this.
+
+Chapter 1 — The Prison
+Opening chapter · First-person gameplay · Entirely inside the prison complex
+
+1. The courtroom
+London Murder Suspect Appears in Court After Spain Escape
+The game begins with a black screen.
+
+You hear footsteps, papers being moved and the sound of a courtroom settling down.
+
+The screen fades in. You're standing in front of the court, surrounded by guards.
+
+The judge reads out your name and charges. You are accused of illegally stocking and distributing prohibited South Korean pharmaceutical products through your medical store.
+
+The judge announces your sentence: life imprisonment in a Pyongyang prison facility.
+
+No dramatic music. No heroic speech. Just a sentence that destroys your life.
+
+The guards approach and prepare to escort you out.
+
+2. The last encounter
+Strafrecht advocaat in Antwerpen
+As you're being escorted, you briefly encounter your friend.
+
+He's an influential North Korean official, and somehow he's managed to arrange a visitor meeting.
+
+He tells you quietly:
+
+"Don't give up. I'll get you out of there."
+
+You don't know whether to believe him.
+
+The guards pull you away.
+
+This is where the first player-controlled action happens.
+
+A guard grabs you. You instinctively punch him.
+
+You barely make contact before the other guards overpower you. They beat you until you lose consciousness.
+
+The important detail: The player gets to fight back, but immediately discovers how powerless they actually are.
+
+3. Waking up in prison
+Solitary Confinement Prison Cell - A Detailed View | AI Art Generator | Easy-Peasy.AI
+You wake up on a concrete floor.
+
+Your body hurts. Your vision is blurred. You hear other prisoners coughing, moving and whispering.
+
+A guard tells you to stand.
+
+This section establishes everyday prison life:
+
+Being woken up by guards.
+
+Receiving food and performing daily routines.
+
+Being beaten for disobedience.
+
+Interacting with other prisoners.
+
+Hearing guards shouting orders.
+
+Watching prisoners being punished.
+
+I would avoid making this an endless sequence of beatings. Instead, make the player experience several different days through short playable scenes and environmental storytelling.
+
+The political recitation
+One particularly memorable gameplay mechanic could be the guards demanding that prisoners recite political poems or passages.
+
+You receive dialogue options and must select the appropriate continuation.
+
+Getting it wrong results in punishment, but the story continues.
+
+This teaches the player that even seemingly harmless conversations have consequences.
+
+It also establishes the oppressive atmosphere without needing constant gunfire.
+
+4. The key
+Close Up Of Jailer Opening Locking Prison Stock Footage SBV-347791333 - Storyblocks
+Eventually, during one of the routine interactions, you notice a guard carrying a key ring.
+
+You begin observing him carefully.
+
+A cutscene shows you memorising the key's distinctive pattern and drawing what you remember on a small piece of paper.
+
+This is the first indication that you're planning something.
+
+The player doesn't yet know exactly how it will work.
+
+5. The visitor meeting
+Yael LERER – Candidate de la 8ème circonscription
+Your friend finally arrives.
+
+This scene should be relatively quiet.
+
+He asks about your condition. You tell him about the beatings and the prison conditions.
+
+Eventually, you pass him the drawing.
+
+He looks at it, understands what you're asking, and quietly takes it.
+
+He doesn't promise anything this time.
+
+He simply says:
+
+"I'll come back."
+
+The player now has something to hope for.
+
+6. The return visit
+Your friend returns during another visitor session.
+
+This time, he brings food.
+
+Hidden inside is the promised key.
+
+The scene should be tense, but restrained. No dramatic soundtrack, no exaggerated expressions.
+
+You understand what he's done.
+
+You now have an opportunity to escape.
+
+7. The prison break
+Jail Role Play: Create Realistic Scenarios with Tips & Data
+This is the first major gameplay sequence.
+
+You wait for the right opportunity, use the key to leave your cell, and confront a guard.
+
+The confrontation becomes violent. You manage to overpower him and take his firearm.
+
+You then begin opening the other cells.
+
+The situation escalates:
+
+Other prisoners realise what's happening.
+
+Some join you immediately.
+
+Others are frightened and hesitant.
+
+Guards attempt to regain control.
+
+The prison block descends into chaos.
+
+I would make this sequence feel messy and frightening rather than like a conventional shooter level. The protagonist has never been a trained soldier. He is improvising under pressure.
+
+Eventually, the prisoners overwhelm the guards in the block.
+
+The corridor is full of smoke, shouting and confusion.
+
+The protagonist looks towards the next section of the prison.
+
+Then—
+
+The perspective changes.
+
+8. The other side
+JSA - 解説・レビュー・評価 | 映画ポップコーン
+We are no longer the prisoner.
+
+We are a North Korean soldier.
+
+He's sitting with fellow soldiers, playing cards. The atmosphere is ordinary. They're talking, laughing and passing time.
+
+Suddenly, an alarm sounds.
+
+Everyone stops.
+
+One soldier looks towards the door.
+
+The player has no idea what's happening yet.
+
+The soldier gets up, prepares to respond and joins the others.
+
+The first chapter ends with the soldier moving towards the prison block.
+
+The player now understands that the escape they just fought for is only the beginning of the nightmare.
+
+What I particularly like about this opening
+Three things stand out:
+
+The friend is introduced before the escape. This makes him emotionally important before his later sacrifice.
+
+The player experiences prison life before the rebellion. The escape becomes something the player desperately wants, rather than simply another objective.
+
+The POV switch is excellent. The player goes from being the person escaping to being the person sent to stop the escape.
+
+One thing I'd refine: the protagonist's medical-store background should matter later. Perhaps he knows basic medical treatment, recognises medicines and can help injured companions. That would make his original occupation relevant beyond being the reason for his imprisonment.
+
+One important decision before we develop the next section
+How long should the player spend inside the prison before the breakout?
+
+My recommendation is approximately 35–50 minutes. Long enough to establish the prison, introduce the friend, build anticipation and make the escape emotionally satisfying, without making the opening feel unnecessarily slow.
+
+We should make this first chapter feel like a complete short film that the player actually lives through.
+
+yes, the first part , until the pov switch to the nk soldier must be around 30misn in total
+Perfect. We'll set the first chapter's total duration at approximately 30 minutes, ending precisely when the perspective switches to the North Korean soldier.
+
+I would distribute the time like this:
+
+Chapter 1 — The Prison
+Target duration: 30 minutes
+
+00:00–04:00
+4 min
+
+The courtroom
+
+Sentence, charges and introduction to the protagonist.
+
+04:00–07:00
+3 min
+
+The last encounter
+
+Meeting the friend, first movement and failed resistance.
+
+07:00–14:00
+7 min
+
+Prison life
+
+Waking up, daily routines, punishments and political recitation.
+
+14:00–17:00
+3 min
+
+The key
+
+Observing the guard, memorising the key and drawing its pattern.
+
+17:00–21:00
+4 min
+
+The visitor
+
+Meeting the friend, passing the drawing and receiving the key during the return visit.
+
+21:00–29:00
+8 min
+
+The breakout
+
+Escaping the cell, confronting guards, opening cells and the prison rebellion.
+
+29:00–30:00
+1 min
+
+The perspective switch
+
+Cut to the soldier playing cards before the alarm sounds.
+
+A pacing decision I'd strongly recommend
+The seven minutes of prison life should not be seven minutes of uninterrupted punishment.
+
+Mix together:
+
+Short playable daily routines.
+
+Small interactions with other prisoners.
+
+One or two memorable punishment scenes.
+
+The political recitation interaction.
+
+Environmental details that show how prisoners have adapted to their surroundings.
+
+Similarly, the eight-minute breakout should gradually escalate rather than start with immediate chaos.
+
+One important distinction: the 30 minutes is the target for a first playthrough, not a forced timer. Players who explore, listen to conversations or take longer with interactions should be allowed to exceed it.
+
+We'll treat this as the agreed duration for Chapter 1.
+
+Next, I think we should develop the prison itself: its layout, cell arrangement, guard positions, visiting room, prison block and the physical route the protagonist takes during the breakout. That will help us make the sequence believable and designable.
+
+This is the first part that we should build, now, for the stuff that i have , i have this laptop with me that has chatgpt plus and claude pro subscriptions, along with another pc that has an ada2000 gpu and 32gb ddr5 ram, i have remote access using tailwind and moonlight to the other pc and opencode access to that aswell, I expect an highly realistic game that should be very detailed and beautiful pc specs are clearly not a limiation factor as i have plenty , start by telling where i should build the project , what should i do, i want to use both of these models to simulataneously make the game instead of one model alone , give me the complete proposed plan how how do you propose the hardware and the software part
+Development plan for THE OTHER SIDE — Chapter 1
+My recommendation is to build this project on Unreal Engine 5, with your Ada workstation acting as the primary development machine and your laptop acting as the control centre for AI-assisted development.
+
+I would not split the actual game between two computers. Instead, I would make one computer responsible for the game, assets, compilation and rendering, while both AI models work on different parts of the same project.
+
+The goal is to create a high-quality, realistic PC game—not a collection of disconnected AI-generated scenes.
+
+Proposed development architecture
+Main workstation
+
+Ada GPU · 32 GB DDR5 · Unreal Engine · Assets · Builds
+
+Primary development machine
+Your laptop
+
+ChatGPT · Claude · Planning · Remote control
+
+Two AI agents
+
+OpenCode · Parallel coding · Reviews
+
+One shared Git repository
+
+Version control · Separate branches · Reviewed merges
+
+Playable Chapter 1
+
+Courtroom → Prison → Breakout → Soldier POV
+
+There is one important principle: AI agents should build separate, well-defined components, not independently modify the same Unreal project files. Otherwise, they can overwrite each other's work, create conflicting Blueprints or break the project.
+
+1. Where should you build the game?
+My recommendation Unreal Engine 5.9
+
+MAD Moret - The Hideout - Unreal Engine 5
+Unreal Engine 5.9
+
+This is the engine I'd choose for your project. It offers realistic lighting, detailed environments, cinematic cameras, character animation, physics, audio and AI-assisted editor workflows.
+
+Released December 10, 2026. 
+Unreal Engine
++1
+
+Download Unreal Engine
+Why Unreal rather than Unity or Godot?
+
+Your requirements include:
+
+First-person realistic character movement.
+
+Convincing prison interiors and detailed environments.
+
+Realistic human characters and facial animation.
+
+Cinematic third-person cutscenes.
+
+Snow, weather, atmospheric lighting and environmental sound.
+
+Complex interactions with companions.
+
+Detailed indoor and outdoor environments.
+
+UE5 has a particularly strong ecosystem for these requirements.
+
+Features we will use
+Unreal technology
+
+Our use
+
+Nanite
+
+Detailed environment geometry
+
+Lumen
+
+Dynamic global illumination and reflections
+
+MetaHuman
+
+Realistic human characters
+
+Control Rig
+
+Character animation adjustments
+
+Sequencer
+
+Cinematic cutscenes
+
+Chaos Physics
+
+Physical interactions and destruction
+
+Niagara
+
+Particles, smoke, environmental effects
+
+MetaSounds
+
+Dynamic environmental audio
+
+Enhanced Input
+
+Player movement and contextual commands
+
+Behavior Trees / State Trees
+
+Guard and companion behaviour
+
+Nanite and Lumen are especially relevant to the visual quality you're targeting. 
+
+Epic Developer Community
++1
+
+One caveat: UE 5.9 has some newly introduced AI and editor integrations marked experimental. We'll use them as development aids, not make our entire game dependent on them. 
+
+Epic Developer Community
++1
+
+2. How I would use your two computers
+Computer 1 — Main workstation
+Runs the game project
+Games, AI Tools & Unreal Engine Assets | CelestiaDominance
+Your PC with the Ada GPU and 32 GB DDR5
+
+This should handle:
+
+Unreal Engine editor.
+
+Game compilation.
+
+Running and testing the game.
+
+Rendering and shader compilation.
+
+Asset imports.
+
+AI agents' working directories.
+
+Git repository and project storage.
+
+This is the computer that actually builds the game.
+
+Computer 2 — Laptop
+AI and remote-control centre
+Terminal for Unreal Editor
+Your laptop with ChatGPT Plus and Claude Pro
+
+This should handle:
+
+ChatGPT conversations and planning.
+
+Claude conversations and coding tasks.
+
+OpenCode terminal sessions, if you prefer.
+
+Remote desktop access.
+
+Reviewing changes and project documentation.
+
+Monitoring the development process.
+
+You can control the workstation using your existing Tailscale and Moonlight setup.
+
+How the computers communicate
+             YOUR LAPTOP
+      ┌─────────────────────────┐
+      │ ChatGPT Plus            │
+      │ Claude Pro              │
+      │ OpenCode interface      │
+      │                         │
+      │ Planning and supervision│
+      └────────────┬────────────┘
+                   │
+             Tailscale network
+                   │
+          Moonlight / remote access
+                   │
+      ┌────────────▼────────────┐
+      │      MAIN PC            │
+      │                         │
+      │ Unreal Engine 5.9       │
+      │ OpenCode agents         │
+      │ Git repository          │
+      │ Assets and source code  │
+      │ Game testing            │
+      └─────────────────────────┘
+Important: Keep the Unreal project on the workstation's local SSD. Don't run the project directly from a network drive or synchronised cloud folder. Remote access should control the workstation, not replace its local storage.
+
+3. Hardware assessment
+Assuming your GPU is the desktop NVIDIA RTX 2000 Ada Generation, it has 16 GB of GDDR6 memory, which is a useful amount for Unreal development. Please verify the exact model because similarly named laptop and desktop GPUs have different specifications. 
+
+NVIDIA
++1
+
+Epic's published UE5 recommendations include 32 GB RAM and at least 8 GB graphics memory. Your stated workstation meets that baseline if the GPU is the 16 GB desktop version. 
+
+Epic Developer Community
+
+My recommended configuration:
+
+Component
+
+Your current setup
+
+My recommendation
+
+GPU
+
+RTX 2000 Ada (assumed)
+
+Use what you have
+
+RAM
+
+32 GB DDR5
+
+64 GB eventually
+
+CPU
+
+Unknown
+
+Ideally 12–16 modern cores
+
+Storage
+
+Unknown
+
+2 TB NVMe SSD minimum for project and assets
+
+OS
+
+Unknown
+
+Windows 11 64-bit
+
+Network
+
+Tailscale
+
+Keep it
+
+Remote desktop
+
+Moonlight
+
+Keep it
+
+The first upgrade I'd consider is RAM, not the GPU.
+
+With Unreal Editor, shader compilation, asset tools, browsers and two AI agents running, 64 GB will be more comfortable. If your workstation has 32 GB, we can absolutely start with it.
+
+The CPU and SSD matter too. Large shader compilations and asset imports can become bottlenecks even when the graphics card is capable.
+
+I wouldn't purchase anything before checking the exact workstation specifications.
+
+4. The two AI models: how to make them work simultaneously
+This is probably the most important part of your proposed workflow.
+
+You have two subscriptions, so we should use both rather than simply asking one model to build everything.
+
+OpenCode is a good central interface for this.
+
+AI development team
+AI Brand Tracking — Monitor Your Brand in AI Search
+ChatGPT / OpenAI
+
+Architecture and review
+Project architecture
+
+Gameplay system design
+
+Technical planning
+
+Code review
+
+Debugging and testing
+
+Claude
+Claude
+
+Implementation
+C++ implementation
+
+Gameplay components
+
+Animation logic
+
+AI behaviours
+
+Refactoring
+
+OpenCode
+
+Common coding-agent interface connecting both model providers to the project.
+
+The nice thing is that you do not necessarily need to purchase API credits to make this work.
+
+OpenCode's provider documentation supports:
+
+ChatGPT Plus authentication through OpenAI sign-in.
+
+Claude subscription authentication through Claude Agent, which uses Claude Code.
+
+You'll need to connect both accounts and use the models available under their respective subscriptions. Usage is still subject to each provider's plan limits. 
+
+OpenCode
++1
+
+Official documentation: OpenCode provider setup.
+
+How I want the two agents to collaborate
+I would not have both agents independently create the same game feature.
+
+Instead, assign them different responsibilities.
+
+Task
+
+ChatGPT agent
+
+Claude agent
+
+Game architecture
+
+Lead
+
+Review
+
+Player movement
+
+Design/review
+
+Implement
+
+Interaction system
+
+Review
+
+Implement
+
+Guard AI
+
+Design
+
+Implement
+
+Companion AI
+
+Design/review
+
+Implement
+
+Cutscene system
+
+Design
+
+Implement
+
+Debugging
+
+Diagnose
+
+Fix
+
+Final integration
+
+Review
+
+Assist
+
+This is a starting allocation, not a permanent restriction. We can switch roles depending on the task.
+
+The most important rule: separate Git worktrees
+Each agent should have its own working directory and branch.
+
+For example:
+
+THE_OTHER_SIDE/
+│
+├── main/
+│
+├── agent-chatgpt/
+│
+└── agent-claude/
+The actual directories would be separate Git worktrees sharing one repository.
+
+This prevents one agent from accidentally overwriting another agent's changes. OpenCode also supports subagents and background work, which can help coordinate tasks. 
+
+OpenCode
++1
+
+One additional Unreal-specific restriction: .uasset and Blueprint files are binary assets. They are not as straightforward to merge as ordinary C++ source files. We should give each agent exclusive ownership of particular Blueprints and editor assets. Don't let two agents modify the same Blueprint simultaneously.
+
+5. The complete software stack
+These are the tools I'd install on the main PC.
+
+
+1. Unreal Engine 5.9
+
+Main game engine. All levels, gameplay, rendering, animation and audio integration.
+
+Official download
+File:Visual Studio Icon 2026.svg - Wikimedia Commons
+2. Visual Studio 2026
+
+C++ development, compilation and debugging. Install the Game development with C++ workload and Windows SDK.
+
+Download
+File:Git icon.svg - Wikimedia Commons
+3. Git + Git LFS
+
+Version control. We will use it to track code, assets and every major change.
+
+Git · Git LFS
+
+The best animation software: reviewed and tested for 2D and 3D artists | Creative Bloq
+4. Blender
+
+Creating and editing 3D objects, environment assets, collision meshes and custom props.
+
+Download
+What is Fab Epic Games Lets Chat
+5. Fab
+
+Source realistic environment assets, materials, props, animations and other licensed content.
+
+Browse Fab
+What Is Oh My OpenAgent (OMO)? Complete 2026 Guide to OpenCode Multi-Agent Orchestration Harness | Blog | a2a mcp
+6. OpenCode
+
+The common interface for your two AI coding agents.
+
+Official website
+Other tools we'll introduce when needed:
+
+MetaHuman: realistic character creation.
+
+Substance 3D Painter: realistic material and texture creation, if we need more control than existing assets provide.
+
+Audacity or Reaper: audio editing and sound production.
+
+DaVinci Resolve: editing cinematics and trailers.
+
+PureRef: visual reference boards.
+
+Blender-compatible photogrammetry tools: for creating assets from real-world references.
+
+I wouldn't install every tool immediately. Start with the six above and add the rest when the production pipeline needs them.
+
+6. How we will structure the actual game project
+We should establish a proper project structure before generating any gameplay code.
+
+I propose:
+
+THE_OTHER_SIDE/
+│
+├── THE_OTHER_SIDE.uproject
+│
+├── Config/
+│
+├── Content/
+│   │
+│   ├── Core/
+│   │   ├── Player/
+│   │   ├── Interaction/
+│   │   ├── Camera/
+│   │   └── Gameplay/
+│   │
+│   ├── Characters/
+│   │   ├── Protagonist/
+│   │   ├── Guards/
+│   │   ├── Prisoners/
+│   │   └── Friend/
+│   │
+│   ├── Environments/
+│   │   └── Prison/
+│   │       ├── Cells/
+│   │       ├── Corridors/
+│   │       ├── Courtroom/
+│   │       └── VisitorRoom/
+│   │
+│   ├── Animation/
+│   ├── Audio/
+│   ├── Materials/
+│   ├── VFX/
+│   ├── UI/
+│   │
+│   └── Levels/
+│       └── Chapter01/
+│
+├── Source/
+│
+├── Documentation/
+│   ├── GAME_DESIGN.md
+│   ├── STORY.md
+│   ├── TECHNICAL_ARCHITECTURE.md
+│   ├── CHARACTER_DESIGN.md
+│   ├── ART_DIRECTION.md
+│   └── AGENT_RULES.md
+│
+└── Tests/
+The exact Unreal C++ module and asset naming conventions will be established when we create the project.
+
+C++ or Blueprints?
+My recommendation is a hybrid approach.
+
+Technology
+
+Responsibility
+
+C++
+
+Core gameplay architecture, player systems, interaction framework, AI foundations
+
+Blueprints
+
+Level-specific interactions, cutscene triggers, scripted events, tuning
+
+Animation Blueprints
+
+Character movement and animation
+
+Sequencer
+
+Cinematics
+
+Python
+
+Editor automation and asset management
+
+We shouldn't try to write the entire game in C++. Nor should we build every system using Blueprints.
+
+This combination gives us maintainability and flexibility.
+
+7. Unreal MCP: giving AI direct access to the editor
+This is something I particularly want us to explore.
+
+Unreal Engine 5.9 includes Unreal MCP, which allows compatible AI agents to interact with the Unreal Editor.
+
+For example, an agent can potentially:
+
+Create and modify actors.
+
+Build and edit Blueprints.
+
+Create materials.
+
+Place objects in a level.
+
+Work with Niagara effects.
+
+Inspect the scene.
+
+Run automation tests.
+
+Profile performance.
+
+Epic documents support for OpenCode and Claude Code through its Unreal Assistant integration. 
+
+Epic Developer Community
++1
+
+Datasmith Twinmotion Content for Unreal Engine | Fab
+This means we can eventually have an AI agent do more than write C++ code. It can help manipulate the actual editor.
+
+However, Unreal MCP is experimental. It has a security consideration too: its local MCP server does not have authentication, so we must not expose it to the public internet. Keep it local to the workstation. 
+
+Epic Developer Community
+
+My proposal:
+
+First, establish the project and compile a simple C++ class.
+
+Then connect one AI agent to Unreal MCP.
+
+Test simple operations such as placing a cube, creating a material and inspecting a level.
+
+Only then give it more substantial editor responsibilities.
+
+I would not connect two agents to simultaneously make changes to the same running editor session.
+
+8. What exactly are we going to build first?
+This is where I want to be very disciplined.
+
+We are not going to begin by constructing the entire prison, the whole North Korean world or the entire story.
+
+We will build a 30-minute playable first chapter, but develop it through a sequence of smaller milestones.
+
+Chapter 1 production roadmap
+Milestone 1 — Project foundation
+
+Create Unreal project.
+
+Configure C++ and Blueprints.
+
+Set up Git and LFS.
+
+Configure AI agents.
+
+Establish art direction and rendering baseline.
+
+Milestone 2 — First-person player
+
+Walking and running.
+
+Looking and camera movement.
+
+Basic interaction system.
+
+Physical character movement.
+
+First-person to cinematic camera transitions.
+
+Milestone 3 — Courtroom
+
+Build courtroom environment.
+
+Create judge, guards and protagonist.
+
+Implement opening cinematic.
+
+Implement sentence announcement.
+
+Implement escort sequence.
+
+Milestone 4 — Prison environment
+
+Prison cells and corridors.
+
+Guard routines.
+
+Prisoner NPCs.
+
+Daily routines and punishments.
+
+Political recitation interaction.
+
+Milestone 5 — Friend and key sequence
+
+Friend character.
+
+Visitor room.
+
+Dialogue system.
+
+Memorisation scene.
+
+Key delivery sequence.
+
+Milestone 6 — Prison breakout
+
+Cell unlocking.
+
+Guard confrontation.
+
+Firearm interaction.
+
+Prisoner reactions.
+
+Cell opening and rebellion sequence.
+
+Milestone 7 — Soldier POV
+
+Separate playable character.
+
+Barracks environment.
+
+Card-playing scene.
+
+Alarm sequence.
+
+Cinematic and POV transition.
+
+Milestone 8 — Chapter integration
+
+Connect all sequences.
+
+Checkpoint system.
+
+Audio and environmental details.
+
+Lighting and optimisation.
+
+Full 30-minute playthrough.
+
+9. Visual quality: what does highly realistic actually mean?
+I want to distinguish between two things.
+
+High graphical fidelity and believable realism are not the same.
+
+A prison can have incredibly detailed walls and still feel artificial if the guards behave like robots, the characters move unnaturally and the environment feels empty.
+
+Our visual and animation goals should be:
+
+Solitary Confinement Prison Cell - A Detailed View | AI Art Generator | Easy-Peasy.AI
+Environment detail
+
+Concrete imperfections, worn paint, rust, dampness, dirt and realistic lighting.
+
+Watch The Conversation online - BFI Player
+Character realism
+
+Natural facial expressions, eye movement, body language and believable proportions.
+
+Strip Searches at Jail Intake: Know Your Rights | Addison Law Firm
+Lighting and atmosphere
+
+Fluorescent lighting, natural shadows, restrained colour grading and environmental contrast.
+
+Советский людоед «Железный Клык» пришел в себя спустя десятилетия. Что говорят врачи? - RuNews24.ru - 16.12.2025
+Environmental storytelling
+
+Wear, clutter, objects and subtle details that suggest the history of the place.
+
+We should aim for a consistent cinematic visual style rather than switching between unrelated asset packs.
+
+For the North Korean setting, we'll eventually need research-based visual references. We should not simply copy generic Soviet or Russian prison designs and call them North Korean.
+
+10. The exact first setup procedure
+I would do these steps in this order.
+
+Initial setup checklist
+
+0/8 completed
+
+Check the workstation hardware
+
+Confirm CPU, GPU model, RAM configuration and available SSD capacity.
+
+
+Install Unreal Engine 5.9
+
+Use the Epic Games Launcher on the main PC.
+
+
+Install Visual Studio 2026
+
+Include Game development with C++ and the Windows SDK.
+
+
+Install Git and Git LFS
+
+Configure Git identity and large-file tracking.
+
+
+Install OpenCode
+
+Install on the main PC and connect ChatGPT and Claude accounts.
+
+
+Create the project repository
+
+Create the Unreal project locally on the workstation SSD.
+
+
+Create the project documentation
+
+Add game design, technical architecture and agent rules.
+
+
+Test both agents independently
+
+Give each a small isolated task and review the changes.
+
+11. Before we start: I need four hardware details
+I don't want to give you an installation configuration based on assumptions. These four details determine the best setup.
+
+Main workstation specifications
+
+1. What is your workstation CPU?
+i7-14700
+2. Exact GPU model
+
+
+RTX 2000 Ada desktop (16 GB)
+
+RTX 2000 Ada laptop (8 GB)
+
+RTX A2000
+
+Other / not sure
+3. Available SSD storage on the workstation
+
+500 GB or less
+
+1 TB
+
+
+2 TB
+
+4 TB or more
+
+Not sure
+4. Operating system
+
+
+Windows 11
+
+Windows 10
+
+Linux
+My proposed next move: once I have these details, I'll walk you through setting up the actual Unreal project on the workstation, connecting both subscriptions to OpenCode, establishing the repository and creating the first playable first-person character.
+
+We should build this properly from day one. I want the first thing you can actually walk around in to be the beginning of THE OTHER SIDE, not a generic game-development template.
+
+Can the models use ue5 on the main pc without installing it?
+Yes and no. The AI models don't need Unreal Engine installed on your laptop, but Unreal Engine must be installed on your main PC if you want the models to interact with the actual editor.
+
+Here's how it works:
+
+What the AI models can do without UE5 installed on their own machine
+Both ChatGPT and Claude can:
+
+Write Unreal C++ code.
+
+Create and edit .h and .cpp files.
+
+Write Blueprint-related Python automation scripts.
+
+Generate configuration files.
+
+Design gameplay systems and AI behaviour.
+
+Review and debug source code.
+
+They can do this through OpenCode without running Unreal Engine themselves.
+
+What requires UE5 on the main PC?
+Operation
+
+UE5 installation required?
+
+Writing C++ code
+
+No
+
+Creating project documentation
+
+No
+
+Editing source files
+
+No
+
+Compiling Unreal C++
+
+Yes
+
+Running the game
+
+Yes
+
+Creating levels in the editor
+
+Yes
+
+Testing lighting and materials
+
+Yes
+
+Using Unreal MCP to manipulate the editor
+
+Yes
+
+The architecture I'd use
+ChatGPT + Claude
+
+Reasoning, coding and project planning
+
+OpenCode
+
+Main PC — Project workspace
+
+C++ source · Blueprints · Assets · Git
+
+Unreal Engine 5
+
+Compile · Render · Test · Run the game
+
+My recommendation
+Install UE5 only on the main workstation. Keep both AI models connected to the workstation through OpenCode.
+
+We can also configure Unreal MCP so the models can interact with the editor, rather than merely generating code for you to paste manually.
+
+One distinction: the models aren't independently running a copy of UE5 in the cloud. They're controlling and modifying the project on your workstation through tools.
+
+This is exactly the setup I'd recommend for our game.
+
+This might also interest you.
+
+
+
+My workstation details are:
+CPU: i7-14700
+GPU: RTX 2000 Ada Generation desktop (16 GB)
+Storage: 2 TB
+OS: Windows 11. Give me the exact setup instructions and start the project.
+Your workstation is a very good starting point for this project. We can use it as the dedicated game-development machine without needing to upgrade the GPU immediately.
+
+Your development workstation
+
+Ready to begin
+i7-14700
+20 cores / 28 threads
+
+16 GB
+RTX 2000 Ada VRAM
+
+32 GB
+DDR5 system RAM
+
+2 TB
+SSD storage
+
+My assessment: Start with this hardware. The i7-14700 is capable of handling Unreal compilation and the RTX 2000 Ada is suitable for developing a detailed game. We'll optimise rendering settings around the GPU rather than compromise the game's intended visual direction.
+
+One limitation: 32 GB RAM is enough to begin, but eventually I'd consider 64 GB, particularly when Unreal, shader compilation, asset tools and multiple AI agents are running together.
+
+We will use:
+
+Main PC: Unreal Engine, project files, compilation and testing.
+
+Laptop: ChatGPT, Claude, planning and remote access.
+
+OpenCode: AI coding interface on the main PC, with both providers connected.
+
+Git: Shared source control and agent coordination.
+
+1. Install Unreal Engine 5.9
+I've checked the current release: Unreal Engine 5.9 was released on December 10, 2026. It is particularly interesting for this project because Epic has expanded its AI-agent and Unreal MCP integration. 
+
+Unreal Engine
++1
+
+Unreal Engine 5 - La formation complète
+Unreal Engine 5.9
+
+Selected engine version
+Download Epic Games Launcher
+On your main PC:
+
+Open the Epic Games download page.
+
+Download and install Epic Games Launcher.
+
+Sign in or create an Epic Games account.
+
+Open the Unreal Engine section.
+
+Go to the Library.
+
+Add an engine version and select 5.9.
+
+Set the installation location to something like:
+
+D:\Epic Games\UE_5.9
+If your 2 TB SSD is your D: drive, use it for the engine and project. If it is C:, adjust the paths accordingly.
+
+Installation options: Keep the Windows platform support enabled. We don't need Android, iOS, Linux or console support for our initial PC project.
+
+Allow the installation to finish, then launch Unreal Editor once. This will also allow its first-time setup to complete.
+
+Official installation guide: Epic's Unreal Engine installation documentation.
+
+2. Install Visual Studio 2026
+We are going to use C++ for the game's core systems, so this is essential.
+
+Download: Visual Studio Community 2026.
+
+In the installer, select:
+
+Workload
+
+Game development with C++
+
+Individual components to verify
+
+MSVC v14.50 C++ build tools (or a compatible supported toolset).
+
+Windows 11 SDK, preferably 10.0.26100 or newer.
+
+C++ profiling tools.
+
+.NET 10.0 SDK.
+
+C++ AddressSanitizer tools (optional).
+
+UE 5.9 supports Visual Studio 2026 18.0 or later, and Visual Studio 2022 17.14 or later. We'll use Visual Studio 2026. 
+
+Epic Developer Community
++1
+
+Don't install multiple versions unnecessarily.
+
+3. Install Git and Git LFS
+Download:
+
+Git for Windows
+
+Git Large File Storage
+
+Open PowerShell on the workstation and run:
+
+git --version
+git lfs version
+git config --global user.name "Your Name"
+git config --global user.email "your-email@example.com"
+git lfs install
+
+Use the name and email associated with the Git identity you want on your project commits.
+
+We'll keep source code in Git, while Unreal's generated files, caches and intermediate build outputs will be excluded.
+
+4. Install OpenCode and connect both subscriptions
+This is how we'll make your two AI assistants work on the same project.
+
+OpenCode | The open source AI coding agent
+OpenCode
+
+Our shared AI coding interface.
+
+Official download and documentation
+A. Install OpenCode
+On your main PC:
+
+Open the OpenCode website.
+
+Download the Windows x64 version.
+
+Install the CLI or standalone desktop version.
+
+Open PowerShell and check:
+
+opencode --version
+
+The official Windows downloads are available through the OpenCode installation guide. 
+
+OpenCode
+
+B. Connect ChatGPT Plus
+In PowerShell, navigate to the project folder once it exists and run:
+
+opencode
+
+Inside OpenCode:
+
+/connect
+Select OpenAI.
+
+Choose Sign in with ChatGPT.
+
+Complete the browser authentication.
+
+Return to OpenCode.
+
+Then run:
+
+/models
+Select an available model supported by your ChatGPT subscription.
+
+C. Connect Claude Pro
+For subscription-based Claude access, install Claude Code (version 2.1.248 or later) and sign in:
+
+claude auth login
+
+Then, inside OpenCode:
+
+/connect
+Select Claude Agent.
+
+Complete the connection.
+
+Run /models.
+
+Choose an available Claude model.
+
+OpenCode documents both ChatGPT subscription authentication and Claude Agent authentication. 
+
+OpenCode
++1
+
+Important: These are subscription-based integrations, not unlimited API access. Usage is subject to the limits of your subscriptions.
+
+5. Create the Unreal project
+Once Unreal Engine and Visual Studio have finished installing, launch Unreal Engine 5.9.
+
+Use these exact project settings:
+
+New project configuration
+Category
+
+Games
+Template
+Blank
+
+Programming
+C++
+
+Target platform
+Desktop
+
+Quality preset
+Maximum
+
+Starter content
+None
+
+Ray tracing
+Off initially
+
+Project name
+
+TheOtherSide
+Project location
+
+D:\Projects\TheOtherSide
+Change D: to the drive containing your 2 TB SSD, if necessary.
+
+Why Blank C++?
+
+I want us to create our own movement, camera, interaction and character systems. We shouldn't inherit a generic first-person shooter template and spend time removing mechanics we don't need.
+
+We'll build our own first-person controller.
+
+After creating the project:
+
+Wait for the editor to load.
+
+Allow the initial shader compilation to finish.
+
+Let Unreal generate the Visual Studio solution.
+
+Open the project once.
+
+Confirm that the editor opens without errors.
+
+Close it before the next setup step.
+
+6. Set up the repository and project structure
+Open PowerShell and execute this after creating the Unreal project:
+
+cd D:\Projects\TheOtherSide
+
+git init
+git lfs install
+
+git lfs track "*.uasset"
+git lfs track "*.umap"
+git lfs track "*.fbx"
+git lfs track "*.wav"
+git lfs track "*.png"
+git lfs track "*.tga"
+git lfs track "*.exr"
+git lfs track "*.psd"
+git lfs track "*.blend"
+
+Create the following folders:
+
+$folders = @(
+    "Documentation",
+    "Documentation\Story",
+    "Documentation\Characters",
+    "Documentation\Technical",
+    "Documentation\Art",
+    "Documentation\Research",
+    "Tools",
+    "Content\Core",
+    "Content\Characters\Protagonist",
+    "Content\Characters\Guards",
+    "Content\Characters\Prisoners",
+    "Content\Characters\Friend",
+    "Content\Environments\Courtroom",
+    "Content\Environments\Prison",
+    "Content\Animation",
+    "Content\Audio",
+    "Content\Materials",
+    "Content\VFX",
+    "Content\UI",
+    "Content\Levels\Chapter01"
+)
+
+foreach ($folder in $folders) {
+    New-Item -ItemType Directory -Force -Path $folder | Out-Null
+}
+
+These Content folders will be recognised by Unreal when it next opens the project.
+
+Add the project rules
+Create a file in the root called AGENTS.md.
+
+This is important because both AI agents should read the same project rules before making changes.
+
+Put this inside:
+
+
+# THE OTHER SIDE — Development Rules
+
+## Project identity
+A realistic first-person survival thriller set in North Korea.
+The initial production target is Chapter 1: The Prison.
+
+## Technology
+- Unreal Engine 5.9
+- C++ for core gameplay architecture.
+- Blueprints for level scripting and authored interactions.
+- Animation Blueprints for character animation.
+- Sequencer for cinematics.
+- Git for source control.
+
+## Creative direction
+- Grounded, emotionally realistic storytelling.
+- No superhero movement or exaggerated combat.
+- Restrained cinematic presentation.
+- Realistic character behaviour and environmental storytelling.
+- First-person gameplay with third-person cinematic cutscenes.
+
+## Development rules
+1. Read Documentation before implementing a feature.
+2. Never overwrite another agent's work.
+3. Do not modify unrelated files.
+4. Do not invent existing classes, functions or assets.
+5. Compile and test C++ changes before marking them complete.
+6. Document new systems and their dependencies.
+7. Do not create placeholder systems that silently replace finished systems.
+8. Keep gameplay logic modular and maintainable.
+9. Preserve existing project conventions.
+10. Never delete project assets without explicit approval.
+
+## AI collaboration
+- Work on assigned tasks only.
+- Use separate branches or Git worktrees.
+- Do not edit the same Blueprint or Unreal asset concurrently.
+- Explain changed files and testing results.
+- Request review before merging changes into main.
+Create our first documentation files
+We should have these from day one:
+
+File
+
+Purpose
+
+Documentation/GAME_DESIGN.md
+
+Overall game vision
+
+Documentation/Story/CHAPTER_01.md
+
+The 30-minute prison chapter
+
+Documentation/Characters/CHARACTERS.md
+
+Character profiles
+
+Documentation/Technical/ARCHITECTURE.md
+
+C++ and Blueprint architecture
+
+Documentation/Art/ART_DIRECTION.md
+
+Visual style and references
+
+Documentation/Research/NORTH_KOREA.md
+
+Verified setting research
+
+For the initial Git commit:
+
+git add .
+git commit -m "Initial Unreal project and development documentation"
+
+Do not push to a remote repository yet. We'll choose the hosting solution after checking how much binary asset storage we'll need.
+
+7. Connect AI directly to Unreal Engine
+This is where our workflow becomes particularly interesting.
+
+Unreal Engine 5.9 has an experimental feature called Unreal MCP. It allows compatible AI agents to communicate with the actual editor through a local server.
+
+An AI can potentially create actors, modify levels, build Blueprints, author materials, work with Sequencer and run automation tests. 
+
+Epic Developer Community
++1
+
+Unreal Engine 5.7 makes building vast game worlds faster than ever | Creative Bloq
+Configure Unreal MCP
+After your project opens:
+
+Open Edit → Plugins.
+
+Search for Unreal MCP.
+
+Ensure it is enabled.
+
+Search for All Toolsets.
+
+Enable it.
+
+Restart Unreal if prompted.
+
+Then:
+
+Open Edit → Editor Preferences.
+
+Navigate to Agentic Workflows → Model Context Protocol.
+
+Ensure Auto Start Server is enabled.
+
+Check that the server is using:
+
+http://127.0.0.1:8000/mcp
+The default local server uses port 8000. 
+
+Epic Developer Community
+
+Connect OpenCode through Unreal Assistant
+UE 5.9 also supports external AI agents in its Unreal Assistant panel.
+
+Open Window → Unreal Assistant.
+
+Go to Edit → Editor Preferences.
+
+Find Unreal Assistant.
+
+Expand External Agent.
+
+Select OpenCode.
+
+Enable Use External Agent.
+
+Authenticate OpenCode if prompted.
+
+Approve the connection.
+
+Epic's current instructions list OpenCode as a supported external agent. 
+
+Epic Developer Community
+
+Security rule
+
+Unreal MCP does not provide authentication. Keep it bound to localhost. Do not expose port 8000 through Tailscale, router port forwarding or the public internet.
+
+Your AI agents can run on the workstation itself, so there is no need to expose this service remotely. 
+
+Epic Developer Community
+
+How we'll use both models
+Our initial workflow will look like this:
+
+Agent
+
+Work
+
+ChatGPT
+
+Design architecture, inspect changes and review implementation
+
+Claude
+
+Implement assigned gameplay systems
+
+Unreal MCP
+
+Allow the connected agent to inspect and manipulate the editor
+
+You
+
+Approve major changes and test the actual game
+
+We can run separate OpenCode sessions for parallel coding on isolated branches. We'll initially give only one agent permission to modify the live Unreal editor at a time.
+
+This avoids asset conflicts and accidental damage.
+
+8. What the first playable prototype will contain
+Before building the entire prison, our first target will be a tiny but polished test environment.
+
+Le directeur de la prison la plus dangereuse du monde explique quel est le seul objet autorisé dans les cellules - Lanature
+Solitary Confinement Prison Cell - A Detailed View | AI Art Generator | Easy-Peasy.AI
+Photo Essay: Silence on the Cell Block | Pittsburgh Magazine
+Prototype 001: Prison Foundation
+
+It will contain:
+
+A first-person player character.
+
+Realistic walking, running and looking.
+
+A prison corridor.
+
+One complete prison cell.
+
+Functional doors.
+
+Basic interaction system.
+
+A guard character.
+
+A basic third-person cinematic camera transition.
+
+We will not yet build the courtroom, rebellion, firearms, companion AI or the entire prison.
+
+Why? Because if our first-person movement, character scale, lighting and interaction feel wrong, everything we build on top of them will inherit those problems.
+
+Our first milestone is not a screenshot. It's a small environment that you can actually walk around in and believe.
+
+9. One essential file before your first Git commit
+Create .gitignore in the project root. This prevents Unreal's generated files and caches from filling your repository.
+
+
+# Unreal generated files
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+.vs/
+
+# Visual Studio
+*.sln
+*.suo
+*.user
+*.VC.db
+*.VC.VC.opendb
+
+# IDEs
+.idea/
+.vscode/
+
+# Operating system
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.tmp
+*.log
+Then execute:
+
+git add .gitignore .gitattributes AGENTS.md Documentation Config Source
+git status
+
+If the project files are present and everything looks correct:
+
+git add .
+git commit -m "Initial project foundation"
+
+Keep in mind that Git LFS storage can become substantial as we add textures, models, animations and audio. We'll decide between Git LFS and Perforce as the asset library grows.
+
+10. Our first development session
+Here is the order I want us to follow.
+
+Initial milestone checklist
+Your progress
+
+0/9
+
+
+Install Epic Games Launcher and Unreal Engine 5.9 on the workstation.
+
+Install Visual Studio 2026 with the C++ workload.
+
+Install Git and Git LFS.
+
+Create the Blank C++ project at D:\Projects\TheOtherSide.
+
+Open the project and verify that it compiles and launches.
+
+Install OpenCode and connect ChatGPT Plus.
+
+Install Claude Code and connect Claude Pro through Claude Agent.
+
+Configure Unreal MCP and test the editor connection.
+
+Create the initial Git commit.
+I cannot directly access or install software on your workstation from this chat, so I won't claim that the project has already been created. But we can build it together step by step, with me checking each stage before we move on.
+
+Your immediate task
+Start with just these three things:
+
+Install Unreal Engine 5.9.
+
+Install Visual Studio 2026.
+
+Create and open the TheOtherSide Blank C++ project.
+
+Then tell me whether the project opens successfully.
+
+We'll configure both AI agents next, verify that they can inspect the actual Unreal project, and start building the first-person prison environment.
+
+I want our first successful milestone to be you physically walking through a realistic prison corridor that we've built ourselves.
+
+This might also interest you.
+
+
+
+i have opencode's app on my device , can i just use the chatgpt and claude logins on my laptop without explicitly logining onto opencode with them'
+Yes for ChatGPT, but there's an important distinction for Claude.
+
+You can keep both accounts signed in on your laptop, but OpenCode running on your main PC needs its own supported authentication connection. It cannot automatically borrow the browser login sessions from your laptop.
+
+What works
+Subscription
+
+Can use it with OpenCode?
+
+How
+
+ChatGPT Plus
+
+Yes
+
+OpenCode's Sign in with ChatGPT
+
+Claude Pro
+
+Not directly
+
+Use Claude Code separately, or use an Anthropic API key with OpenCode
+
+OpenCode's current documentation supports ChatGPT subscription authentication. For Claude, it provides a Claude Agent integration that runs Claude Code locally. 
+
+OpenCode
++1
+
+What I'd recommend for your setup
+Laptop
+
+ChatGPT Plus login
+
+Claude Pro login
+
+Moonlight remote access
+
+Main PC
+
+OpenCode with ChatGPT authentication
+
+Claude Code authenticated with Claude Pro
+
+Unreal Engine 5.9
+
+Shared project repository
+
+You don't need to sign into ChatGPT or Claude in OpenCode on your laptop just because those accounts are already logged in there.
+
+One question: Is your OpenCode app installed on your laptop, or on your main workstation?
+
+That determines the simplest way to configure the two AI agents without unnecessary duplicate installations.
+
+what do you say about the models and assests, who is gonna make them, astra or claude
+For THE OTHER SIDE, I would not make either Astra or Claude responsible for creating every model and asset. That would be a poor use of both AI assistants.
+
+I'd divide the work like this:
+
+Astra (ChatGPT): creative director, art director and technical reviewer.
+
+Claude: primary implementation and asset-pipeline coding assistant.
+
+Unreal Engine, Blender and asset libraries: the actual tools used to build and assemble the 3D world.
+
+You: final creative decision-maker. You approve what belongs in the game and whether it looks believable.
+
+The important distinction is that AI can help create assets, but it doesn't automatically produce a complete, polished 3D game asset just because you describe it.
+
+Who should make which assets?
+Asset / task
+
+Best approach
+
+AI's role
+
+Main protagonist, friend, woman, girl
+
+Custom character creation
+
+Astra designs appearance; Claude helps with setup and implementation
+
+Prison guards and soldiers
+
+Customised character base models
+
+Both help define variations, clothing and equipment
+
+Prison cells, corridors, watchtowers
+
+Asset packs + custom modifications
+
+Claude helps assemble and automate; Astra reviews visual direction
+
+North Korean streets and buildings
+
+Asset packs + custom modelling
+
+Astra creates references; Claude helps with procedural workflows
+
+Forests, snow, terrain, rocks
+
+Existing environment assets
+
+Claude helps with procedural placement; Astra sets the art direction
+
+Vehicles, buses, military vehicles
+
+Existing models, modified where necessary
+
+Both help with research, specifications and integration
+
+Keys, food, documents, weapons, furniture
+
+Existing assets or custom props
+
+Claude can create Blender scripts for simple objects
+
+Character animations
+
+Motion capture / animation packs / custom work
+
+AI helps plan and implement animation systems
+
+Textures, posters, signs and documents
+
+Custom textures and image generation
+
+Astra can generate visual references and suitable 2D artwork
+
+Lighting, weather, atmosphere
+
+Built inside Unreal Engine
+
+Claude implements; Astra evaluates screenshots
+
+How I would use Astra and Claude
+Gulag: proč největším nepřítelem útěku nebyli strážní, ale samotná krajina
+Astra — Art direction and design
+
+Creates concept art and visual references.
+
+Defines character appearances and environment styles.
+
+Plans scene composition, lighting and colour palettes.
+
+Reviews screenshots and identifies visual problems.
+
+Writes detailed asset specifications.
+
+3d vtuber avatar 3d model face tracking vrm fbx vroid snap camera for streaming by Kateshaw4 | Fiverr
+Claude — Technical implementation
+
+Writes Blender Python scripts for procedural assets.
+
+Builds Unreal C++ and Blueprint systems.
+
+Imports and configures models.
+
+Creates material and asset automation workflows.
+
+Fixes technical problems and tests the game.
+
+Creating a Benchmark for Unreal Engine | Puget Systems
+Unreal Engine + Blender + Fab — Actual production
+
+Blender: modelling, rigging and mesh editing.
+
+Unreal: assembling environments, lighting, animation and gameplay.
+
+Fab: acquiring professionally created assets.
+
+Fab has ready-to-use environments, 3D models, animations, materials and other assets. We can use these as a foundation rather than creating every object from scratch. We must check the licence for each asset before using it in a released game. 
+
+Epic Developer Community
++1
+
+One important thing: don't make the entire game from asset packs
+Your game needs a consistent identity. If we download a random prison, Russian military characters, generic European buildings and unrelated forest assets, the result could look like a collection of marketplace demos.
+
+I want us to create a recognisable visual identity:
+
+Prison: oppressive, worn concrete, damp walls, harsh institutional lighting.
+
+Characters: distinct faces, believable clothing, natural body language and realistic proportions.
+
+Nampo: crowded streets, market stalls, weathered buildings and convincing everyday objects.
+
+Forests: dense vegetation, believable snow, fog and natural visibility.
+
+Cinematics: restrained camera movement and strong facial performances.
+
+We should spend our custom modelling effort on the assets the player sees repeatedly or emotionally connects with. The protagonist, the girl, the woman, the friend and the prison should receive particular attention.
+
+My proposed workflow
+Astra creates the visual concept for a scene.
+
+Claude turns the technical specifications into a modelling or implementation task.
+
+We use Blender, Fab or custom asset creation to produce the actual asset.
+
+Claude integrates it into Unreal.
+
+We run the scene on your workstation.
+
+You send me screenshots or footage, and I review the visual quality and suggest corrections.
+
+One more thing: neither assistant should independently create and modify the same Unreal project assets. We can divide work by separate tasks and Git branches, then integrate the results.
+
+My recommendation: Let Astra lead the visual identity and creative decisions, and let Claude lead technical production. Both should review each other's work.
+
+I would start with one small but polished environment: the prison cell, its corridor and the guard's room. If we can make those three spaces look genuinely convincing, we establish the visual standard for the entire game.
+
+This might also interest you.
+
+
+
+so youre saying that i connect both to opencode and give the prompts to opencode so that it handles everything
+Yes, that's the general idea — but with one important distinction: OpenCode is the coordinator, not an automatic game-development studio.
+
+We can use OpenCode as the central coding environment and give tasks to both Astra and Claude. They will work on the project through their respective supported integrations.
+
+How our setup would work
+Your laptop
+
+You give instructions and review progress remotely.
+
+OpenCode on workstation
+
+Central coding environment
+
+Astra
+
+Design, architecture, review
+Claude
+
+Implementation, scripts, debugging
+Shared Git-managed project
+
+Unreal Engine 5 + Blender + Assets
+
+Actual game production on your workstation
+What happens when you give a prompt?
+For example, you tell us:
+
+Build the prison cell environment for the opening chapter. It should look like a realistic North Korean detention facility, with detailed concrete walls, a metal bed, a barred door and cinematic lighting.
+
+The workflow would be:
+
+Astra: develops the visual specification and identifies what the environment needs.
+
+Claude: creates or modifies the necessary scripts, project code and asset integration.
+
+Blender / Fab: supplies or produces the actual 3D geometry, textures and models.
+
+Unreal Engine: assembles and renders the environment.
+
+Astra: reviews screenshots and recommends visual improvements.
+
+Claude: implements the corrections.
+
+OpenCode can help coordinate coding tasks, but it won't independently create every 3D model, choose every asset, operate Unreal perfectly or guarantee a finished scene. Some work will still require us to use Blender, Unreal's editor and external asset sources.
+
+One limitation we need to understand
+Connecting both subscriptions isn't quite identical:
+
+ChatGPT Plus: OpenCode supports signing in with your ChatGPT account through its OpenAI provider.
+
+Claude Pro: use Claude Code authentication and OpenCode's Claude Agent integration. It isn't simply a direct Claude Pro login in OpenCode.
+
+We should also keep separate Git branches or worktrees for simultaneous work to avoid the two agents overwriting each other's changes.
+
+What I want to establish before we begin
+I suggest we make OpenCode the central development environment on your i7-14700 + RTX 2000 Ada workstation, with the laptop acting as your remote control and planning machine.
+
+One question: Is OpenCode currently installed on your laptop, your main workstation, or both?
+
+This might also interest you.
+
+
+
+for the main pc, opencode is there, but its being used by many other ppl i dont want that opencode to host my private ai agents , what should i do'
+In that case, do not use the existing shared OpenCode installation for THE OTHER SIDE. I would keep your game-development AI agents completely separate from the other people's work.
+
+You have two good options. My recommendation is Option 1.
+
+Option 1 — Install a separate, private OpenCode environment on your workstation
+Recommended
+You can have two independent OpenCode installations or environments on the same Windows PC:
+
+Existing OpenCode: leave it untouched for everyone else.
+
+Private OpenCode: exclusively for your game project, your ChatGPT login and your Claude authentication.
+
+Give the private environment its own:
+
+Configuration and agent definitions.
+
+Authentication credentials.
+
+Project directory.
+
+Git repository and worktrees.
+
+Conversation/session history.
+
+OpenCode supports separate configuration locations and project-level configurations. 
+
+OpenCode
++1
+
+Option 2 — Create a separate Windows user account
+This is actually the strongest option for your situation.
+
+Instead of sharing the same Windows account with everyone, create a dedicated Windows 11 account for yourself.
+
+Shared workstation
+
+Existing Windows account
+
+Other users' OpenCode sessions and projects
+Your private Windows account
+
+THE OTHER SIDE
+Your OpenCode, Astra, Claude, credentials, project files and Git repository
+How to create it
+Open Windows Settings.
+
+Go to Accounts → Other users.
+
+Select Add account.
+
+Choose the option to add a user without a Microsoft account, if you prefer a local account.
+
+Create a username and a strong password.
+
+Sign out of the shared account and sign into your new account.
+
+You can use the existing OpenCode application if it is installed machine-wide. Its user-specific configuration and authentication should be kept in your own Windows profile. 
+
+OpenCode
++1
+
+Your private setup would look like this
+Your Windows account
+│
+├── OpenCode
+│   ├── ChatGPT authentication
+│   └── Claude Code authentication
+│
+├── THE_OTHER_SIDE
+│   ├── Unreal Project
+│   ├── Blender Assets
+│   ├── Characters
+│   ├── Environments
+│   └── Git Repository
+│
+└── Private AI instructions
+    ├── AGENTS.md
+    ├── Art direction
+    └── Development plans
+Important: A separate Windows account protects against ordinary access by other users, but not against someone with administrator access to the PC. Don't share your Windows password or provider credentials.
+
+My recommendation
+Don't install a second copy of everything unnecessarily. Create your own Windows account first, then configure OpenCode and authenticate your AI providers inside that account.
+
+One question before I give you the exact setup commands:
+
+Do you currently use the same Windows login as the other people, or does everyone already have their own Windows account on the workstation?
+
+can i create one more opencode in the same windows user
+Yes. Absolutely. You can run a second, independent OpenCode setup under the same Windows user without disturbing the existing installation.
+
+In fact, you may not even need to install the OpenCode application twice.
+
+OpenCode supports a custom configuration directory through OPENCODE_CONFIG_DIR. This lets you maintain separate agent definitions, commands, plugins and configurations. 
+
+OpenCode
++1
+
+What I recommend
+OpenCode — Existing
+
+Leave untouched
+Other people's projects and sessions.
+
+OpenCode — THE OTHER SIDE
+
+Your private environment
+Separate configuration, agents, project and session database.
+
+How to launch your private instance
+First, create a folder:
+
+mkdir C:\THE_OTHER_SIDE\OpenCode-Private
+
+Then open PowerShell and run:
+
+$env:OPENCODE_CONFIG_DIR = "C:\THE_OTHER_SIDE\OpenCode-Private"
+cd C:\THE_OTHER_SIDE
+opencode
+
+This launches OpenCode using your custom configuration directory.
+
+Important: This separates configuration, but does not automatically guarantee separate authentication credentials or session databases. We should configure those separately and verify the data paths before connecting your accounts.
+
+My suggestion
+Let's create a desktop shortcut named THE OTHER SIDE — AI Studio that launches your private OpenCode instance directly.
+
+That way:
+
+Existing OpenCode remains untouched.
+
+Your private agents have their own configuration.
+
+You can use your ChatGPT and Claude accounts.
+
+Your game project stays separate.
+
+I can walk you through creating this safely, one step at a time.

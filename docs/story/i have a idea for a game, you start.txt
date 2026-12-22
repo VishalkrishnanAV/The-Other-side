@@ -1,0 +1,1317 @@
+i have a idea for a game, you start out in a Northkorean harsh prison as a prisoner, and the first part of the game is spent in the priosner's pov, and you start by memorizing the guard's key pattern and then passing it onto an accomplice during prison visitor time, they get you the printed key and you you use that to open the cell and tackle one guard and get his gun, then you and the other prisoners start a mutiny and open up other cells and gather people, soon you take one block of the priosn under your control, then the gamers pov switches to a north korean guard where his sole objective is to prevent this armed rebellion from escaping, so he starts out calmly playing cards with his friends before the alarms blast and his head asks him to gear up and move on, he then goes to the prisoner occupied block along with reinforcements and tries to take the mutiny down, meanwhile the prisoners are looking for a way out, though they know that the way out is full of snow and is freezing, they cant leave the prison without finding the main entrance they use up the ammo in the stores to try and blow the walls out, pov back to the guard and you are tasked to shoot prisoners on sight, then soon the fight becomes impossible for you and you are killed by the prisoners, po back to the prisoners and you make it out of the prison, at this point you make a couple of friends, a man and one woman and her child, all four of you make it out together as a group and you run to the nearest forest where your accomplice is waiting for you , he points to a tunnel that will keep you safe for now and promises a way out of north korea , things seem hopeful until nighttime where the soldiers discover the bunker and raid it , your accomplice is killed but the others survive, acting upon his instructions you make your way to nampo through forest paths and public transport all while the country is on the lookout for you, you have multiple close calls, including one where the guards raid a bus that you are on, eventually you reach the aformentioned address in nampo where you enter the market place and search for the mentioned address there, you find the safehouse where other people are hiding aswell, then the pov switches to the northkorean military general who got info that defectors might me in the market place of nampo, so he brings artillery and cannons an opens fire at civillans, soldiers enter the house that you are in aswell, pov back to you, and you are to shoot soldiers and keep your location a secret, you finally manage to escape the market place and move towards Sariwon, here, you get the news that the military have prepared fortified gates at the bypass towards Sariwon , and that you'll have to manually ovveride them, so you get access to a aromored military bus by hijacking it and ride that bus straight onto the military gated checkpost, in this tussle , the woman who has been with you till the start falls to her wounds, Then from sariwon, you move hastily towards kaesong, where you meet the final group of defectors who plan to bypass a weak border chink and move to south korea, the plan however is thwarted when one of the defector group snitches on your team and alerts the snipers, so the pov switches to the sniper where he snipes the defectors, But you and your team move through dense forestry , hiding from the snipers at every step, finally , when you are only a few hundred meters from the border , all three of you make a run for it and full fire starts raining upon you, all three of you are shot in multiple spots but still move on, the man however is too weak to move and commands you and the little girl to move on without him, finally both of you boost yourselves over the spiky fence (not electricuted because of a power shortage that day) and fall onto the other side of the fence , both of you pass out and the next thing you know is that you are in a south korean hospital and the game ends
+Vishal, this is actually a pretty compelling concept for a survival-thriller game. And what makes it interesting isn't just the prison escape or the military encounters. It's the switching of perspectives between the people trying to escape and the people trying to stop them.
+
+You're essentially pitching a cinematic, single-player, narrative-driven survival game set in North Korea.
+
+I want to break this down because I think there's something worth developing here.
+
+1. The core concept
+
+브런치
+Snowy Checkpoint - Finished Projects - Blender Artists Community
+WORKING TITLE: THE OTHER SIDE
+Single-player narrative survival thriller
+A prisoner escapes a North Korean prison alongside other inmates and civilians. What begins as a prison rebellion gradually becomes a desperate journey across a heavily controlled country, ending at the South Korean border.
+
+Genre:
+
+First-person survival thriller.
+
+Stealth and tactical combat.
+
+Open-ended exploration within linear story chapters.
+
+Multiple playable characters.
+
+Psychological storytelling.
+
+2. Your story, divided into chapters
+I'd structure your existing story into eight chapters.
+
+Gulag: proč největším nepřítelem útěku nebyli strážní, ale samotná krajina
+Chapter 1 — The Prison
+
+You learn the guards' routines, communicate with your accomplice, obtain the key, and initiate the rebellion. The prison becomes a battleground.
+
+Prisoner POV
+Flick — AI Filmmaking Studio | We handle AI. You direct stories.
+Chapter 2 — The Other Side
+
+Perspective switches to a guard playing cards. The alarms sound. His ordinary evening turns into an armed emergency. His mission is to suppress the rebellion.
+
+Guard POV
+AI Generated Freedomcost Photos and Artwork | Deep Dream Generator
+Chapter 3 — Into the Cold
+
+The prisoners escape the compound, form a small group, and reach the forest bunker. Their first taste of freedom is short-lived when soldiers discover their hiding place.
+
+Prisoner POV
+北朝鮮レポート(4) 北朝鮮のバス｜今和泉隆行／地理人
+Chapter 4 — The Journey
+
+You travel towards Nampo using forest paths and public transport. Every checkpoint, passenger and approaching military vehicle becomes a potential threat.
+
+Stealth / Survival
+[GM Notes]  The Land of the Morning Light, Developer’s Commentary | Black Desert Console
+Chapter 5 — Nampo
+
+You reach the market and locate the safehouse. Meanwhile, the military general receives intelligence about defectors in the area and orders an assault.
+
+General POV → Prisoner POV
+Convoy - Plugins - Codefling
+Chapter 6 — The Checkpoint
+
+You head towards Sariwon. A fortified military blockade stands in your way. You commandeer an armored transport vehicle, but the escape comes at a devastating cost: the woman in your group dies.
+
+Major character death
+Creepy forest view
+Chapter 7 — The Last Crossing
+
+Near Kaesong, a betrayal exposes the escape group. The perspective switches to a sniper before returning to the protagonist. You and the survivors navigate the forest under constant threat.
+
+Multiple POVs
+Visites de la DMZ Corée | Visites guidées officielles de la frontière Nord-Sud
+Chapter 8 — The Other Side
+
+The final desperate sprint. The man sacrifices himself so you and the little girl can continue. Both of you cross the border, collapse, and awaken in a South Korean hospital.
+
+Ending
+3. What I particularly like about your concept
+There are four things that could make this stand out.
+
+A. Perspective switching
+
+This is probably your strongest storytelling device.
+
+Imagine playing as a prisoner, fighting to survive, and then suddenly becoming the guard who has to confront the consequences of that rebellion.
+
+You aren't necessarily playing a villain. You're playing someone who has a job, friends, orders and a family, and who suddenly finds himself in an extraordinary situation.
+
+That creates moral complexity.
+
+B. The group
+
+The man, woman and child are important.
+
+Without them, this is just an escape game.
+
+With them, it becomes a story about responsibility, attachment and sacrifice.
+
+I'd strongly recommend giving each character a distinct personality and allowing the player to develop genuine emotional connections with them.
+
+C. The environment
+
+North Korea gives you an interesting environmental setting:
+
+Vast snowy forests.
+
+Isolated prison compounds.
+
+Abandoned rural roads.
+
+Dense urban marketplaces.
+
+Military checkpoints.
+
+Mountainous border terrain.
+
+The contrast between the freezing countryside and crowded cities could make the journey visually memorable.
+
+D. The ending
+
+I like that you don't end with the protagonist heroically celebrating their escape.
+
+They collapse.
+
+They wake up in a hospital.
+
+The player doesn't immediately know whether everyone survived.
+
+That's a much more emotionally grounded ending.
+
+4. What I would change
+There are a few narrative issues I'd address before development.
+
+1. Give the guard more character development. His POV shouldn't exist solely to provide another shooting sequence. Establish his relationships and internal conflict before the rebellion.
+
+2. Make the general a recurring character. Introduce him earlier through radio broadcasts, briefings or cutscenes. This makes his eventual involvement feel earned.
+
+3. Build stronger relationships within the group. The woman's death will only have emotional weight if the player has spent enough time with her.
+
+4. Make the child's presence meaningful. She shouldn't simply be someone the protagonist has to protect. Give her personality, dialogue and moments where she contributes to the story.
+
+5. Research the geography carefully. The prison, Nampo, Sariwon, Kaesong and the border need to form a plausible journey. The real-world geography and political circumstances will need research rather than simply connecting locations for gameplay convenience.
+
+5. One important development consideration
+Given your previous interest in realistic game development and your current hardware (10th-generation Intel i3 with integrated UHD graphics), I would distinguish between the game you envision and the first version you can realistically build.
+
+Your concept is ambitious. It involves:
+
+Multiple large environments.
+
+Character animations and facial expressions.
+
+AI-controlled soldiers and civilians.
+
+Stealth systems.
+
+Gunplay.
+
+Vehicle sequences.
+
+Multiple playable characters.
+
+Cinematic transitions.
+
+This is considerably larger than a typical beginner game-development project.
+
+I'd recommend eventually building it in Unreal Engine, but starting with a small playable prison chapter before attempting the entire game.
+
+6. My biggest question about your vision
+There's one creative decision I'd like you to make before we develop this further.
+
+What emotional experience should the player primarily take away from the game?
+
+Primary emotional direction
+
+
+Heartbreaking survival story
+
+Political thriller
+
+Cinematic action thriller
+
+Psychological thriller
+Visual and gameplay direction
+
+
+Grounded realism
+
+AAA cinematic
+
+A mixture of both
+I think there's potential here for a genuinely memorable narrative game, particularly if you prioritise the characters and atmosphere over simply making it a shooter.
+
+Very realistic game, that is a heartbreak thriller
+Then I think we've found the identity of your game.
+
+A brutally realistic, emotionally devastating survival thriller.
+
+Not a superhero escape story. Not a power fantasy. Not a game where the protagonist single-handedly defeats an entire military.
+
+The player should feel vulnerable throughout the experience. Every bullet matters, every encounter carries consequences, and every character they lose should leave an emotional impact.
+
+The game's creative identity
+브런치
+Prisoner Images – HD & 4K Photos Free to Download | PikWizard
+‘Green Border’: inmigrantes a palos, sin un mínimo refugio | Cultura | EL PAÍS
+THE OTHER SIDE
+A REALISTIC SURVIVAL HEARTBREAK THRILLER
+
+Core themes: Survival. Desperation. Betrayal. Sacrifice. Hope.
+
+1. Five principles I would establish
+Element
+
+Direction
+
+Combat
+
+Dangerous, unpredictable and unforgiving
+
+Characters
+
+Human, flawed and emotionally complex
+
+Environment
+
+Photorealistic, cold and oppressive
+
+Storytelling
+
+Subtle dialogue, environmental storytelling
+
+Death
+
+Permanent, consequential and emotionally significant
+
+2. The most important thing: make the player care
+I would spend considerable time developing the three companions.
+
+The man: Perhaps an older former railway worker who has spent years trying to escape. He is practical, protective and occasionally cynical. He becomes something of a father figure to the little girl.
+
+The woman: Someone who has her own reasons for escaping. She is not simply a companion who needs rescuing. She has opinions, fears and ambitions for her daughter's future.
+
+The little girl: She should behave like an actual child. She gets tired, asks uncomfortable questions, becomes frightened by gunshots and occasionally doesn't understand why everyone is running.
+
+Imagine a scene during the journey where the little girl asks:
+
+"When we get there, will there be snow too?"
+
+And the protagonist responds:
+
+"I don't know. Maybe."
+
+That sort of understated dialogue can be more powerful than an elaborate cinematic speech.
+
+3. The visual direction
+I would avoid the typical oversaturated AAA military-shooter aesthetic.
+
+Korea Północna: dramatyczna sytuacja więźniów religijnych | Aktualności | Centrum Ochrony Praw Chrześcijan
+Prison
+
+Cold concrete, fluorescent lights, muted colours.
+
+Highlights from the International Landscape Photographer of the Year
+Countryside
+
+Desaturated greens, grey skies, heavy snowfall.
+
+Is Hanoi Worth Visiting? A Comprehensive Guide To Exploring The Capital Of Vietnam
+Nampo
+
+Crowded, claustrophobic, unpredictable.
+
+Visites de la DMZ Corée | Visites guidées officielles de la frontière Nord-Sud
+The border
+
+Quiet, terrifying and emotionally overwhelming.
+
+4. Three things I would absolutely avoid
+Unrealistically powerful protagonists who can survive dozens of bullets.
+
+Excessive background music telling players when to feel sad.
+
+Convenient character deaths that exist purely to shock the audience.
+
+Instead, let the silence, performances, animation and circumstances carry the emotion.
+
+5. I want to establish three major design decisions
+There are three things that will fundamentally change how we develop this game.
+
+1. Death system
+
+Should the protagonist die and restart from checkpoints, or should the game use a more grounded approach with limited checkpoints and substantial consequences?
+
+2. World design
+
+Should the journey be a linear, carefully directed cinematic experience, or should players have explorable areas with multiple ways to approach their objectives?
+
+3. Perspective switching
+
+Should we retain your original idea of occasionally playing as the North Korean soldiers, including the guard and general, or should the entire game remain primarily from the escapees' perspective?
+
+My recommendation is to retain the perspective switching. It could become the game's defining narrative feature.
+
+One thing I particularly want to preserve: the ending where the protagonist and little girl wake up in a South Korean hospital. No triumphant soundtrack, no grand speech. Just the realisation that they made it, and the people who helped them get there might never have that chance.
+
+the players will die, but they can continue playing from the last checkpoint, however in some guard scenes , it will become impossible for the guard to survive and they will be killed, and the pov will switch to the next scene
+I really like this decision. It gives us two different kinds of death, and both serve the storytelling.
+
+More importantly, the game doesn't promise that every playable character can survive.
+
+1. Two types of death
+A. Player-controlled death
+When playing as the protagonist or another escapee:
+
+Getting shot, falling from dangerous heights or suffering fatal injuries results in death.
+
+The player restarts from the last checkpoint.
+
+Checkpoints should be positioned naturally within the narrative.
+
+Injuries and ammunition scarcity should make combat dangerous.
+
+The objective is to survive, not to become an unstoppable soldier.
+
+B. Scripted character death
+This is where your idea becomes particularly interesting.
+
+Consider the prison guard sequence.
+
+HeistLine – Coming Soon
+You initially play as a guard who is completely unaware of the rebellion.
+
+You play cards with colleagues, talk about ordinary things and go about your shift.
+
+Then the alarms sound.
+
+You respond to the emergency, enter the prison block and attempt to contain the rebellion.
+
+Eventually, the situation becomes overwhelming.
+
+Your character is killed.
+
+Instead of displaying a conventional GAME OVER screen, the camera stays with the scene briefly before transitioning into the next playable perspective.
+
+No restart required
+The death is part of the story, not a gameplay failure.
+
+2. An interesting storytelling opportunity
+I'd take this one step further.
+
+Imagine that the player has just spent 20 minutes playing as the guard.
+
+They've learned his personality, seen his colleagues and experienced the prison rebellion from his side.
+
+Then, after his death, the next scene begins with the protagonist walking through that same corridor.
+
+The player might even encounter the guard's body.
+
+Suddenly, the two perspectives become connected.
+
+This is the kind of storytelling that can make perspective switching genuinely meaningful rather than just a gimmick.
+
+3. One rule I'd establish
+Death must have narrative meaning.
+
+Character
+
+Death mechanic
+
+Main protagonist
+
+Checkpoint restart
+
+Prison guard
+
+Scripted death
+
+Military general
+
+Scripted narrative outcome
+
+Companions
+
+Story-dependent permanent deaths
+
+Sniper
+
+Depends on the story
+
+The player should never mistake an intentionally scripted death for a failed gameplay attempt.
+
+I'd also avoid making every guard playable character inevitably die. Scripted deaths should be reserved for moments where they genuinely advance the narrative.
+
+We've established the death system. I want to keep building this as an actual game design document rather than just a story synopsis.
+
+Next, let's establish the world structure: should the game have relatively open environments within each chapter, or should it be a tightly controlled, linear cinematic experience?
+
+not fully open, but it should be free to explore to some extent in some places, like the nampo markets, and the forests while being restrictive in others,mostly , the world is "restricted" such that if a player moves too out of the way, they are spotted by a guard and are killed
+That's a very good direction. What you're describing is essentially a semi-linear survival game with controlled exploration and environmental boundaries enforced through the story itself.
+
+I think this is much better suited to your narrative than a fully open world.
+
+You want players to feel free to explore, but never feel completely safe.
+
+1. World design: controlled freedom
+I'd divide the environments into three categories.
+
+한국에서 사라져 가는 것들
+Type A — Exploration areas
+
+High exploration freedom
+Nampo marketplace.
+
+Forest hiding areas.
+
+Abandoned buildings.
+
+Safehouses.
+
+Players can investigate surroundings, discover resources, interact with characters and find alternative paths.
+
+The Front Line (2011)
+Type B — Restricted exploration areas
+
+Moderate exploration freedom
+Roads between settlements.
+
+Military checkpoints.
+
+Residential districts.
+
+Forest routes near military installations.
+
+Players can explore, but wandering too far or behaving suspiciously attracts attention.
+
+Intense Prison Atmosphere: A Dark Depiction of Maximum-Security Environments
+Type C — Controlled sequences
+
+Very limited exploration
+Prison escape.
+
+Military assault sequences.
+
+Armored vehicle escape.
+
+Final border crossing.
+
+These sections are tightly directed to preserve pacing and cinematic storytelling.
+
+2. Your idea of geographical restrictions
+I particularly like your idea of using guards to enforce boundaries.
+
+However, I'd implement it carefully.
+
+Rather than having invisible walls, the game should make the restrictions feel like genuine consequences of being in North Korea.
+
+For example:
+
+You're exploring a forest.
+
+You notice an interesting abandoned building and decide to investigate.
+
+As you approach, you hear distant voices. You continue walking.
+
+A patrol spots you.
+
+You attempt to retreat, but the soldiers identify you as an escaped prisoner.
+
+The situation escalates, and you are killed.
+
+The checkpoint reloads.
+
+This makes the world feel dangerous without needing conventional invisible walls.
+
+One distinction: ordinary exploration shouldn't result in instant death simply because the player takes a slightly different route. Give warnings and opportunities to retreat where appropriate. Save unavoidable deaths for genuinely dangerous situations.
+
+3. The Nampo marketplace could be one of your best levels
+【穴場発見】韓国ソウルで地元民に人気の市場と隠れた美味しいお店15選 | 子連れで海外旅行のに行く
+Midjourney  Asia Image Prompts • PromptDen
+INDIA-KASHMIR-FRISK
+I'd make this one of the most explorable locations in the entire game.
+
+Players could:
+
+Walk through different market sections.
+
+Listen to conversations.
+
+Search for the safehouse address.
+
+Interact with vendors.
+
+Observe military patrols.
+
+Explore back alleys.
+
+Find temporary hiding places.
+
+But the atmosphere should gradually change.
+
+At first, the marketplace is noisy and ordinary.
+
+Then military vehicles arrive.
+
+Vendors begin closing their stalls.
+
+People start running.
+
+The sound of artillery interrupts conversations.
+
+And suddenly, the same marketplace that felt relatively safe becomes a nightmare.
+
+That environmental transformation could be spectacular.
+
+4. A gameplay mechanic I'd introduce: suspicion
+Instead of relying entirely on scripted guard encounters, introduce a contextual suspicion system.
+
+Illustrative suspicion progression
+
+Unnoticed
+
+Safe
+Normal exploration. Nobody suspects you.
+
+Suspicious
+
+Caution
+A patrol notices unusual behaviour.
+
+Identified
+
+Danger
+Soldiers recognise the escapee and pursue them.
+
+This system could vary depending on the chapter. In the marketplace, suspicion might arise from behaviour. In the forest, it might arise from entering exposed areas or being spotted by patrols.
+
+5. What we've established so far
+Design category
+
+Decision
+
+Genre
+
+Realistic heartbreak thriller
+
+Perspective
+
+Multiple playable perspectives
+
+Death
+
+Checkpoint-based and scripted
+
+World
+
+Semi-linear
+
+Exploration
+
+Context-dependent freedom
+
+Boundaries
+
+Enforced through believable threats
+
+Atmosphere
+
+Oppressive, grounded and cinematic
+
+6. One more important decision: the camera
+I want to establish this early because it affects almost every aspect of development.
+
+Which camera direction do you envision?
+
+
+Entirely first-person
+
+First-person gameplay + third-person cutscenes
+
+Hybrid, with occasional third-person sequences
+My preference would be the second option. It lets players experience the fear directly while giving important emotional scenes room to breathe.
+
+For the camera, I choose: First-person gameplay, but third-person cinematic cutscenes.
+Excellent. Let's lock that in as the camera direction.
+
+Camera direction established
+First-person gameplay + third-person cinematics
+This is probably the strongest combination for the kind of game we're developing.
+
+1. First-person gameplay
+Amnesia The Bunker: Walkthrough - gamepressure.com
+Game Jolt - Share your creations
+How Where Winds Meet brings Chinese wuxia fantasy to the open world - Epic Games Store
+The player experiences the world directly through the character's eyes.
+
+This applies to:
+
+Prison exploration and escape.
+
+Gunfights and stealth.
+
+Conversations and interactions.
+
+Forest exploration.
+
+Public transport sequences.
+
+Military checkpoints.
+
+The final border crossing.
+
+The advantage is immersion. Players see what the character sees, rather than watching events from a detached camera.
+
+2. Third-person cinematic cutscenes
+Unstoppable vision driving global change at Blockchain Sports
+Child 44 review | GamesRadar+
+'Constellation' season 1 episode 4 review: Compelling drama makes up for a thin mystery | Space
+Use third-person cinematics for moments where seeing the characters' expressions and body language matters.
+
+Some important examples:
+
+The protagonist's first interaction with the woman and child.
+
+The accomplice's death at the bunker.
+
+The woman's death during the Sariwon escape.
+
+The man's final sacrifice.
+
+The protagonist and little girl crossing the border.
+
+Waking up in the South Korean hospital.
+
+I'd avoid interrupting gameplay with unnecessary cutscenes. Let players experience ordinary conversations and smaller emotional moments themselves.
+
+Our game design document — current decisions
+THE OTHER SIDE
+GAME DESIGN FOUNDATION · VERSION 0.1
+
+Category
+
+Established direction
+
+Genre
+
+Realistic heartbreak thriller
+
+Perspective
+
+Multiple playable characters
+
+Main camera
+
+First-person
+
+Cinematics
+
+Third-person
+
+World
+
+Semi-linear
+
+Exploration
+
+Partially unrestricted
+
+Death
+
+Checkpoints + scripted deaths
+
+Atmosphere
+
+Photorealistic, oppressive
+
+Story
+
+Escape from North Korea
+
+3. The next major decision: gameplay realism
+There's something important we need to settle before discussing Unreal Engine, assets, animations or development.
+
+How realistic should the actual character movement and interactions be?
+
+For example, consider these differences:
+
+Movement: Should walking, running, crouching and climbing have realistic weight and momentum, rather than conventional FPS movement?
+
+Gunplay: Should weapons have realistic recoil, reload animations, handling and limited ammunition?
+
+Injuries: Should getting shot affect movement, aiming and stamina?
+
+Interactions: Should opening doors, searching drawers, picking up objects and helping injured companions involve physical animations?
+
+My recommendation is to pursue grounded realism across all four, without making basic interactions unnecessarily tedious.
+
+I want this game to feel less like someone playing a video game and more like someone experiencing an extraordinarily frightening event.
+
+Movement: Should walking, running, crouching and climbing have realistic weight and momentum, rather than conventional FPS movement?
+Gunplay: Should weapons have realistic recoil, reload animations, handling and limited ammunition?
+Injuries: Should getting shot affect movement, aiming and stamina?
+Interactions: Should opening doors, searching drawers, picking up objects and helping injured companions involve physical animations? yes for all of these
+Perfect. Then we're committing to full grounded physical realism as one of the game's defining characteristics.
+
+I want to make an important distinction: realism shouldn't mean making the game frustrating. It should mean that the player's body, surroundings and limitations feel believable.
+
+1. Physical movement system
+Amnesia: The Bunker — это вас заперли с ним. Рецензия / Игры
+Movement should have physical weight.
+
+Movement
+
+Behaviour
+
+Walking
+
+Natural acceleration and deceleration
+
+Running
+
+Increased camera movement and breathing
+
+Crouching
+
+Lowered viewpoint and slower movement
+
+Climbing
+
+Context-sensitive physical animations
+
+Jumping
+
+Limited, believable movement
+
+Exhaustion
+
+Reduced stamina and slower recovery
+
+I'd also introduce contextual movement effects: walking through deep snow should feel different from walking on concrete or wet pavement.
+
+2. Gunplay and weapon handling
+Road to Vostok ha fatto delle ottime vendite iniziali, i contenuti annunciati sono già tutti finanziati - Multiplayer.it
+The important design principle is that weapons should feel like physical objects rather than extensions of the camera.
+
+Distinct weapon-handling animations.
+
+Visible reload and handling sequences.
+
+Limited ammunition.
+
+Contextual weapon movement.
+
+Believable sound and environmental reactions.
+
+Avoid excessive screen shake. Realism should come from animation, sound and character behaviour rather than making the game uncomfortable.
+
+3. Injury system
+This could be particularly important to the emotional experience.
+
+Watch 2047 Sights of Death | Netflix
+I'd introduce several injury states:
+
+Condition
+
+Gameplay effect
+
+Minor injury
+
+Slight movement impairment
+
+Serious injury
+
+Reduced movement and stamina
+
+Severe injury
+
+Difficulty performing physical actions
+
+Critical injury
+
+Immediate threat to survival
+
+Injuries should also affect the character's appearance, breathing, posture and voice.
+
+Importantly, the system should not turn every injury into a generic red screen or automatically restore the character after a few seconds.
+
+4. Physical interaction system
+Outlast 2 tips: 7 things to know for survival | GamesRadar+
+Propagation: Paradise Hotel | Deku Deals
+Телеканал «2+2» анонсував новий серіальний сезон - Детектор медіа.
+This is where the game can become particularly immersive.
+
+I would implement:
+
+Physical door-opening animations.
+
+Searching drawers and containers.
+
+Picking up and examining objects.
+
+Helping injured companions walk.
+
+Supporting characters over obstacles.
+
+Contextual interactions with environmental objects.
+
+One detail I particularly like: when helping an injured companion, the character should physically support their weight rather than simply triggering a walking animation.
+
+5. Our established realism specification
+THE OTHER SIDE
+Four systems established
+Physical movement
+
+Weight, momentum, contextual movement and stamina.
+
+Realistic weapon handling
+
+Physical animations, ammunition scarcity and believable weapon behaviour.
+
+Persistent-feeling injuries
+
+Physical impairment, visual changes and consequences.
+
+Physical interactions
+
+Context-sensitive animations for objects, doors and companions.
+
+6. The next major decision: AI and NPC behaviour
+I think this is potentially one of the most important aspects of your game.
+
+Imagine the Nampo marketplace:
+
+Civilians don't simply stand around waiting for the player.
+
+Vendors conduct their daily activities.
+
+People react differently when military vehicles arrive.
+
+Some civilians run, others hide, and some remain confused.
+
+Soldiers communicate with each other and investigate suspicious activity.
+
+Companions react to nearby danger without waiting for scripted dialogue.
+
+I'd like to establish how ambitious you want this system to be.
+
+My proposed direction: NPCs should have independent routines, reactions, relationships and contextual behaviours, but the story should retain control over important events.
+
+This would give us a convincing world without requiring every character to be controlled by an expensive, unpredictable AI system.
+
+The goal is simple: the world should feel like it existed before the player arrived, and will continue existing after the player leaves.
+
+The entire world runs on strict rules, if the player pulls out his gun anywhere expect when dicrete or hidden, guards will immediately be alerted and he would be prosectuted, the player cannot hurt or injure civilans (for the most part) as that will cause the guards to take action, the player will also be periodically act as northkorean as possible (reciting names of supreme leaders, and lying about his identity ) throughout the game, breaking the strict vibe of the game and treating it as some free to kill game like gta will also be punished
+Now we're establishing something much more interesting than a conventional survival game's wanted system.
+
+You're describing a world governed by strict social, political and military rules, where the player must understand that they're operating inside an authoritarian surveillance state.
+
+The player isn't simply trying to avoid enemies. They're trying to avoid attracting attention in a society where seemingly ordinary mistakes can have serious consequences.
+
+I would make this one of the game's central mechanics.
+
+1. A strict behavioural system
+The world should have rules that apply consistently, whether or not the player is currently following a mission.
+
+World rules
+
+Weapon visibility
+
+Strict
+Drawing a weapon in public attracts immediate attention from nearby security personnel.
+
+Civilian safety
+
+Strict
+Attacking civilians triggers serious consequences, including security intervention and potentially mission failure.
+
+Identity
+
+Contextual
+The player must maintain a believable identity and respond appropriately to questioning.
+
+Social behaviour
+
+Contextual
+Unusual behaviour, suspicious conversations and inappropriate conduct can attract attention.
+
+Political environment
+
+Strict
+The player must navigate the country's political expectations, public rituals and social conventions.
+
+2. The identity and social compliance mechanic
+This is something I'd particularly like to develop.
+
+Throughout the game, the protagonist must convincingly behave like an ordinary North Korean citizen.
+
+For example:
+
+Answering questions about their identity.
+
+Recognising the country's supreme leaders.
+
+Responding appropriately to political references.
+
+Providing a convincing explanation for their whereabouts.
+
+Maintaining consistency when questioned by different people.
+
+Imagine this encounter:
+
+Guard: "Where are you going?"
+
+Player: "I'm visiting my relatives."
+
+Guard: "Which district?"
+
+The player must remember the identity and story they've established.
+
+A contradiction could make the guard suspicious.
+
+I'd also introduce a memory system for the protagonist's fabricated identity, so players aren't expected to memorise arbitrary information without assistance.
+
+One important distinction: these interactions should be grounded in researched historical and contemporary North Korean social conventions, rather than invented political rituals.
+
+3. The world should enforce its rules
+I don't want the game to use a generic GTA-style wanted-level system.
+
+Instead, consequences should depend on the actual circumstances.
+
+Player behaviour
+
+Possible consequence
+
+Drawing a gun publicly
+
+Immediate security response
+
+Attacking a civilian
+
+Severe security intervention
+
+Giving contradictory identity information
+
+Questioning and investigation
+
+Entering a restricted area
+
+Interception or detention
+
+Ignoring an official instruction
+
+Suspicion or escalation
+
+Behaving suspiciously near a checkpoint
+
+Inspection
+
+There should also be differences between locations.
+
+For example, drawing a weapon inside an abandoned forest bunker is different from drawing one in a crowded Nampo marketplace.
+
+4. Civilians must feel like real people
+Life In North Korea
+Street scene Pyongyang | Since a few years many small shops … | Flickr
+North Koreans commuters leave a bus stop
+I would make civilian protection a fundamental design principle.
+
+Civilians shouldn't be disposable background characters.
+
+They should have:
+
+Daily routines.
+
+Personal conversations.
+
+Reactions to military activity.
+
+Individual fears and personalities.
+
+Relationships with other NPCs.
+
+The player should understand that their actions can endanger innocent people.
+
+I would avoid making civilian harm a simple numerical penalty. Consequences should be contextual, serious and narratively believable.
+
+5. An important mechanic: the world remembers
+Here's something I would add.
+
+Suppose you attract attention at a checkpoint.
+
+You manage to escape.
+
+However, the next town has increased security, soldiers are checking identities more carefully, and your companions are nervous.
+
+Your actions have affected subsequent gameplay.
+
+This creates continuity between chapters instead of making every location feel like a completely separate level.
+
+6. One more major design decision
+We now have movement, gunplay, injuries, interactions, world restrictions and behavioural rules.
+
+The next thing I'd like to establish is the companion AI system.
+
+Consider the little girl travelling with you.
+
+Should companions:
+
+A. Follow the player automatically: They stay close, hide when instructed and follow the main storyline.
+
+B. Behave independently: They have their own personalities, make decisions, become frightened, sometimes refuse to follow dangerous instructions and react independently to their surroundings.
+
+C. A mixture of both: They follow the story's progression but behave independently within each situation.
+
+My recommendation is C. It gives us believable characters without making companion management unnecessarily frustrating.
+
+They should have their own personas , the girl should follow her mother, but the man the woman and me , we should stick together throught but not in every step, throughout the story they should go seperately briefly(mostly for fetching supplies or meeting people)  and join back once again,
+I like this considerably more than having three NPCs permanently walking behind the protagonist. It makes the group feel like a collection of people who are independently trying to survive, rather than three AI followers.
+
+I would establish a character-driven companion system in which everyone has their own personality, priorities, fears and relationships.
+
+1. The four main characters
+Seung-beom Ryu foto The Berlin file
+The protagonist
+
+The player's character.
+
+Primary perspective throughout the escape.
+
+Develops relationships with the other three.
+
+Has to make difficult decisions.
+
+Doesn't necessarily become the group's leader immediately.
+
+【韓国俳優】クセが強い名脇役9選！ストーリーにスパイスを加える名優たち！ - 恋する韓流ドラマ
+The man
+
+The practical and experienced member.
+
+Independent and resourceful.
+
+Has knowledge of the country and its transport systems.
+
+Sometimes separates from the group to find supplies.
+
+Develops a protective relationship with the girl.
+
+朴敘俊親曝《水泥烏托邦：末日浩劫》原本沒有他！《水泥烏托邦》揭露人類在浩劫重生下的黑暗與光明
+The woman
+
+The girl's mother.
+
+Protective and emotionally complex.
+
+Has her own opinions and priorities.
+
+Doesn't blindly agree with the protagonist.
+
+Sometimes takes independent decisions to protect her daughter.
+
+Eugene’s Daughter Amazes Netizens With Her Grown-up Appearance  - KbizoOm
+The girl
+
+The youngest member.
+
+Follows her mother rather than the protagonist.
+
+Has age-appropriate behaviour and reactions.
+
+Gets tired, frightened and curious.
+
+Gradually develops trust in the other survivors.
+
+These are initial personality directions, not final character biographies.
+
+2. How companion movement should work
+Your distinction is important: the group stays connected throughout the journey, but they don't need to be physically together every second.
+
+I'd establish three companion states.
+
+State 1 — Together
+
+『沈黙のレジスタンス ～ユダヤ孤児を救った芸術家～』公式サイト
+Everyone travels together, converses naturally and responds to environmental threats.
+
+State 2 — Temporarily separated
+
+'독전: 익스텐디드 컷'에 대한 짧은 감상 "이게 최선입니까?" < S노트 < 기사본문 - 싱글리스트
+One or more characters leave to fetch supplies, meet contacts or investigate something. Their actions can happen independently of the player.
+
+State 3 — Reunited
+
+독립영화 ‘지슬’ 열풍, 전국으로 확산 - 경향신문
+Everyone reconnects, shares information and continues the journey.
+
+The important thing is that separation shouldn't always feel like a mission objective. Sometimes the player should simply realise that someone isn't beside them anymore.
+
+3. Character independence
+This is where I would invest considerable development effort.
+
+For example, imagine the group hiding in an abandoned building.
+
+The man is examining the surroundings.
+
+The woman is checking the girl's condition.
+
+The girl is quietly looking at something she found.
+
+The protagonist is searching another room.
+
+Nobody needs to be explicitly commanded to perform these activities.
+
+Characters should also have disagreements.
+
+The woman might refuse to leave her daughter behind. The man might argue that staying longer is dangerous. The protagonist has to navigate the disagreement.
+
+These interactions should happen organically, not exclusively through dialogue choices.
+
+4. Relationships should evolve throughout the game
+I'd introduce an invisible relationship system.
+
+Not a conventional relationship meter displayed on screen, but a system that influences dialogue, trust and behaviour.
+
+For instance:
+
+If the protagonist consistently protects the group, companions become more comfortable relying on them.
+
+If the protagonist makes reckless decisions, the woman might become less willing to trust their judgement.
+
+The man and the girl gradually develop a bond.
+
+Characters remember arguments and meaningful interactions.
+
+Importantly, I wouldn't make the story dependent on a simplistic good/bad morality score.
+
+5. One particularly important scene
+Imagine reaching a temporary forest shelter.
+
+It's nighttime.
+
+The protagonist returns from searching for supplies.
+
+The man is sitting beside the girl, who has fallen asleep.
+
+The woman quietly asks whether you found anything.
+
+You shake your head.
+
+Nobody says anything for a few seconds.
+
+The man eventually says:
+
+"We'll try again tomorrow."
+
+And the scene continues.
+
+No dramatic soundtrack. No quest-completion notification. Just exhausted people trying to survive another night.
+
+That's the emotional atmosphere I'd aim for.
+
+6. A decision about companion consequences
+There's one thing we should settle before finalising the character system.
+
+Should companions be capable of dying from events outside scripted story moments?
+
+For example, if a patrol discovers the group during an unscripted exploration section, should companions potentially be killed, or should their survival be protected until the story's predetermined death scenes?
+
+My recommendation is to preserve the major scripted deaths, while allowing limited unscripted danger, injuries and separation. However, I would avoid random permanent companion deaths that could undermine the carefully written emotional story.
+
+No they shouldnt die in non scripted ways, similar to the last of us, there should be random attacks on the man, woman and the child, in situations where they are not able to fight back , the protagonist should rescue them in those situations, but for the most part, they have discrete immunity
+That settles an important part of the game's design. We're going with a scripted character-survival system combined with dynamic companion danger.
+
+And I understand the distinction you're making with The Last of Us: companions can be vulnerable, get attacked and require assistance, but the story doesn't get derailed because an AI companion randomly dies.
+
+1. Companion survival rules
+Permanent companion deaths
+
+Scripted only
+Companions cannot permanently die from random gameplay events. Their major deaths happen at predetermined narrative moments.
+
+Temporary danger
+
+Dynamic
+Companions can be attacked, injured, separated, captured temporarily or become incapacitated.
+
+Player responsibility
+
+Active gameplay
+The protagonist must intervene when companions are in danger.
+
+2. Dynamic companion rescue situations
+These should happen naturally throughout exploration.
+
+Netflix Reveals 34 New Korean Movies and TV Shows | Hypebae
+The man gets intercepted
+
+While searching for supplies, the man encounters soldiers. He attempts to avoid confrontation but gets cornered. The protagonist must intervene or find another way to help.
+
+Breaking Down the Epic Ending of K-Drama 'Sweet Home' | TIME
+The woman and child are discovered
+
+While hiding, their location is compromised. The woman tries to protect her daughter, and the protagonist must get them out.
+
+KOBIZ | Korean Film Biz Zone
+A companion becomes injured
+
+A character suffers an injury during an encounter. They need assistance moving, and the group must temporarily change its plans.
+
+3. Make companion immunity invisible
+One thing I'd strongly recommend: never make the player feel that companions have plot armour.
+
+For instance:
+
+Soldiers should actually aim at companions.
+
+Companions should react to nearby gunfire.
+
+They should fall, stumble and seek cover.
+
+They should have believable injury animations.
+
+The protagonist should sometimes have to physically help them.
+
+The underlying game system protects them from unscripted permanent death, but the presentation should maintain the illusion of genuine danger.
+
+4. The emotional payoff
+This system also makes your predetermined deaths considerably more powerful.
+
+Consider the woman.
+
+The player has spent hours protecting her and her daughter. They've rescued her during dangerous encounters and helped her through injuries.
+
+The player naturally begins to believe that they can keep her safe.
+
+Then comes Sariwon.
+
+She dies.
+
+And unlike previous encounters, there is no rescue sequence, no recovery and no checkpoint that brings her back within the story.
+
+The player has to continue without her.
+
+That's the sort of emotional contrast we should aim for.
+
+5. Companion AI specification
+Our current design is now:
+
+System
+
+Decision
+
+Independent personalities
+
+Yes
+
+Independent activities
+
+Yes
+
+Temporary separation
+
+Yes
+
+Automatic reunification
+
+Yes
+
+Individual relationships
+
+Yes
+
+Dynamic attacks
+
+Yes
+
+Rescue sequences
+
+Yes
+
+Temporary injuries
+
+Yes
+
+Random permanent deaths
+
+No
+
+Scripted permanent deaths
+
+Yes
+
+6. Next: how much control should the player have over companions?
+I'd like to settle one final companion-related mechanic.
+
+Should the player be able to issue basic commands such as:
+
+Stay here.
+
+Follow me.
+
+Hide.
+
+Come with me.
+
+Wait until I return.
+
+Or should companions make almost all decisions independently, with the player only occasionally being able to influence them through dialogue?
+
+My recommendation: basic contextual commands, with considerable independence. This maintains the feeling that you're travelling with real people rather than controlling a squad of soldiers.
+
+
+1 annotation
+Should the player be able to issue basic commands such as: Stay here. Follow me…
+yes he should, in some situations, there should be hints that force the player to use these commands aswell, example, the girl accidentally screams in pain once when soldiers are raiding nearby, its the mc's duty to issue a command to keep her silent, (by pressing a key to pacify her) if he fails to do so, soldiers will invade and the mission would fail
+I like this. We're moving towards a companion system where the player isn't simply responsible for keeping everyone alive, but also for managing their behaviour under extreme pressure.
