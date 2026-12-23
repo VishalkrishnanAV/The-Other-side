@@ -1,0 +1,84 @@
+1|Kit issue room
+A|Plank hook rail with iron hooks; Two hanging webbing straps with buckles; Two canvas satchels; Long worn plank bench; Pair of boots under the bench; Bracket wall lamp with glass jar; Two small high windows in the left wall; Two barred frosted windows; Outside wall with snow seen through the windows; Cast-iron radiator with bleed-off rust; Radiator feed pipes; Timber rack with diagonal brace; Taped repair on the rack post; Tied blanket stack; Straw-stuffed boots on the rack; Tall pigeonhole shelving; Folded uniforms in the pigeonholes; Ceiling and wall conduit with clips
+T|Cream over olive-brown wall with ragged paint line; Plaster loss low on the left wall and under the right window; Damp and salt at the wall base; Oiled worn bench wood with edge wear; Dark stained shelf wood; Dusty concrete floor with a warm sheen; Stained ceiling; Frost on the window glass; Canvas and webbing; Rusty painted cast iron
+2|Duty office
+A|Large steel window, 12 panes; Second steel window; Snowy wall outside; Radiator; Bakelite rotary phone with coiled cord; Goose-neck enamel lamp; Enamel cup with pencils; Open ledger; Pencil; Tied dark ledger in the foreground; Stamp and red ink pad; Stack of tied papers on the desk; Large desk with torn veneer edge; Slat-back chair; Dark green steel cabinet; Four-drawer filing cabinet; Paper piles on both cabinets; Open bookcase with files; Door with glazed panel, open; Fluorescent tube fitting; Bare lampholder on the ceiling; Conduit, junction boxes and switch
+T|Cream over green-grey wall; Paint loss by the big window; Rust stain round the ceiling fitting; Frost building at the window bottoms; Dark varnished desk with scratches; Torn veneer; Chipped enamel on lamp and cup; Aged ruled paper; Worn grey concrete floor; Dark skirting; Scraped green cabinet paint
+3|Staff washroom
+A|Two wall basins on iron brackets; Brass pillar tap; Open pipe stub in the wall; Framed old mirror; Rag on a nail; Soil stack with rag-wrapped joint; Low horizontal pipe with collars; Barred window with coping; Fluorescent fitting with open tube; Two-stall timber partition with frame; Ajar plank door with bolt and patch block; Shut plank door with hinges and pull; Squat pan on a step; Corrugated tin pail; Ceiling pipes; Ceiling beam
+T|Crazed off-white wall tiles with dark grout; Lost-tile cement patches following the grid; Bare plaster above the tiles; Rust runs below taps and basins; Small green floor tiles with worn patches; Wet brown staining by the basins; Peeling grey door paint and split boards; Rusty cast iron; Spotted mirror glass; Frosted window
+4|Property store
+A|Slotted-angle racks, left row; Slotted-angle racks, right row; Bolted rack feet; Folded clothing stacks; Tied cloth bundles, grey and mauve; White cloth bags; Paper parcels with string; Name tags and hanging tapes; Walking stick; Timber crate at the far wall; Table in the foreground; Ball of twine with loose end; Cloth parcel tied with string; Open ledger; Two barred windows; Fluorescent tube; Ceiling junction box and conduit; Hanging rod
+T|Cream over olive wall; Plaster loss on the far wall; Worn grey rack paint with rust; Wool, cotton and linen cloth; Brown paper; Scarred table wood; Cracked concrete floor; Frosted glass; Stained ceiling
+5|Search room
+A|Steel-topped table with rounded corners; Enamel tray; Two pairs of olive steel cabinets with padlocks; Wooden stool; Back-rest bench; Folded grey blanket; Hook rail with iron hooks; Two deep-set barred windows; Radiator and feed pipes; Hung fluorescent fitting with brackets; Conduit runs and switch box
+T|Cream over slate-blue wall; Plaster loss under the hook rail; Peeling by the cabinets and low on the right wall; Damp runs below the window; Brushed worn steel top with rust chips; Chipped olive paint; Pale worn rectangle on the floor; Low warm sunlight with bar shadows; Chipped dark skirting
+6|Reception
+A|Long boarded counter with rounded top; Splintered counter corner; Wire mesh screen on steel posts; Glass hatch panel; Wooden tray with papers; Open ledger; Black telephone; Queue rail with floor flanges; Back-rest wall bench with broken seat edge; Two barred windows; Radiator; Filing cabinet with papers; Typewriter; Desk with drawers; Round stool; Paper stack; Fluorescent fitting; Conduit loops and boxes
+T|Cream over pale green wall; Chipped green boarding; Worn edge wood on the counter; Raw splintered wood; Rusty mesh and posts; Chipped rail paint; Polished damp concrete floor; Cracked ceiling; Bare plaster on the right wall
+7|Intake room
+A|Bar screen, wall to wall with overlight; Bar gate, open, with lock box and hinges; Olive locker row with vents; Rolled blankets and canvas on the lockers; Desk with drawers; Chair; Open ledger; Tied paper stack; Tin cup with pencils; Two small tins; Wall bench behind the bars; Galvanised bucket; Slotted floor drain; Bare bulb on cord; Two barred windows; Conduit, switch box and pull cord; Raised sill
+T|Cream over green wall; Torn plaster and cement on the right pier; Damp streak between the windows; Rusty bars; Wet concrete with reflections; Muddy boot prints; Slush and snow at the sill; Bar shadows on the floor; Olive locker paint
+8|Main guard room
+A|Heavy card table; Playing cards, face-up and stacks; Three enamel mugs; Green thermos with steel cap; Army coat with brass buttons over a chair; Chair with string-bound back; Two more chairs; Pendant enamel shade; Four-door locker with crate and blankets; Pot stove with cast door; Stove pipe with elbow; Ash bucket, shovel and poker; Notice ghost with torn paper; Doorway to the lit corridor; Conduit, wall switch boxes
+T|Cream over dark green wall; Soot bloom above and behind the stove; Ash on the floor; Scratched dark table wood with cup ring; Chipped enamel; Wool coat; Locker paint chips; Yellowed plaster; Worn concrete floor
+9|Armoury
+A|Rifle rack with slots and base; Three rifles; Locker row with vents and feet; Tall two-door cabinet; Two stacked trunks; Small wooden box; Counter desk with boarded front; Bound ledger; Perforated metal tray; Chair; Lit caged fluorescent fitting; Unlit second fitting; Conduit and two switch boxes
+T|Yellow-stained cream over grey wall; Plaster loss at the paint line; Worn varnish on the desk edge; Dark rack timber; Gunmetal and stock wood; Chipped locker paint; Pale worn track on the floor; Greenish light
+10|Interrogation room
+A|Timber restraint chair with leather strap; Bolted steel floor plate; Desk in the foreground; Tin mug; Ashtray tin; Open blank ledger; Chair back; Concrete trough with tap and pipe; Bucket; Steel door with light under it; Round floor drain; Pendant bulb; Round junction box; Sagging clipped cable; Conduit
+T|Cream over blue-grey wall; Peeling at the wall base; Notice ghost on the wall; Rust run by the left corner; Wet floor stain round the drain; Warm light pool; Split raw timber; Stained dark desk wood; Leather
+11|Holding room
+A|Heavy steel door leaf in the foreground with lock plate and handle; Long bracketed wall bench; Short bench on the far wall; Steel door with viewing slot; Bucket; Floor drain; Shaded pendant lamp; Conduit and pull switch
+T|Cream over dull red wall; Peeled strip above the paint line; Dark rubbed grease band above the bench; Moss and damp run above the drain; Salt and plaster loss on the right wall; Wet patchy floor; Pale worn strip by the bench; Chipped blue door paint with rust; Light under the door
+12|Medical exam room
+A|Glazed medicine cabinet; Two amber bottles; Gauze roll; Enamel basin on a stand; Wall tap; Step stool; Vent grille; Bare spring bed; Bed with striped mattress; Bed with sheet and grey patch; Bed with rumpled sheet; Wheeled trolley; Kidney tray and tin mug; IV stand; Desk; Slat-back chair; Open ledger; Two fluorescent fittings; Vertical pipes; Conduit with boxes
+T|Glazed white tiles with grey grout; Rust streaks on the tiles; Cement patch on the far wall; Rusty white enamel paint; Large grey floor tiles; Stained ceiling; Mattress ticking; Creased linen; Scratched dark desk
+13|Admission photography
+A|Canvas backdrop with patches and height marks; Backdrop rail; Round three-leg stool; Wall-arm reflector lamp; Plate camera with bellows and ground glass; Timber tripod; Steel cabinet; Bench with frayed cloth; Caged ceiling lamp; Ceiling beams; Conduit and switch box
+T|Cream over green wall; Peeling on the left wall; Creased, patched canvas; Pale foot marks on the floor; Cracked dark floor; Warm lamp pool; Leather bellows; Varnished wood and brass; Rusty cabinet paint
+14|Kitchen
+A|Masonry range with two fire doors; Two large iron pots with steam; Range flue with elbow; Coal on the range edge; Grain sack, rolled open; Long plank table; Four enamel bowls of soup; Ladle; Dented kettle with lid and handle; Cabbage leaves; Plank rack with pots and bowls; Wrapped bundle and crate on the rack; Hinged serving hatch with flap; Caged lamp in the room behind; Right-hand rack with pots; Concrete sink with tap; Long drain channel; Square drain grate; Hung tube fitting; Ceiling pipes
+T|Cream tiles with rust and grease; Heavy soot behind the range; Burnt, chipped render; Dark green floor tiles, wet; Oily table wood with knife marks; Burlap; Chipped enamel; Dented aluminium; Plaster above the tiles
+15|Wash-up
+A|Long concrete sink with two bowls; Two brass taps; Rag-bound supply pipe with elbow; Large dish-drying rack; Small dish-drying rack; Stack of metal bowls; Three enamel mugs; Scrubbing brush; Hanging cloth; Serving hatch with sill; Pots behind the hatch; Hung tube fitting; Square floor drain; Conduit and switch; Vertical pipe with couplings
+T|Off-white tiles with lost-tile cement; Moss and damp below the taps; Flaking plaster on the sink front; Wet concrete rim; Grey peeling dado on the far wall; Small floor tiles with wet joints; Weathered rack timber; Dented tin; Coarse cloth
+16|Bath house
+A|Shower pipe with three heads; Long concrete trough with ledge; Long drain channel with grate; Coiled hose on a hook; Hose tail across the floor; Wheel valve; Plank bench; Bucket; Steel door in the foreground with handle and hinges; Caged lamp; Vertical pipe with collars; Ceiling conduit
+T|Yellowed tiles; Rust and ochre streaks under the heads; Rust on the trough front; Bare plaster above the tiles; Cement strip behind the hose; Small floor tiles with worn patches; Wet sheen; Salt at the right wall base; Chipped blue door paint
+17|Changing room
+A|Long plank bench; Rusty hook board with hooks; Hanging towel; Locker row with vents; Locker door hanging off; Open locker bay with shelf; Radiator with pipes; Doorway to the bath house; Trough and shower seen through it; Bare bulb; Paired ceiling pipes; Vertical pipes in the corner
+T|Tan over charcoal painted block; Block joints showing through paint; Peeling patches; Wet bare footprints; Worn dusty floor with rubble at the wall; Rusty locker paint; Rough broken door edge; Worn bench wood
+18|Visiting room
+A|Contact table in the foreground; Tied check-cloth bundle; Two chairs at the contact table; Three divided tables; Three mesh screens with steel frames; Chairs along the tables; Desk with ink set and open ledger; Desk chair; Steel cabinet with boxes on top; Square wall clock; Two dark doors with hatches; Three hung tube fittings; Conduit with switches
+T|Cream over pale green wall; Damp runs down the plaster; Scattered paint chips; Scratched table tops; Check cotton; Dark concrete floor with scuffs; Rusty cabinet paint; Chipped screen paint
+19|Parcel inspection
+A|Dial scale with pan; Opened parcel: brown paper, cloth and tin; Loose string; Bound notebook; Desk with splintered corner; Open door with lever handle; Corridor beyond with lamp and door; Plank rack; Three tied bundles; Slatted crate; Plank bench; Caged fluorescent fitting; Conduit, junction box and switch
+T|Yellow-stained cream over green wall; Scratched dado; Plaster chips on the right wall; Dented tin; Crumpled paper; Raw broken wood; Dark desk varnish; Damp concrete floor; Blue skirting
+20|Dry store
+A|Heavy plank racking in the foreground; Steel-clad door with pull handle; Wooden crate with battens; Rusty dented drum; Three grain sacks; Metal scoop; Pallet; Spilled grain; Barred window with snow; Bare bulb; Conduit and pull switch
+T|Limewashed block with grey mortar patches; Grey dado; Peeling white paint on the rack post; Burlap with stitching; Rust on the drum; Chalk rectangle on the floor; Cracked dusty floor; Rough sawn timber
+21|Cold store
+A|Steel shelf unit; Lidded glazed jar; Slatted crate with straw; Cut cabbage; White radishes; Insulated steel door with strap hinges and latch; Rope-packed door frame; Meat rail with five hooks; Barred window with ice; Caged lamp; Floor drain with channel; Conduit
+T|White tiles with lost and chipped tiles; Black mould in the corner; Bare plaster above the tiles; Frost runs on the steel door; Ice at the sill and wall base; Wet icy floor; Rusty shelf paint; Crazed jar glaze
+22|Kitchen waste
+A|Large lidded bin; Open bin with peelings; Lidded bins behind; Crushed bin with rusty hoops; Smaller bins on the right; Handcart with spoked wheels; Cart handles bound with wire and a metal sleeve; Peelings in the cart; Sink on legs with tap and trap; Barred window with snow; Bare bulb; Floor drain; Conduit with box; Corner pipe
+T|Grey block wall with brown damp; Dirty galvanised metal; Dented sheet metal; Wet floor with puddle; Curved wheel tracks; Cart wood; Chipped sink enamel; Dark stained ceiling
+23|Laundry
+A|Long concrete wash trough with three bays; Three taps on a pipe; Two washboards; Wrung cloth over the edge; Two tin tubs with water; Two washing lines with wall brackets; Two patched jackets; Trousers; Four hanging cloths; Clothes pegs; Barred window; Radiator with pipe; Caged lamp; Ceiling pipes
+T|Cream over blue-grey wall; Rust below the line brackets; Peeling at the right edge and under the window; Water runs on the trough; Glossy wet floor tiles; Drips and splashes; Wet wool with loose threads; Fogged glass; Galvanised tubs
+24|Latrines
+A|Five concrete stall walls with broken edges; Squat pans with ribbed footrests; Raised tiled step; Long concrete sink; Wall tap; Soap bar; Tin bowl; Dark bucket; Wide barred window with icicles; Caged lamp; Conduit and vertical pipe
+T|Cream tiles; Large plaster losses above the tiles; Pale plaster remnants on the stalls; Salt and frost at the stall bases; Stained pans; Wet dark floor; Frosted glass; Damp runs
+25|Waiting room
+A|Pale back-rest pew; Dark back-rest pew; Foreground pew; Round stove with pipe; Desk with papers; Chair; Hatch with sliding shutters and sill; Round wall clock; Two deep barred windows; Caged lamp; Conduit, box and switch
+T|Cream over pale green wall; Notice ghost with corners; Soot and damp near the stove; Damp below the windows; Circular scrape marks on the floor; Three different pew woods; Frosted glass; Dark skirting
+26|Registration
+A|Typewriter with paper; Tied paper stack; Loose papers; Wooden tray with papers; Ink bottle; Red ink pad; Desk with steel drawers; Padded chair back with torn seam; Spindle chair with one new spindle; Three filing cabinets; Paper stacks and metal box on top; Large window with latch; Snowy wall and tree outside; Radiator with pipes; Pendant metal shade; Dark door; Barred fanlight; Rubber mat with curled corner; Conduit, switch and vertical pipes
+T|Cream over green wall; Dented cabinet with torn paint; Peeling plaster; Ink stains on the desk; Scratched desk wood; Cracked leather; Ribbed rubber; Chipped radiator paint; Worn floor
+27|Round hall
+A|Ring of round columns; Curved ring beam; Four fluorescent fittings, one unlit; Conduit with junction boxes; Three openings to the passages; Doors down the passages; Large foreground piers
+T|White over blue columns with peeling bases; Star and ring inlay in the floor; Polished worn floor with cracks; Stained ceiling; Chipped pier plaster
+28|Block A guard post
+A|Drum stove on a stone slab; Stove pipe with ceiling collar; Pail with firewood; Corner desk; Black telephone; Radio set; Tin cup; Paper stack; Chair; Round wall clock; Key rack with keys; Switch panel; Barred windows on all sides; Bench; Pair of boots; Two fluorescent fittings; Conduit runs
+T|White over dark green wall, badly peeled; Rusty stove iron; Oak desk varnish; Rusty bars; Scraped concrete floor; Stained ceiling; Dark night glass with reflections

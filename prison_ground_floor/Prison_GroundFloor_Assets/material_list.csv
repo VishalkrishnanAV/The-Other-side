@@ -1,0 +1,448 @@
+material,metres per tile,tiling,emission strength,maps
+M_K01a,1.0,tileable,0.0,T_K01a_BaseColor.jpg T_K01a_Normal.jpg T_K01a_Opacity.jpg T_K01a_Roughness.jpg
+M_K01b,1.0,tileable,0.0,T_K01b_BaseColor.jpg T_K01b_Normal.jpg T_K01b_Opacity.jpg T_K01b_Roughness.jpg
+M_K03b,1.0,tileable,0.0,T_K03b_BaseColor.jpg T_K03b_Normal.jpg T_K03b_Opacity.jpg T_K03b_Roughness.jpg
+M_K04a,1.0,tileable,0.0,T_K04a_BaseColor.jpg T_K04a_Normal.jpg T_K04a_Opacity.jpg T_K04a_Roughness.jpg
+M_K04a.001,1.0,tileable,0.0,T_K04a.001_BaseColor.jpg T_K04a.001_Normal.jpg T_K04a.001_Opacity.jpg T_K04a.001_Roughness.jpg
+M_K04b,1.0,tileable,0.0,T_K04b_BaseColor.jpg T_K04b_Normal.jpg T_K04b_Opacity.jpg T_K04b_Roughness.jpg
+M_K04b.001,1.0,tileable,0.0,T_K04b.001_BaseColor.jpg T_K04b.001_Normal.jpg T_K04b.001_Opacity.jpg T_K04b.001_Roughness.jpg
+M_K04c,1.0,tileable,0.0,T_K04c_BaseColor.jpg T_K04c_Normal.jpg T_K04c_Opacity.jpg T_K04c_Roughness.jpg
+M_K04n,1.0,tileable,0.0,T_K04n_BaseColor.jpg T_K04n_Normal.jpg T_K04n_Opacity.jpg T_K04n_Roughness.jpg
+M_K05a,1.0,tileable,0.0,T_K05a_BaseColor.jpg T_K05a_Normal.jpg T_K05a_Opacity.jpg T_K05a_Roughness.jpg
+M_K05b,1.0,tileable,0.0,T_K05b_BaseColor.jpg T_K05b_Normal.jpg T_K05b_Opacity.jpg T_K05b_Roughness.jpg
+M_K05c,1.0,tileable,0.0,T_K05c_BaseColor.jpg T_K05c_Normal.jpg T_K05c_Opacity.jpg T_K05c_Roughness.jpg
+M_K06a,1.0,tileable,0.0,T_K06a_BaseColor.jpg T_K06a_Normal.jpg T_K06a_Opacity.jpg T_K06a_Roughness.jpg
+M_K06a.001,1.0,tileable,0.0,T_K06a.001_BaseColor.jpg T_K06a.001_Normal.jpg T_K06a.001_Opacity.jpg T_K06a.001_Roughness.jpg
+M_K06b,1.0,tileable,0.0,T_K06b_BaseColor.jpg T_K06b_Normal.jpg T_K06b_Opacity.jpg T_K06b_Roughness.jpg
+M_K06c,1.0,tileable,0.0,T_K06c_BaseColor.jpg T_K06c_Normal.jpg T_K06c_Opacity.jpg T_K06c_Roughness.jpg
+M_K07b,1.0,tileable,0.0,T_K07b_BaseColor.jpg T_K07b_Normal.jpg T_K07b_Opacity.jpg T_K07b_Roughness.jpg
+M_K07s,1.0,tileable,0.0,T_K07s_BaseColor.jpg T_K07s_Normal.jpg T_K07s_Opacity.jpg T_K07s_Roughness.jpg
+M_K08b,1.0,tileable,0.0,T_K08b_BaseColor.jpg T_K08b_Normal.jpg T_K08b_Opacity.jpg T_K08b_Roughness.jpg
+M_K09m,1.0,tileable,0.0,T_K09m_BaseColor.jpg T_K09m_Normal.jpg T_K09m_Opacity.jpg T_K09m_Roughness.jpg
+M_K11a,1.0,tileable,0.0,T_K11a_BaseColor.jpg T_K11a_Normal.jpg T_K11a_Opacity.jpg T_K11a_Roughness.jpg
+M_K11b,1.0,tileable,0.0,T_K11b_BaseColor.jpg T_K11b_Normal.jpg T_K11b_Opacity.jpg T_K11b_Roughness.jpg
+M_K11c,1.0,tileable,0.0,T_K11c_BaseColor.jpg T_K11c_Normal.jpg T_K11c_Opacity.jpg T_K11c_Roughness.jpg
+M_K12a,1.0,tileable,0.0,T_K12a_BaseColor.jpg T_K12a_Normal.jpg T_K12a_Opacity.jpg T_K12a_Roughness.jpg
+M_K12b,1.0,tileable,0.0,T_K12b_BaseColor.jpg T_K12b_Normal.jpg T_K12b_Opacity.jpg T_K12b_Roughness.jpg
+M_K13a,1.0,tileable,0.0,T_K13a_BaseColor.jpg T_K13a_Normal.jpg T_K13a_Opacity.jpg T_K13a_Roughness.jpg
+M_K14a,1.0,tileable,0.0,T_K14a_BaseColor.jpg T_K14a_Normal.jpg T_K14a_Opacity.jpg T_K14a_Roughness.jpg
+M_K14b,1.0,tileable,0.0,T_K14b_BaseColor.jpg T_K14b_Normal.jpg T_K14b_Opacity.jpg T_K14b_Roughness.jpg
+M_K16a,1.0,tileable,0.0,T_K16a_BaseColor.jpg T_K16a_Normal.jpg T_K16a_Opacity.jpg T_K16a_Roughness.jpg
+M_K16a.001,1.0,tileable,0.0,T_K16a.001_BaseColor.jpg T_K16a.001_Normal.jpg T_K16a.001_Opacity.jpg T_K16a.001_Roughness.jpg
+M_K16b,1.0,tileable,0.0,T_K16b_BaseColor.jpg T_K16b_Normal.jpg T_K16b_Opacity.jpg T_K16b_Roughness.jpg
+M_K16c,1.0,tileable,0.0,T_K16c_BaseColor.jpg T_K16c_Normal.jpg T_K16c_Opacity.jpg T_K16c_Roughness.jpg
+M_W01,1.0,tileable,0.0,T_W01_BaseColor.jpg T_W01_Normal.jpg T_W01_Roughness.jpg
+M_W01@wall_A1,1.0,tileable,0.0,T_W01@wall_A1_BaseColor.jpg T_W01@wall_A1_Normal.jpg T_W01@wall_A1_Roughness.jpg
+M_W02,1.0,tileable,0.0,T_W02_BaseColor.jpg T_W02_Normal.jpg T_W02_Roughness.jpg
+M_W02@wall_A1,1.0,tileable,0.0,T_W02@wall_A1_BaseColor.jpg T_W02@wall_A1_Normal.jpg T_W02@wall_A1_Roughness.jpg
+M_W03,1.0,tileable,0.0,T_W03_BaseColor.jpg T_W03_Normal.jpg T_W03_Roughness.jpg
+M_W03@wall_A1,1.0,tileable,0.0,T_W03@wall_A1_BaseColor.jpg T_W03@wall_A1_Normal.jpg T_W03@wall_A1_Roughness.jpg
+M_W04,1.0,tileable,0.0,T_W04_BaseColor.jpg T_W04_Normal.jpg T_W04_Roughness.jpg
+M_W04@wall_A1,1.0,tileable,0.0,T_W04@wall_A1_BaseColor.jpg T_W04@wall_A1_Normal.jpg T_W04@wall_A1_Roughness.jpg
+M_W05,1.0,tileable,0.0,T_W05_BaseColor.jpg T_W05_Normal.jpg T_W05_Roughness.jpg
+M_W05@wall_A2,1.0,tileable,0.0,T_W05@wall_A2_BaseColor.jpg T_W05@wall_A2_Normal.jpg T_W05@wall_A2_Roughness.jpg
+M_W06,1.0,tileable,0.0,T_W06_BaseColor.jpg T_W06_Normal.jpg T_W06_Roughness.jpg
+M_W06@wall_A2,1.0,tileable,0.0,T_W06@wall_A2_BaseColor.jpg T_W06@wall_A2_Normal.jpg T_W06@wall_A2_Roughness.jpg
+M_W07,1.0,tileable,0.0,T_W07_BaseColor.jpg T_W07_Normal.jpg T_W07_Roughness.jpg
+M_W07@wall_A2,1.0,tileable,0.0,T_W07@wall_A2_BaseColor.jpg T_W07@wall_A2_Normal.jpg T_W07@wall_A2_Roughness.jpg
+M_W08,1.0,tileable,0.0,T_W08_BaseColor.jpg T_W08_Normal.jpg T_W08_Roughness.jpg
+M_W08@wall_A2,1.0,tileable,0.0,T_W08@wall_A2_BaseColor.jpg T_W08@wall_A2_Normal.jpg T_W08@wall_A2_Roughness.jpg
+M_W09,1.0,tileable,0.0,T_W09_BaseColor.jpg T_W09_Normal.jpg T_W09_Roughness.jpg
+M_W09@wall_A3,1.0,tileable,0.0,T_W09@wall_A3_BaseColor.jpg T_W09@wall_A3_Normal.jpg T_W09@wall_A3_Roughness.jpg
+M_W10,1.0,tileable,0.0,T_W10_BaseColor.jpg T_W10_Normal.jpg T_W10_Roughness.jpg
+M_W10@wall_A3,1.0,tileable,0.0,T_W10@wall_A3_BaseColor.jpg T_W10@wall_A3_Normal.jpg T_W10@wall_A3_Roughness.jpg
+M_W11,1.0,tileable,0.0,T_W11_BaseColor.jpg T_W11_Normal.jpg T_W11_Roughness.jpg
+M_W11@wall_A3,1.0,tileable,0.0,T_W11@wall_A3_BaseColor.jpg T_W11@wall_A3_Normal.jpg T_W11@wall_A3_Roughness.jpg
+M_W13,1.0,tileable,0.0,T_W13_BaseColor.jpg T_W13_Normal.jpg T_W13_Roughness.jpg
+M_W13@wall_A4,1.0,tileable,0.0,T_W13@wall_A4_BaseColor.jpg T_W13@wall_A4_Normal.jpg T_W13@wall_A4_Roughness.jpg
+M_W14,1.0,tileable,0.0,T_W14_BaseColor.jpg T_W14_Normal.jpg T_W14_Roughness.jpg
+M_W14@wall_A4,1.0,tileable,0.0,T_W14@wall_A4_BaseColor.jpg T_W14@wall_A4_Normal.jpg T_W14@wall_A4_Roughness.jpg
+M_W16,1.0,tileable,0.0,T_W16_BaseColor.jpg T_W16_Normal.jpg T_W16_Roughness.jpg
+M_W16@wall_A4,1.0,tileable,0.0,T_W16@wall_A4_BaseColor.jpg T_W16@wall_A4_Normal.jpg T_W16@wall_A4_Roughness.jpg
+M_W17,1.0,tileable,0.0,T_W17_BaseColor.jpg T_W17_Normal.jpg T_W17_Roughness.jpg
+M_W17@wall_A5,1.0,tileable,0.0,T_W17@wall_A5_BaseColor.jpg T_W17@wall_A5_Normal.jpg T_W17@wall_A5_Roughness.jpg
+M_W18,1.0,tileable,0.0,T_W18_BaseColor.jpg T_W18_Normal.jpg T_W18_Roughness.jpg
+M_W18@wall_A5,1.0,tileable,0.0,T_W18@wall_A5_BaseColor.jpg T_W18@wall_A5_Normal.jpg T_W18@wall_A5_Roughness.jpg
+M_amber,1.0,tileable,0.0,T_amber_BaseColor.jpg T_amber_Normal.jpg T_amber_Roughness.jpg
+M_backcloth,1.0,tileable,0.0,T_backcloth_BaseColor.jpg T_backcloth_Normal.jpg T_backcloth_Roughness.jpg
+M_backlitblue,1.0,tileable,0.35,T_backlitblue_BaseColor.jpg T_backlitblue_Normal.jpg T_backlitblue_Roughness.jpg
+M_bakelite,1.0,tileable,0.0,T_bakelite_BaseColor.jpg T_bakelite_Normal.jpg T_bakelite_Roughness.jpg
+M_bakelite.001,1.0,tileable,0.0,T_bakelite.001_BaseColor.jpg T_bakelite.001_Normal.jpg T_bakelite.001_Roughness.jpg
+M_bark,1.0,tileable,0.0,T_bark_BaseColor.jpg T_bark_Normal.jpg T_bark_Roughness.jpg
+M_bedpaint,1.0,tileable,0.0,T_bedpaint_BaseColor.jpg T_bedpaint_Normal.jpg T_bedpaint_Roughness.jpg
+M_bellows,1.0,tileable,0.0,T_bellows_BaseColor.jpg T_bellows_Normal.jpg T_bellows_Roughness.jpg
+M_binzinc,1.0,tileable,0.0,T_binzinc_BaseColor.jpg T_binzinc_Normal.jpg T_binzinc_Roughness.jpg
+M_black,1.0,tileable,0.0,T_black_BaseColor.jpg T_black_Normal.jpg T_black_Roughness.jpg
+M_black.001,1.0,tileable,0.0,T_black.001_BaseColor.jpg T_black.001_Normal.jpg T_black.001_Roughness.jpg
+M_boilerplate,1.0,tileable,0.0,T_boilerplate_BaseColor.jpg T_boilerplate_Normal.jpg T_boilerplate_Roughness.jpg
+M_bootleather,1.0,tileable,0.0,T_bootleather_BaseColor.jpg T_bootleather_Normal.jpg T_bootleather_Roughness.jpg
+M_brass,1.0,tileable,0.0,T_brass_BaseColor.jpg T_brass_Metallic.jpg T_brass_Normal.jpg T_brass_Roughness.jpg
+M_brass.001,1.0,tileable,0.0,T_brass.001_BaseColor.jpg T_brass.001_Metallic.jpg T_brass.001_Normal.jpg T_brass.001_Roughness.jpg
+M_brick,1.0,tileable,0.0,T_brick_BaseColor.jpg T_brick_Normal.jpg T_brick_Roughness.jpg
+M_broth,1.0,tileable,0.0,T_broth_BaseColor.jpg T_broth_Normal.jpg T_broth_Roughness.jpg
+M_browndoor,1.0,tileable,0.0,T_browndoor_BaseColor.jpg T_browndoor_Normal.jpg T_browndoor_Roughness.jpg
+M_bulb,1.0,tileable,55.0,T_bulb_BaseColor.jpg T_bulb_Normal.jpg T_bulb_Roughness.jpg
+M_bulboff,1.0,tileable,0.0,T_bulboff_BaseColor.jpg T_bulboff_Normal.jpg T_bulboff_Roughness.jpg
+M_bumperrust,1.0,tileable,0.0,T_bumperrust_BaseColor.jpg T_bumperrust_Normal.jpg T_bumperrust_Roughness.jpg
+M_burlap,1.0,tileable,0.0,T_burlap_BaseColor.jpg T_burlap_Normal.jpg T_burlap_Roughness.jpg
+M_burlap.001,1.0,tileable,0.0,T_burlap.001_BaseColor.jpg T_burlap.001_Normal.jpg T_burlap.001_Roughness.jpg
+M_cabbage,1.0,tileable,0.0,T_cabbage_BaseColor.jpg T_cabbage_Normal.jpg T_cabbage_Roughness.jpg
+M_cabbage2,1.0,tileable,0.0,T_cabbage2_BaseColor.jpg T_cabbage2_Normal.jpg T_cabbage2_Roughness.jpg
+M_cabglass,1.0,tileable,0.0,T_cabglass_BaseColor.jpg T_cabglass_Normal.jpg T_cabglass_Roughness.jpg
+M_cabgrey,1.0,tileable,0.0,T_cabgrey_BaseColor.jpg T_cabgrey_Normal.jpg T_cabgrey_Roughness.jpg
+M_canvas,1.0,tileable,0.0,T_canvas_BaseColor.jpg T_canvas_Normal.jpg T_canvas_Roughness.jpg
+M_card,1.0,tileable,0.0,T_card_BaseColor.jpg T_card_Normal.jpg T_card_Roughness.jpg
+M_cardback,1.0,tileable,0.0,T_cardback_BaseColor.jpg T_cardback_Normal.jpg T_cardback_Roughness.jpg
+M_cardcourt,1.0,tileable,0.0,T_cardcourt_BaseColor.jpg T_cardcourt_Normal.jpg T_cardcourt_Roughness.jpg
+M_cardpip,1.0,tileable,0.0,T_cardpip_BaseColor.jpg T_cardpip_Normal.jpg T_cardpip_Roughness.jpg
+M_cardwood,1.0,tileable,0.0,T_cardwood_BaseColor.jpg T_cardwood_Normal.jpg T_cardwood_Roughness.jpg
+M_cartwood,1.0,tileable,0.0,T_cartwood_BaseColor.jpg T_cartwood_Normal.jpg T_cartwood_Roughness.jpg
+M_cbrown,1.0,tileable,0.0,T_cbrown_BaseColor.jpg T_cbrown_Normal.jpg T_cbrown_Roughness.jpg
+M_ccheck,1.0,tileable,0.0,T_ccheck_BaseColor.jpg T_ccheck_Normal.jpg T_ccheck_Roughness.jpg
+M_ccream,1.0,tileable,0.0,T_ccream_BaseColor.jpg T_ccream_Normal.jpg T_ccream_Roughness.jpg
+M_ceiling,1.0,tileable,0.0,T_ceiling_BaseColor.jpg T_ceiling_Normal.jpg T_ceiling_Roughness.jpg
+M_cellblue,1.0,tileable,0.0,T_cellblue_BaseColor.jpg T_cellblue_Normal.jpg T_cellblue_Roughness.jpg
+M_cgrey,1.0,tileable,0.0,T_cgrey_BaseColor.jpg T_cgrey_Normal.jpg T_cgrey_Roughness.jpg
+M_charcoal,1.0,tileable,0.0,T_charcoal_BaseColor.jpg T_charcoal_Normal.jpg T_charcoal_Opacity.jpg T_charcoal_Roughness.jpg
+M_checker,1.0,tileable,0.0,T_checker_BaseColor.jpg T_checker_Metallic.jpg T_checker_Normal.jpg T_checker_Roughness.jpg
+M_checkred,1.0,tileable,0.0,T_checkred_BaseColor.jpg T_checkred_Normal.jpg T_checkred_Roughness.jpg
+M_chimbrick,1.0,tileable,0.0,T_chimbrick_BaseColor.jpg T_chimbrick_Normal.jpg T_chimbrick_Roughness.jpg
+M_chrome,1.0,tileable,0.0,T_chrome_BaseColor.jpg T_chrome_Metallic.jpg T_chrome_Normal.jpg T_chrome_Roughness.jpg
+M_clod,1.0,tileable,0.0,T_clod_BaseColor.jpg T_clod_Normal.jpg T_clod_Roughness.jpg
+M_cnavy,1.0,tileable,0.0,T_cnavy_BaseColor.jpg T_cnavy_Normal.jpg T_cnavy_Roughness.jpg
+M_coal,1.0,tileable,0.0,T_coal_BaseColor.jpg T_coal_Normal.jpg T_coal_Roughness.jpg
+M_coalblk,1.0,tileable,0.0,T_coalblk_BaseColor.jpg T_coalblk_Normal.jpg T_coalblk_Roughness.jpg
+M_coalcart,1.0,tileable,0.0,T_coalcart_BaseColor.jpg T_coalcart_Normal.jpg T_coalcart_Roughness.jpg
+M_coalm,1.0,tileable,0.0,T_coalm_BaseColor.jpg T_coalm_Normal.jpg T_coalm_Roughness.jpg
+M_coat,1.0,tileable,0.0,T_coat_BaseColor.jpg T_coat_Normal.jpg T_coat_Roughness.jpg
+M_coldskin,1.0,tileable,0.0,T_coldskin_BaseColor.jpg T_coldskin_Normal.jpg T_coldskin_Roughness.jpg
+M_colive,1.0,tileable,0.0,T_colive_BaseColor.jpg T_colive_Normal.jpg T_colive_Roughness.jpg
+M_conc,1.0,tileable,0.0,T_conc_BaseColor.jpg T_conc_Normal.jpg T_conc_Roughness.jpg
+M_conc.001,1.0,tileable,0.0,T_conc.001_BaseColor.jpg T_conc.001_Normal.jpg T_conc.001_Roughness.jpg
+M_cond,1.0,tileable,0.0,T_cond_BaseColor.jpg T_cond_Metallic.jpg T_cond_Normal.jpg T_cond_Roughness.jpg
+M_cotton,1.0,tileable,0.0,T_cotton_BaseColor.jpg T_cotton_Normal.jpg T_cotton_Roughness.jpg
+M_cottonbrown,1.0,tileable,0.0,T_cottonbrown_BaseColor.jpg T_cottonbrown_Normal.jpg T_cottonbrown_Roughness.jpg
+M_cottonpale,1.0,tileable,0.0,T_cottonpale_BaseColor.jpg T_cottonpale_Normal.jpg T_cottonpale_Roughness.jpg
+M_cpink,1.0,tileable,0.0,T_cpink_BaseColor.jpg T_cpink_Normal.jpg T_cpink_Roughness.jpg
+M_cplum,1.0,tileable,0.0,T_cplum_BaseColor.jpg T_cplum_Normal.jpg T_cplum_Roughness.jpg
+M_cratepale,1.0,tileable,0.0,T_cratepale_BaseColor.jpg T_cratepale_Normal.jpg T_cratepale_Roughness.jpg
+M_cslate,1.0,tileable,0.0,T_cslate_BaseColor.jpg T_cslate_Normal.jpg T_cslate_Roughness.jpg
+M_cweb,1.0,tileable,0.0,T_cweb_BaseColor.jpg T_cweb_Normal.jpg T_cweb_Roughness.jpg
+M_cwhite,1.0,tileable,0.0,T_cwhite_BaseColor.jpg T_cwhite_Normal.jpg T_cwhite_Roughness.jpg
+M_d_cement,1.0,tileable,0.0,T_d_cement_BaseColor.jpg T_d_cement_Normal.jpg T_d_cement_Opacity.jpg T_d_cement_Roughness.jpg
+M_d_damp,1.0,tileable,0.0,T_d_damp_BaseColor.jpg T_d_damp_Normal.jpg T_d_damp_Opacity.jpg T_d_damp_Roughness.jpg
+M_d_damprun,1.0,tileable,0.0,T_d_damprun_BaseColor.jpg T_d_damprun_Normal.jpg T_d_damprun_Opacity.jpg T_d_damprun_Roughness.jpg
+M_d_dustpale,1.0,tileable,0.0,T_d_dustpale_BaseColor.jpg T_d_dustpale_Normal.jpg T_d_dustpale_Opacity.jpg T_d_dustpale_Roughness.jpg
+M_d_graypl,1.0,tileable,0.0,T_d_graypl_BaseColor.jpg T_d_graypl_Normal.jpg T_d_graypl_Opacity.jpg T_d_graypl_Roughness.jpg
+M_d_mossrun,1.0,tileable,0.0,T_d_mossrun_BaseColor.jpg T_d_mossrun_Normal.jpg T_d_mossrun_Opacity.jpg T_d_mossrun_Roughness.jpg
+M_d_mould,1.0,tileable,0.0,T_d_mould_BaseColor.jpg T_d_mould_Normal.jpg T_d_mould_Opacity.jpg T_d_mould_Roughness.jpg
+M_d_plaster,1.0,tileable,0.0,T_d_plaster_BaseColor.jpg T_d_plaster_Normal.jpg T_d_plaster_Opacity.jpg T_d_plaster_Roughness.jpg
+M_d_rustrun,1.0,tileable,0.0,T_d_rustrun_BaseColor.jpg T_d_rustrun_Normal.jpg T_d_rustrun_Opacity.jpg T_d_rustrun_Roughness.jpg
+M_d_salt,1.0,tileable,0.0,T_d_salt_BaseColor.jpg T_d_salt_Normal.jpg T_d_salt_Opacity.jpg T_d_salt_Roughness.jpg
+M_d_scuff,1.0,tileable,0.0,T_d_scuff_BaseColor.jpg T_d_scuff_Normal.jpg T_d_scuff_Opacity.jpg T_d_scuff_Roughness.jpg
+M_d_sootb,1.0,tileable,0.0,T_d_sootb_BaseColor.jpg T_d_sootb_Normal.jpg T_d_sootb_Opacity.jpg T_d_sootb_Roughness.jpg
+M_d_track,1.0,tileable,0.0,T_d_track_BaseColor.jpg T_d_track_Normal.jpg T_d_track_Opacity.jpg T_d_track_Roughness.jpg
+M_d_wetdark,1.0,tileable,0.0,T_d_wetdark_BaseColor.jpg T_d_wetdark_Normal.jpg T_d_wetdark_Opacity.jpg T_d_wetdark_Roughness.jpg
+M_d_wettrack,1.0,tileable,0.0,T_d_wettrack_BaseColor.jpg T_d_wettrack_Normal.jpg T_d_wettrack_Opacity.jpg T_d_wettrack_Roughness.jpg
+M_d_yellow,1.0,tileable,0.0,T_d_yellow_BaseColor.jpg T_d_yellow_Normal.jpg T_d_yellow_Opacity.jpg T_d_yellow_Roughness.jpg
+M_dampcloud,1.0,tileable,0.0,T_dampcloud_BaseColor.jpg T_dampcloud_Normal.jpg T_dampcloud_Opacity.jpg T_dampcloud_Roughness.jpg
+M_darkplank,1.0,tileable,0.0,T_darkplank_BaseColor.jpg T_darkplank_Normal.jpg T_darkplank_Roughness.jpg
+M_deskwood,1.0,tileable,0.0,T_deskwood_BaseColor.jpg T_deskwood_Normal.jpg T_deskwood_Roughness.jpg
+M_dial,1.0,tileable,0.0,T_dial_BaseColor.jpg T_dial_Normal.jpg T_dial_Roughness.jpg
+M_dialface,1.0,tileable,0.0,T_dialface_BaseColor.jpg T_dialface_Normal.jpg T_dialface_Roughness.jpg
+M_dig,1.0,tileable,0.0,T_dig_BaseColor.jpg T_dig_Normal.jpg T_dig_Roughness.jpg
+M_dirtyglass,1.0,tileable,0.0,T_dirtyglass_BaseColor.jpg T_dirtyglass_Normal.jpg T_dirtyglass_Roughness.jpg
+M_doorblue,1.0,tileable,0.0,T_doorblue_BaseColor.jpg T_doorblue_Normal.jpg T_doorblue_Roughness.jpg
+M_doorgreen,1.0,tileable,0.0,T_doorgreen_BaseColor.jpg T_doorgreen_Normal.jpg T_doorgreen_Roughness.jpg
+M_doornavy,1.0,tileable,0.0,T_doornavy_BaseColor.jpg T_doornavy_Normal.jpg T_doornavy_Roughness.jpg
+M_dooroliv,1.0,tileable,0.0,T_dooroliv_BaseColor.jpg T_dooroliv_Normal.jpg T_dooroliv_Roughness.jpg
+M_drumblue,1.0,tileable,0.0,T_drumblue_BaseColor.jpg T_drumblue_Normal.jpg T_drumblue_Roughness.jpg
+M_drumpaint,1.0,tileable,0.0,T_drumpaint_BaseColor.jpg T_drumpaint_Normal.jpg T_drumpaint_Roughness.jpg
+M_drumred,1.0,tileable,0.0,T_drumred_BaseColor.jpg T_drumred_Normal.jpg T_drumred_Roughness.jpg
+M_drystalk,1.0,tileable,0.0,T_drystalk_BaseColor.jpg T_drystalk_Normal.jpg T_drystalk_Roughness.jpg
+M_eavewood,1.0,tileable,0.0,T_eavewood_BaseColor.jpg T_eavewood_Normal.jpg T_eavewood_Roughness.jpg
+M_ember,1.0,tileable,9.0,T_ember_BaseColor.jpg T_ember_Normal.jpg T_ember_Roughness.jpg
+M_emberglow,1.0,tileable,0.7,T_emberglow_BaseColor.jpg T_emberglow_Normal.jpg T_emberglow_Roughness.jpg
+M_embr,1.0,tileable,2.0,T_embr_BaseColor.jpg T_embr_Normal.jpg T_embr_Roughness.jpg
+M_enamelL,1.0,tileable,0.0,T_enamelL_BaseColor.jpg T_enamelL_Normal.jpg T_enamelL_Roughness.jpg
+M_enamelb,1.0,tileable,0.0,T_enamelb_BaseColor.jpg T_enamelb_Normal.jpg T_enamelb_Roughness.jpg
+M_enamelb.001,1.0,tileable,0.0,T_enamelb.001_BaseColor.jpg T_enamelb.001_Normal.jpg T_enamelb.001_Roughness.jpg
+M_enamelw,1.0,tileable,0.0,T_enamelw_BaseColor.jpg T_enamelw_Normal.jpg T_enamelw_Roughness.jpg
+M_enamelw.001,1.0,tileable,0.0,T_enamelw.001_BaseColor.jpg T_enamelw.001_Normal.jpg T_enamelw.001_Roughness.jpg
+M_enamgrey,1.0,tileable,0.0,T_enamgrey_BaseColor.jpg T_enamgrey_Normal.jpg T_enamgrey_Roughness.jpg
+M_extbase,1.0,tileable,0.0,T_extbase_BaseColor.jpg T_extbase_Normal.jpg T_extbase_Roughness.jpg
+M_extconc,1.0,tileable,0.0,T_extconc_BaseColor.jpg T_extconc_Normal.jpg T_extconc_Roughness.jpg
+M_extconcrete,2.0,tileable,0.0,T_extconcrete_BaseColor.jpg T_extconcrete_Normal.jpg T_extconcrete_Roughness.jpg
+M_extrender,1.0,tileable,0.0,T_extrender_BaseColor.jpg T_extrender_Normal.jpg T_extrender_Roughness.jpg
+M_floor,2.0,tileable,0.0,T_floor_BaseColor.jpg T_floor_Normal.jpg T_floor_Roughness.jpg
+M_flue,1.0,tileable,0.0,T_flue_BaseColor.jpg T_flue_Normal.jpg T_flue_Roughness.jpg
+M_food,1.0,tileable,0.0,T_food_BaseColor.jpg T_food_Normal.jpg T_food_Roughness.jpg
+M_food.001,1.0,tileable,0.0,T_food.001_BaseColor.jpg T_food.001_Normal.jpg T_food.001_Roughness.jpg
+M_frost,1.0,tileable,0.0,T_frost_BaseColor.jpg T_frost_Normal.jpg T_frost_Roughness.jpg
+M_galv,1.0,tileable,0.0,T_galv_BaseColor.jpg T_galv_Metallic.jpg T_galv_Normal.jpg T_galv_Roughness.jpg
+M_galv.001,1.0,tileable,0.0,T_galv.001_BaseColor.jpg T_galv.001_Metallic.jpg T_galv.001_Normal.jpg T_galv.001_Roughness.jpg
+M_gasket,1.0,tileable,0.0,T_gasket_BaseColor.jpg T_gasket_Normal.jpg T_gasket_Roughness.jpg
+M_gatebackdrop,1.0,tileable,0.12,T_gatebackdrop_BaseColor.jpg T_gatebackdrop_Normal.jpg T_gatebackdrop_Roughness.jpg
+M_gategreen,1.0,tileable,0.0,T_gategreen_BaseColor.jpg T_gategreen_Normal.jpg T_gategreen_Roughness.jpg
+M_gateiron,1.0,tileable,0.0,T_gateiron_BaseColor.jpg T_gateiron_Normal.jpg T_gateiron_Roughness.jpg
+M_gatesteel,1.0,tileable,0.0,T_gatesteel_BaseColor.jpg T_gatesteel_Normal.jpg T_gatesteel_Roughness.jpg
+M_genset,1.0,tileable,0.0,T_genset_BaseColor.jpg T_genset_Normal.jpg T_genset_Roughness.jpg
+M_ghostdark,1.0,tileable,0.0,T_ghostdark_BaseColor.jpg T_ghostdark_Normal.jpg T_ghostdark_Roughness.jpg
+M_glass,1.0,tileable,0.0,T_glass_BaseColor.jpg T_glass_Normal.jpg T_glass_Roughness.jpg
+M_glazedgreen,1.0,tileable,0.0,T_glazedgreen_BaseColor.jpg T_glazedgreen_Normal.jpg T_glazedgreen_Roughness.jpg
+M_glow,1.0,tileable,26.0,T_glow_BaseColor.jpg T_glow_Normal.jpg T_glow_Roughness.jpg
+M_glowcool,1.0,tileable,3.6,T_glowcool_BaseColor.jpg T_glowcool_Normal.jpg T_glowcool_Roughness.jpg
+M_glowoff,1.0,tileable,0.0,T_glowoff_BaseColor.jpg T_glowoff_Normal.jpg T_glowoff_Roughness.jpg
+M_glowsoft,1.0,tileable,3.2,T_glowsoft_BaseColor.jpg T_glowsoft_Normal.jpg T_glowsoft_Roughness.jpg
+M_glowstrip,1.0,tileable,1.6,T_glowstrip_BaseColor.jpg T_glowstrip_Normal.jpg T_glowstrip_Roughness.jpg
+M_glowtube,1.0,tileable,11.0,T_glowtube_BaseColor.jpg T_glowtube_Normal.jpg T_glowtube_Roughness.jpg
+M_grain,1.0,tileable,0.0,T_grain_BaseColor.jpg T_grain_Normal.jpg T_grain_Roughness.jpg
+M_greased,1.0,tileable,0.0,T_greased_BaseColor.jpg T_greased_Normal.jpg T_greased_Roughness.jpg
+M_green,1.0,tileable,0.0,T_green_BaseColor.jpg T_green_Normal.jpg T_green_Roughness.jpg
+M_grey,1.0,tileable,0.0,T_grey_BaseColor.jpg T_grey_Normal.jpg T_grey_Roughness.jpg
+M_greyplank,1.0,tileable,0.0,T_greyplank_BaseColor.jpg T_greyplank_Normal.jpg T_greyplank_Roughness.jpg
+M_greytop,1.0,tileable,0.0,T_greytop_BaseColor.jpg T_greytop_Normal.jpg T_greytop_Roughness.jpg
+M_ground,2.0,tileable,0.0,T_ground_BaseColor.jpg T_ground_Normal.jpg T_ground_Roughness.jpg
+M_groundglass,2.0,tileable,0.0,T_groundglass_BaseColor.jpg T_groundglass_Normal.jpg T_groundglass_Roughness.jpg
+M_groundice,2.0,tileable,0.0,T_groundice_BaseColor.jpg T_groundice_Normal.jpg T_groundice_Roughness.jpg
+M_hatchview,1.0,tileable,0.32,T_hatchview_BaseColor.jpg T_hatchview_Normal.jpg T_hatchview_Roughness.jpg
+M_hill,2.0,tileable,0.0,T_hill_BaseColor.jpg T_hill_Normal.jpg T_hill_Roughness.jpg
+M_hill84,2.0,tileable,0.0,T_hill84_BaseColor.jpg T_hill84_Normal.jpg T_hill84_Roughness.jpg
+M_hillyard,2.0,tileable,0.0,T_hillyard_BaseColor.jpg T_hillyard_Normal.jpg T_hillyard_Roughness.jpg
+M_hornmetal,1.0,tileable,0.0,T_hornmetal_BaseColor.jpg T_hornmetal_Normal.jpg T_hornmetal_Roughness.jpg
+M_ice,1.0,tileable,0.0,T_ice_BaseColor.jpg T_ice_Normal.jpg T_ice_Roughness.jpg
+M_ice.001,1.0,tileable,0.0,T_ice.001_BaseColor.jpg T_ice.001_Normal.jpg T_ice.001_Roughness.jpg
+M_icecloud,1.0,tileable,0.0,T_icecloud_BaseColor.jpg T_icecloud_Normal.jpg T_icecloud_Opacity.jpg T_icecloud_Roughness.jpg
+M_inkred,1.0,tileable,0.0,T_inkred_BaseColor.jpg T_inkred_Normal.jpg T_inkred_Roughness.jpg
+M_inlayring,1.0,tileable,0.0,T_inlayring_BaseColor.jpg T_inlayring_Normal.jpg T_inlayring_Roughness.jpg
+M_inlaystar,1.0,tileable,0.0,T_inlaystar_BaseColor.jpg T_inlaystar_Normal.jpg T_inlaystar_Roughness.jpg
+M_iron,1.0,tileable,0.0,T_iron_BaseColor.jpg T_iron_Metallic.jpg T_iron_Normal.jpg T_iron_Roughness.jpg
+M_iron.001,1.0,tileable,0.0,T_iron.001_BaseColor.jpg T_iron.001_Metallic.jpg T_iron.001_Normal.jpg T_iron.001_Roughness.jpg
+M_jackgrey,1.0,tileable,0.0,T_jackgrey_BaseColor.jpg T_jackgrey_Normal.jpg T_jackgrey_Roughness.jpg
+M_kraft,1.0,tileable,0.0,T_kraft_BaseColor.jpg T_kraft_Normal.jpg T_kraft_Roughness.jpg
+M_lagband,1.0,tileable,0.0,T_lagband_BaseColor.jpg T_lagband_Normal.jpg T_lagband_Roughness.jpg
+M_lagcloth,1.0,tileable,0.0,T_lagcloth_BaseColor.jpg T_lagcloth_Normal.jpg T_lagcloth_Roughness.jpg
+M_lagging,1.0,tileable,0.0,T_lagging_BaseColor.jpg T_lagging_Normal.jpg T_lagging_Roughness.jpg
+M_lampglass,1.0,tileable,0.0,T_lampglass_BaseColor.jpg T_lampglass_Normal.jpg T_lampglass_Roughness.jpg
+M_leafglass,1.0,tileable,0.22,T_leafglass_BaseColor.jpg T_leafglass_Normal.jpg T_leafglass_Roughness.jpg
+M_leather,1.0,tileable,0.0,T_leather_BaseColor.jpg T_leather_Normal.jpg T_leather_Roughness.jpg
+M_ledger,1.0,tileable,0.0,T_ledger_BaseColor.jpg T_ledger_Normal.jpg T_ledger_Roughness.jpg
+M_linen,1.0,tileable,0.0,T_linen_BaseColor.jpg T_linen_Normal.jpg T_linen_Roughness.jpg
+M_linen.001,1.0,tileable,0.0,T_linen.001_BaseColor.jpg T_linen.001_Normal.jpg T_linen.001_Roughness.jpg
+M_linogrey,1.0,tileable,0.0,T_linogrey_BaseColor.jpg T_linogrey_Normal.jpg T_linogrey_Roughness.jpg
+M_linopale,1.0,tileable,0.0,T_linopale_BaseColor.jpg T_linopale_Normal.jpg T_linopale_Roughness.jpg
+M_linored,1.0,tileable,0.0,T_linored_BaseColor.jpg T_linored_Normal.jpg T_linored_Roughness.jpg
+M_lockerold,1.0,tileable,0.0,T_lockerold_BaseColor.jpg T_lockerold_Normal.jpg T_lockerold_Roughness.jpg
+M_mat,1.0,tileable,0.0,T_mat_BaseColor.jpg T_mat_Normal.jpg T_mat_Roughness.jpg
+M_mirror,1.0,tileable,0.0,T_mirror_BaseColor.jpg T_mirror_Metallic.jpg T_mirror_Normal.jpg T_mirror_Roughness.jpg
+M_mortar,1.0,tileable,0.0,T_mortar_BaseColor.jpg T_mortar_Normal.jpg T_mortar_Roughness.jpg
+M_mosscloud,1.0,tileable,0.0,T_mosscloud_BaseColor.jpg T_mosscloud_Normal.jpg T_mosscloud_Opacity.jpg T_mosscloud_Roughness.jpg
+M_mud,1.0,tileable,0.0,T_mud_BaseColor.jpg T_mud_Normal.jpg T_mud_Roughness.jpg
+M_newwood,1.0,tileable,0.0,T_newwood_BaseColor.jpg T_newwood_Normal.jpg T_newwood_Roughness.jpg
+M_nosing,1.0,tileable,0.0,T_nosing_BaseColor.jpg T_nosing_Metallic.jpg T_nosing_Normal.jpg T_nosing_Roughness.jpg
+M_noticebed,1.0,tileable,0.0,T_noticebed_BaseColor.jpg T_noticebed_Normal.jpg T_noticebed_Roughness.jpg
+M_oakdesk,1.0,tileable,0.0,T_oakdesk_BaseColor.jpg T_oakdesk_Normal.jpg T_oakdesk_Roughness.jpg
+M_ochre,1.0,tileable,0.0,T_ochre_BaseColor.jpg T_ochre_Normal.jpg T_ochre_Roughness.jpg
+M_ochredoor,1.0,tileable,0.0,T_ochredoor_BaseColor.jpg T_ochredoor_Normal.jpg T_ochredoor_Roughness.jpg
+M_oldbench,1.0,tileable,0.0,T_oldbench_BaseColor.jpg T_oldbench_Normal.jpg T_oldbench_Roughness.jpg
+M_oldpaste,1.0,tileable,0.0,T_oldpaste_BaseColor.jpg T_oldpaste_Normal.jpg T_oldpaste_Roughness.jpg
+M_paint_dark,1.0,tileable,0.0,T_paint_dark_BaseColor.jpg T_paint_dark_Normal.jpg T_paint_dark_Opacity.jpg T_paint_dark_Roughness.jpg
+M_pallet,1.0,tileable,0.0,T_pallet_BaseColor.jpg T_pallet_Normal.jpg T_pallet_Roughness.jpg
+M_pane,1.0,tileable,0.6,T_pane_BaseColor.jpg T_pane_Normal.jpg T_pane_Roughness.jpg
+M_paneblue,1.0,tileable,0.58,T_paneblue_BaseColor.jpg T_paneblue_Normal.jpg T_paneblue_Roughness.jpg
+M_panedark,1.0,tileable,0.0,T_panedark_BaseColor.jpg T_panedark_Normal.jpg T_panedark_Roughness.jpg
+M_paneglass,1.0,tileable,0.0,T_paneglass_BaseColor.jpg T_paneglass_Normal.jpg T_paneglass_Roughness.jpg
+M_paneldado,1.0,tileable,0.0,T_paneldado_BaseColor.jpg T_paneldado_Normal.jpg T_paneldado_Roughness.jpg
+M_panelit,1.0,tileable,1.4,T_panelit_BaseColor.jpg T_panelit_Normal.jpg T_panelit_Roughness.jpg
+M_panenight,1.0,tileable,0.0,T_panenight_BaseColor.jpg T_panenight_Normal.jpg T_panenight_Roughness.jpg
+M_paper,1.0,tileable,0.0,T_paper_BaseColor.jpg T_paper_Normal.jpg T_paper_Roughness.jpg
+M_paper.001,1.0,tileable,0.0,T_paper.001_BaseColor.jpg T_paper.001_Normal.jpg T_paper.001_Roughness.jpg
+M_paper2,1.0,tileable,0.0,T_paper2_BaseColor.jpg T_paper2_Normal.jpg T_paper2_Roughness.jpg
+M_paperold,1.0,tileable,0.0,T_paperold_BaseColor.jpg T_paperold_Normal.jpg T_paperold_Roughness.jpg
+M_patch,1.0,tileable,0.0,T_patch_BaseColor.jpg T_patch_Normal.jpg T_patch_Roughness.jpg
+M_patchgrey,1.0,tileable,0.0,T_patchgrey_BaseColor.jpg T_patchgrey_Normal.jpg T_patchgrey_Roughness.jpg
+M_pipe,1.0,tileable,0.0,T_pipe_BaseColor.jpg T_pipe_Normal.jpg T_pipe_Roughness.jpg
+M_pipe.001,1.0,tileable,0.0,T_pipe.001_BaseColor.jpg T_pipe.001_Metallic.jpg T_pipe.001_Normal.jpg T_pipe.001_Roughness.jpg
+M_planks,1.0,tileable,0.0,T_planks_BaseColor.jpg T_planks_Normal.jpg T_planks_Roughness.jpg
+M_planks.001,1.0,tileable,0.0,T_planks.001_BaseColor.jpg T_planks.001_Normal.jpg T_planks.001_Roughness.jpg
+M_plasterraw,1.0,tileable,0.0,T_plasterraw_BaseColor.jpg T_plasterraw_Normal.jpg T_plasterraw_Roughness.jpg
+M_porcelain,1.0,tileable,0.0,T_porcelain_BaseColor.jpg T_porcelain_Normal.jpg T_porcelain_Roughness.jpg
+M_porcelain.001,1.0,tileable,0.0,T_porcelain.001_BaseColor.jpg T_porcelain.001_Normal.jpg T_porcelain.001_Roughness.jpg
+M_postred,1.0,tileable,0.0,T_postred_BaseColor.jpg T_postred_Normal.jpg T_postred_Roughness.jpg
+M_quilt,1.0,tileable,0.0,T_quilt_BaseColor.jpg T_quilt_Normal.jpg T_quilt_Roughness.jpg
+M_racksteel,1.0,tileable,0.0,T_racksteel_BaseColor.jpg T_racksteel_Normal.jpg T_racksteel_Roughness.jpg
+M_radbrown,1.0,tileable,0.0,T_radbrown_BaseColor.jpg T_radbrown_Normal.jpg T_radbrown_Roughness.jpg
+M_radish,1.0,tileable,0.0,T_radish_BaseColor.jpg T_radish_Normal.jpg T_radish_Roughness.jpg
+M_radpaint,1.0,tileable,0.0,T_radpaint_BaseColor.jpg T_radpaint_Normal.jpg T_radpaint_Roughness.jpg
+M_rag,1.0,tileable,0.0,T_rag_BaseColor.jpg T_rag_Normal.jpg T_rag_Roughness.jpg
+M_rag.001,1.0,tileable,0.0,T_rag.001_BaseColor.jpg T_rag.001_Normal.jpg T_rag.001_Roughness.jpg
+M_ragred,1.0,tileable,0.0,T_ragred_BaseColor.jpg T_ragred_Normal.jpg T_ragred_Roughness.jpg
+M_ragwrap,1.0,tileable,0.0,T_ragwrap_BaseColor.jpg T_ragwrap_Normal.jpg T_ragwrap_Roughness.jpg
+M_rangeface,1.0,tileable,0.0,T_rangeface_BaseColor.jpg T_rangeface_Normal.jpg T_rangeface_Roughness.jpg
+M_red_led,1.0,tileable,6.0,T_red_led_BaseColor.jpg T_red_led_Normal.jpg T_red_led_Roughness.jpg
+M_redbulb,1.0,tileable,9.0,T_redbulb_BaseColor.jpg T_redbulb_Normal.jpg T_redbulb_Roughness.jpg
+M_redpaint,1.0,tileable,0.0,T_redpaint_BaseColor.jpg T_redpaint_Normal.jpg T_redpaint_Roughness.jpg
+M_reed,1.0,tileable,0.0,T_reed_BaseColor.jpg T_reed_Normal.jpg T_reed_Roughness.jpg
+M_render,1.0,tileable,0.0,T_render_BaseColor.jpg T_render_Normal.jpg T_render_Roughness.jpg
+M_riflestock,1.0,tileable,0.0,T_riflestock_BaseColor.jpg T_riflestock_Normal.jpg T_riflestock_Roughness.jpg
+M_ringstain,1.0,tileable,0.0,T_ringstain_BaseColor.jpg T_ringstain_Normal.jpg T_ringstain_Roughness.jpg
+M_roofsheet,2.0,tileable,0.0,T_roofsheet_BaseColor.jpg T_roofsheet_Normal.jpg T_roofsheet_Roughness.jpg
+M_rooftin,2.0,tileable,0.0,T_rooftin_BaseColor.jpg T_rooftin_Normal.jpg T_rooftin_Roughness.jpg
+M_rope,1.0,tileable,0.0,T_rope_BaseColor.jpg T_rope_Normal.jpg T_rope_Roughness.jpg
+M_rubber,1.0,tileable,0.0,T_rubber_BaseColor.jpg T_rubber_Normal.jpg T_rubber_Roughness.jpg
+M_rustcloud,1.0,tileable,0.0,T_rustcloud_BaseColor.jpg T_rustcloud_Normal.jpg T_rustcloud_Opacity.jpg T_rustcloud_Roughness.jpg
+M_rustpaint,1.0,tileable,0.0,T_rustpaint_BaseColor.jpg T_rustpaint_Normal.jpg T_rustpaint_Roughness.jpg
+M_rustred,1.0,tileable,0.0,T_rustred_BaseColor.jpg T_rustred_Normal.jpg T_rustred_Roughness.jpg
+M_scratch,1.0,tileable,0.0,T_scratch_BaseColor.jpg T_scratch_Normal.jpg T_scratch_Opacity.jpg T_scratch_Roughness.jpg
+M_scratchline,1.0,tileable,0.0,T_scratchline_BaseColor.jpg T_scratchline_Normal.jpg T_scratchline_Roughness.jpg
+M_searchglow,1.0,tileable,14.0,T_searchglow_BaseColor.jpg T_searchglow_Normal.jpg T_searchglow_Roughness.jpg
+M_shaving,1.0,tileable,0.0,T_shaving_BaseColor.jpg T_shaving_Normal.jpg T_shaving_Roughness.jpg
+M_shovelsteel,1.0,tileable,0.0,T_shovelsteel_BaseColor.jpg T_shovelsteel_Normal.jpg T_shovelsteel_Roughness.jpg
+M_signs,1.0,tileable,0.0,T_signs_BaseColor.jpg T_signs_Normal.jpg T_signs_Roughness.jpg
+M_skiprust,1.0,tileable,0.0,T_skiprust_BaseColor.jpg T_skiprust_Normal.jpg T_skiprust_Roughness.jpg
+M_skydusk,1.0,tileable,0.62,T_skydusk_BaseColor.jpg T_skydusk_Normal.jpg T_skydusk_Roughness.jpg
+M_slush,2.0,tileable,0.0,T_slush_BaseColor.jpg T_slush_Normal.jpg T_slush_Roughness.jpg
+M_slushdark,2.0,tileable,0.0,T_slushdark_BaseColor.jpg T_slushdark_Normal.jpg T_slushdark_Roughness.jpg
+M_snow,2.0,tileable,0.0,T_snow_BaseColor.jpg T_snow_Normal.jpg T_snow_Roughness.jpg
+M_snow.001,2.0,tileable,0.0,T_snow.001_BaseColor.jpg T_snow.001_Normal.jpg T_snow.001_Roughness.jpg
+M_snowcap,2.0,tileable,0.0,T_snowcap_BaseColor.jpg T_snowcap_Normal.jpg T_snowcap_Roughness.jpg
+M_snowclean,2.0,tileable,0.0,T_snowclean_BaseColor.jpg T_snowclean_Normal.jpg T_snowclean_Roughness.jpg
+M_snowfield,2.0,tileable,0.0,T_snowfield_BaseColor.jpg T_snowfield_Normal.jpg T_snowfield_Roughness.jpg
+M_soffit,1.0,tileable,0.0,T_soffit_BaseColor.jpg T_soffit_Normal.jpg T_soffit_Roughness.jpg
+M_solepaint,1.0,tileable,0.0,T_solepaint_BaseColor.jpg T_solepaint_Normal.jpg T_solepaint_Opacity.jpg T_solepaint_Roughness.jpg
+M_solewet,1.0,tileable,0.0,T_solewet_BaseColor.jpg T_solewet_Normal.jpg T_solewet_Opacity.jpg T_solewet_Roughness.jpg
+M_soot,1.0,tileable,0.0,T_soot_BaseColor.jpg T_soot_Normal.jpg T_soot_Roughness.jpg
+M_sootcloud,1.0,tileable,0.0,T_sootcloud_BaseColor.jpg T_sootcloud_Normal.jpg T_sootcloud_Opacity.jpg T_sootcloud_Roughness.jpg
+M_sootdecal,1.0,tileable,0.0,T_sootdecal_BaseColor.jpg T_sootdecal_Normal.jpg T_sootdecal_Opacity.jpg T_sootdecal_Roughness.jpg
+M_soothead,1.0,tileable,0.0,T_soothead_BaseColor.jpg T_soothead_Normal.jpg T_soothead_Roughness.jpg
+M_soup,1.0,tileable,0.0,T_soup_BaseColor.jpg T_soup_Normal.jpg T_soup_Roughness.jpg
+M_stairconc,1.0,tileable,0.0,T_stairconc_BaseColor.jpg T_stairconc_Normal.jpg T_stairconc_Roughness.jpg
+M_stallgrey,1.0,tileable,0.0,T_stallgrey_BaseColor.jpg T_stallgrey_Normal.jpg T_stallgrey_Roughness.jpg
+M_stallplaster,1.0,tileable,0.0,T_stallplaster_BaseColor.jpg T_stallplaster_Normal.jpg T_stallplaster_Roughness.jpg
+M_starred,1.0,tileable,0.0,T_starred_BaseColor.jpg T_starred_Normal.jpg T_starred_Roughness.jpg
+M_steel,1.0,tileable,0.0,T_steel_BaseColor.jpg T_steel_Metallic.jpg T_steel_Normal.jpg T_steel_Roughness.jpg
+M_steel.001,1.0,tileable,0.0,T_steel.001_BaseColor.jpg T_steel.001_Metallic.jpg T_steel.001_Normal.jpg T_steel.001_Roughness.jpg
+M_steeldark,1.0,tileable,0.0,T_steeldark_BaseColor.jpg T_steeldark_Normal.jpg T_steeldark_Roughness.jpg
+M_steeldoorold,1.0,tileable,0.0,T_steeldoorold_BaseColor.jpg T_steeldoorold_Normal.jpg T_steeldoorold_Roughness.jpg
+M_steelrust,1.0,tileable,0.0,T_steelrust_BaseColor.jpg T_steelrust_Normal.jpg T_steelrust_Roughness.jpg
+M_stone,2.0,tileable,0.0,T_stone_BaseColor.jpg T_stone_Normal.jpg T_stone_Roughness.jpg
+M_strap,1.0,tileable,0.0,T_strap_BaseColor.jpg T_strap_Normal.jpg T_strap_Roughness.jpg
+M_straw,1.0,tileable,0.0,T_straw_BaseColor.jpg T_straw_Normal.jpg T_straw_Roughness.jpg
+M_straw.001,1.0,tileable,0.0,T_straw.001_BaseColor.jpg T_straw.001_Normal.jpg T_straw.001_Roughness.jpg
+M_strawtick,1.0,tileable,0.0,T_strawtick_BaseColor.jpg T_strawtick_Normal.jpg T_strawtick_Roughness.jpg
+M_taillight,1.0,tileable,0.0,T_taillight_BaseColor.jpg T_taillight_Normal.jpg T_taillight_Roughness.jpg
+M_tarp,1.0,tileable,0.0,T_tarp_BaseColor.jpg T_tarp_Normal.jpg T_tarp_Roughness.jpg
+M_thermos,1.0,tileable,0.0,T_thermos_BaseColor.jpg T_thermos_Normal.jpg T_thermos_Roughness.jpg
+M_ticking,1.0,tileable,0.0,T_ticking_BaseColor.jpg T_ticking_Normal.jpg T_ticking_Roughness.jpg
+M_tilewall,1.0,tileable,0.0,T_tilewall_BaseColor.jpg T_tilewall_Normal.jpg T_tilewall_Roughness.jpg
+M_towerconc,1.0,tileable,0.0,T_towerconc_BaseColor.jpg T_towerconc_Normal.jpg T_towerconc_Roughness.jpg
+M_towerlit,1.0,tileable,0.5,T_towerlit_BaseColor.jpg T_towerlit_Normal.jpg T_towerlit_Roughness.jpg
+M_truckbed,1.0,tileable,0.0,T_truckbed_BaseColor.jpg T_truckbed_Normal.jpg T_truckbed_Roughness.jpg
+M_truckcanvas,1.0,tileable,0.0,T_truckcanvas_BaseColor.jpg T_truckcanvas_Normal.jpg T_truckcanvas_Roughness.jpg
+M_truckgreen,1.0,tileable,0.0,T_truckgreen_BaseColor.jpg T_truckgreen_Normal.jpg T_truckgreen_Roughness.jpg
+M_trussteel,1.0,tileable,0.0,T_trussteel_BaseColor.jpg T_trussteel_Normal.jpg T_trussteel_Roughness.jpg
+M_tyre,1.0,tileable,0.0,T_tyre_BaseColor.jpg T_tyre_Normal.jpg T_tyre_Roughness.jpg
+M_vardesk,1.0,tileable,0.0,T_vardesk_BaseColor.jpg T_vardesk_Normal.jpg T_vardesk_Roughness.jpg
+M_wall_A1,1.0,tileable,0.0,T_wall_A1_BaseColor.jpg T_wall_A1_Normal.jpg T_wall_A1_Roughness.jpg
+M_wall_A2,1.0,tileable,0.0,T_wall_A2_BaseColor.jpg T_wall_A2_Normal.jpg T_wall_A2_Roughness.jpg
+M_wall_A3,1.0,tileable,0.0,T_wall_A3_BaseColor.jpg T_wall_A3_Normal.jpg T_wall_A3_Roughness.jpg
+M_wall_A4,1.0,tileable,0.0,T_wall_A4_BaseColor.jpg T_wall_A4_Normal.jpg T_wall_A4_Roughness.jpg
+M_wall_A5,1.0,tileable,0.0,T_wall_A5_BaseColor.jpg T_wall_A5_Normal.jpg T_wall_A5_Roughness.jpg
+M_warmdim,1.0,tileable,0.3,T_warmdim_BaseColor.jpg T_warmdim_Normal.jpg T_warmdim_Roughness.jpg
+M_water,1.0,tileable,0.0,T_water_BaseColor.jpg T_water_Normal.jpg T_water_Roughness.jpg
+M_water.001,1.0,tileable,0.0,T_water.001_BaseColor.jpg T_water.001_Normal.jpg T_water.001_Roughness.jpg
+M_white,1.0,tileable,0.0,T_white_BaseColor.jpg T_white_Normal.jpg T_white_Roughness.jpg
+M_whitemetal,1.0,tileable,0.0,T_whitemetal_BaseColor.jpg T_whitemetal_Normal.jpg T_whitemetal_Roughness.jpg
+M_wingwall,1.0,tileable,0.0,T_wingwall_BaseColor.jpg T_wingwall_Normal.jpg T_wingwall_Roughness.jpg
+M_wood,1.0,tileable,0.0,T_wood_BaseColor.jpg T_wood_Normal.jpg T_wood_Roughness.jpg
+M_wood.001,1.0,tileable,0.0,T_wood.001_BaseColor.jpg T_wood.001_Normal.jpg T_wood.001_Roughness.jpg
+M_wool,1.0,tileable,0.0,T_wool_BaseColor.jpg T_wool_Normal.jpg T_wool_Roughness.jpg
+M_yard,1.0,tileable,0.0,T_yard_BaseColor.jpg T_yard_Normal.jpg T_yard_Roughness.jpg
+M_z_A1_125,3.0,"vertical, not tileable up and down",0.0,T_z_A1_125_BaseColor.jpg T_z_A1_125_Normal.jpg T_z_A1_125_Roughness.jpg
+M_z_A1b_125,3.0,"vertical, not tileable up and down",0.0,T_z_A1b_125_BaseColor.jpg T_z_A1b_125_Normal.jpg T_z_A1b_125_Roughness.jpg
+M_z_A2_125,3.0,"vertical, not tileable up and down",0.0,T_z_A2_125_BaseColor.jpg T_z_A2_125_Normal.jpg T_z_A2_125_Roughness.jpg
+M_z_A3_125,3.0,"vertical, not tileable up and down",0.0,T_z_A3_125_BaseColor.jpg T_z_A3_125_Normal.jpg T_z_A3_125_Roughness.jpg
+M_z_A4_125,3.0,"vertical, not tileable up and down",0.0,T_z_A4_125_BaseColor.jpg T_z_A4_125_Normal.jpg T_z_A4_125_Roughness.jpg
+M_z_A5_125,3.0,"vertical, not tileable up and down",0.0,T_z_A5_125_BaseColor.jpg T_z_A5_125_Normal.jpg T_z_A5_125_Roughness.jpg
+M_z_A5a_125,3.0,"vertical, not tileable up and down",0.0,T_z_A5a_125_BaseColor.jpg T_z_A5a_125_Normal.jpg T_z_A5a_125_Roughness.jpg
+M_z_A5b_125,3.0,"vertical, not tileable up and down",0.0,T_z_A5b_125_BaseColor.jpg T_z_A5b_125_Normal.jpg T_z_A5b_125_Roughness.jpg
+M_z_admission_146,3.0,"vertical, not tileable up and down",0.0,T_z_admission_146_BaseColor.jpg T_z_admission_146_Normal.jpg T_z_admission_146_Roughness.jpg
+M_z_armoury_150,3.0,"vertical, not tileable up and down",0.0,T_z_armoury_150_BaseColor.jpg T_z_armoury_150_Normal.jpg T_z_armoury_150_Roughness.jpg
+M_z_block,3.0,"vertical, not tileable up and down",0.0,T_z_block_BaseColor.jpg T_z_block_Normal.jpg T_z_block_Roughness.jpg
+M_z_block_127,3.0,"vertical, not tileable up and down",0.0,T_z_block_127_BaseColor.jpg T_z_block_127_Normal.jpg T_z_block_127_Roughness.jpg
+M_z_ceil,3.0,"vertical, not tileable up and down",0.0,T_z_ceil_BaseColor.jpg T_z_ceil_Normal.jpg T_z_ceil_Roughness.jpg
+M_z_central,3.0,"vertical, not tileable up and down",0.0,T_z_central_BaseColor.jpg T_z_central_Normal.jpg T_z_central_Roughness.jpg
+M_z_changing_125,3.0,"vertical, not tileable up and down",0.0,T_z_changing_125_BaseColor.jpg T_z_changing_125_Normal.jpg T_z_changing_125_Roughness.jpg
+M_z_dry_100,3.0,"vertical, not tileable up and down",0.0,T_z_dry_100_BaseColor.jpg T_z_dry_100_Normal.jpg T_z_dry_100_Roughness.jpg
+M_z_duty,3.0,"vertical, not tileable up and down",0.0,T_z_duty_BaseColor.jpg T_z_duty_Normal.jpg T_z_duty_Roughness.jpg
+M_z_duty_132,3.0,"vertical, not tileable up and down",0.0,T_z_duty_132_BaseColor.jpg T_z_duty_132_Normal.jpg T_z_duty_132_Roughness.jpg
+M_z_eNI,3.0,"vertical, not tileable up and down",0.0,T_z_eNI_BaseColor.jpg T_z_eNI_Normal.jpg T_z_eNI_Roughness.jpg
+M_z_eNO,3.0,"vertical, not tileable up and down",0.0,T_z_eNO_BaseColor.jpg T_z_eNO_Normal.jpg T_z_eNO_Roughness.jpg
+M_z_eSI,3.0,"vertical, not tileable up and down",0.0,T_z_eSI_BaseColor.jpg T_z_eSI_Normal.jpg T_z_eSI_Roughness.jpg
+M_z_eSO,3.0,"vertical, not tileable up and down",0.0,T_z_eSO_BaseColor.jpg T_z_eSO_Normal.jpg T_z_eSO_Roughness.jpg
+M_z_ext,3.0,"vertical, not tileable up and down",0.0,T_z_ext_BaseColor.jpg T_z_ext_Normal.jpg T_z_ext_Roughness.jpg
+M_z_floor,2.0,tileable,0.0,T_z_floor_BaseColor.jpg T_z_floor_Normal.jpg T_z_floor_Roughness.jpg
+M_z_floorbath,2.0,tileable,0.0,T_z_floorbath_BaseColor.jpg T_z_floorbath_Normal.jpg T_z_floorbath_Roughness.jpg
+M_z_floordry,2.0,tileable,0.0,T_z_floordry_BaseColor.jpg T_z_floordry_Normal.jpg T_z_floordry_Roughness.jpg
+M_z_floorgreen,2.0,tileable,0.0,T_z_floorgreen_BaseColor.jpg T_z_floorgreen_Normal.jpg T_z_floorgreen_Roughness.jpg
+M_z_floorgrid,2.0,tileable,0.0,T_z_floorgrid_BaseColor.jpg T_z_floorgrid_Normal.jpg T_z_floorgrid_Roughness.jpg
+M_z_floortile,2.0,tileable,0.0,T_z_floortile_BaseColor.jpg T_z_floortile_Normal.jpg T_z_floortile_Roughness.jpg
+M_z_floorwarm,2.0,tileable,0.0,T_z_floorwarm_BaseColor.jpg T_z_floorwarm_Normal.jpg T_z_floorwarm_Roughness.jpg
+M_z_floorwet,2.0,tileable,0.0,T_z_floorwet_BaseColor.jpg T_z_floorwet_Normal.jpg T_z_floorwet_Roughness.jpg
+M_z_guard,3.0,"vertical, not tileable up and down",0.0,T_z_guard_BaseColor.jpg T_z_guard_Normal.jpg T_z_guard_Roughness.jpg
+M_z_guard_125,3.0,"vertical, not tileable up and down",0.0,T_z_guard_125_BaseColor.jpg T_z_guard_125_Normal.jpg T_z_guard_125_Roughness.jpg
+M_z_holding_112,3.0,"vertical, not tileable up and down",0.0,T_z_holding_112_BaseColor.jpg T_z_holding_112_Normal.jpg T_z_holding_112_Roughness.jpg
+M_z_hub,3.0,"vertical, not tileable up and down",0.0,T_z_hub_BaseColor.jpg T_z_hub_Normal.jpg T_z_hub_Roughness.jpg
+M_z_intake,3.0,"vertical, not tileable up and down",0.0,T_z_intake_BaseColor.jpg T_z_intake_Normal.jpg T_z_intake_Roughness.jpg
+M_z_interr_105,3.0,"vertical, not tileable up and down",0.0,T_z_interr_105_BaseColor.jpg T_z_interr_105_Normal.jpg T_z_interr_105_Roughness.jpg
+M_z_kit,3.0,"vertical, not tileable up and down",0.0,T_z_kit_BaseColor.jpg T_z_kit_Normal.jpg T_z_kit_Roughness.jpg
+M_z_kit_133,3.0,"vertical, not tileable up and down",0.0,T_z_kit_133_BaseColor.jpg T_z_kit_133_Normal.jpg T_z_kit_133_Roughness.jpg
+M_z_lNI,3.0,"vertical, not tileable up and down",0.0,T_z_lNI_BaseColor.jpg T_z_lNI_Normal.jpg T_z_lNI_Roughness.jpg
+M_z_lNO,3.0,"vertical, not tileable up and down",0.0,T_z_lNO_BaseColor.jpg T_z_lNO_Normal.jpg T_z_lNO_Roughness.jpg
+M_z_lNO_125,3.0,"vertical, not tileable up and down",0.0,T_z_lNO_125_BaseColor.jpg T_z_lNO_125_Normal.jpg T_z_lNO_125_Roughness.jpg
+M_z_lNO_130,3.0,"vertical, not tileable up and down",0.0,T_z_lNO_130_BaseColor.jpg T_z_lNO_130_Normal.jpg T_z_lNO_130_Roughness.jpg
+M_z_lNO_135,3.0,"vertical, not tileable up and down",0.0,T_z_lNO_135_BaseColor.jpg T_z_lNO_135_Normal.jpg T_z_lNO_135_Roughness.jpg
+M_z_lNO_160,3.0,"vertical, not tileable up and down",0.0,T_z_lNO_160_BaseColor.jpg T_z_lNO_160_Normal.jpg T_z_lNO_160_Roughness.jpg
+M_z_lSI,3.0,"vertical, not tileable up and down",0.0,T_z_lSI_BaseColor.jpg T_z_lSI_Normal.jpg T_z_lSI_Roughness.jpg
+M_z_lSO,3.0,"vertical, not tileable up and down",0.0,T_z_lSO_BaseColor.jpg T_z_lSO_Normal.jpg T_z_lSO_Roughness.jpg
+M_z_laundry_170,3.0,"vertical, not tileable up and down",0.0,T_z_laundry_170_BaseColor.jpg T_z_laundry_170_Normal.jpg T_z_laundry_170_Roughness.jpg
+M_z_north,3.0,"vertical, not tileable up and down",0.0,T_z_north_BaseColor.jpg T_z_north_Normal.jpg T_z_north_Roughness.jpg
+M_z_north_125,3.0,"vertical, not tileable up and down",0.0,T_z_north_125_BaseColor.jpg T_z_north_125_Normal.jpg T_z_north_125_Roughness.jpg
+M_z_north_135,3.0,"vertical, not tileable up and down",0.0,T_z_north_135_BaseColor.jpg T_z_north_135_Normal.jpg T_z_north_135_Roughness.jpg
+M_z_parcel_132,3.0,"vertical, not tileable up and down",0.0,T_z_parcel_132_BaseColor.jpg T_z_parcel_132_Normal.jpg T_z_parcel_132_Roughness.jpg
+M_z_passA,3.0,"vertical, not tileable up and down",0.0,T_z_passA_BaseColor.jpg T_z_passA_Normal.jpg T_z_passA_Roughness.jpg
+M_z_passA_125,3.0,"vertical, not tileable up and down",0.0,T_z_passA_125_BaseColor.jpg T_z_passA_125_Normal.jpg T_z_passA_125_Roughness.jpg
+M_z_post_105,3.0,"vertical, not tileable up and down",0.0,T_z_post_105_BaseColor.jpg T_z_post_105_Normal.jpg T_z_post_105_Roughness.jpg
+M_z_property_177,3.0,"vertical, not tileable up and down",0.0,T_z_property_177_BaseColor.jpg T_z_property_177_Normal.jpg T_z_property_177_Roughness.jpg
+M_z_rNI,3.0,"vertical, not tileable up and down",0.0,T_z_rNI_BaseColor.jpg T_z_rNI_Normal.jpg T_z_rNI_Roughness.jpg
+M_z_rNO,3.0,"vertical, not tileable up and down",0.0,T_z_rNO_BaseColor.jpg T_z_rNO_Normal.jpg T_z_rNO_Roughness.jpg
+M_z_rSI,3.0,"vertical, not tileable up and down",0.0,T_z_rSI_BaseColor.jpg T_z_rSI_Normal.jpg T_z_rSI_Roughness.jpg
+M_z_rSO,3.0,"vertical, not tileable up and down",0.0,T_z_rSO_BaseColor.jpg T_z_rSO_Normal.jpg T_z_rSO_Roughness.jpg
+M_z_reception_132,3.0,"vertical, not tileable up and down",0.0,T_z_reception_132_BaseColor.jpg T_z_reception_132_Normal.jpg T_z_reception_132_Roughness.jpg
+M_z_refuse,3.0,"vertical, not tileable up and down",0.0,T_z_refuse_BaseColor.jpg T_z_refuse_Normal.jpg T_z_refuse_Roughness.jpg
+M_z_reg_150,3.0,"vertical, not tileable up and down",0.0,T_z_reg_150_BaseColor.jpg T_z_reg_150_Normal.jpg T_z_reg_150_Roughness.jpg
+M_z_round,3.0,"vertical, not tileable up and down",0.0,T_z_round_BaseColor.jpg T_z_round_Normal.jpg T_z_round_Roughness.jpg
+M_z_round_105,3.0,"vertical, not tileable up and down",0.0,T_z_round_105_BaseColor.jpg T_z_round_105_Normal.jpg T_z_round_105_Roughness.jpg
+M_z_search,3.0,"vertical, not tileable up and down",0.0,T_z_search_BaseColor.jpg T_z_search_Normal.jpg T_z_search_Roughness.jpg
+M_z_south,3.0,"vertical, not tileable up and down",0.0,T_z_south_BaseColor.jpg T_z_south_Normal.jpg T_z_south_Roughness.jpg
+M_z_stairA,3.0,"vertical, not tileable up and down",0.0,T_z_stairA_BaseColor.jpg T_z_stairA_Normal.jpg T_z_stairA_Roughness.jpg
+M_z_stairA_hi,3.0,"vertical, not tileable up and down",0.0,T_z_stairA_hi_BaseColor.jpg T_z_stairA_hi_Normal.jpg T_z_stairA_hi_Roughness.jpg
+M_z_stairA_lo,3.0,"vertical, not tileable up and down",0.0,T_z_stairA_lo_BaseColor.jpg T_z_stairA_lo_Normal.jpg T_z_stairA_lo_Roughness.jpg
+M_z_stairE,3.0,"vertical, not tileable up and down",0.0,T_z_stairE_BaseColor.jpg T_z_stairE_Normal.jpg T_z_stairE_Roughness.jpg
+M_z_stairE_hi,3.0,"vertical, not tileable up and down",0.0,T_z_stairE_hi_BaseColor.jpg T_z_stairE_hi_Normal.jpg T_z_stairE_hi_Roughness.jpg
+M_z_stairE_lo,3.0,"vertical, not tileable up and down",0.0,T_z_stairE_lo_BaseColor.jpg T_z_stairE_lo_Normal.jpg T_z_stairE_lo_Roughness.jpg
+M_z_store_145,3.0,"vertical, not tileable up and down",0.0,T_z_store_145_BaseColor.jpg T_z_store_145_Normal.jpg T_z_store_145_Roughness.jpg
+M_z_tbath,3.0,"vertical, not tileable up and down",0.0,T_z_tbath_BaseColor.jpg T_z_tbath_Normal.jpg T_z_tbath_Roughness.jpg
+M_z_tcold,3.0,"vertical, not tileable up and down",0.0,T_z_tcold_BaseColor.jpg T_z_tcold_Normal.jpg T_z_tcold_Roughness.jpg
+M_z_texam,3.0,"vertical, not tileable up and down",0.0,T_z_texam_BaseColor.jpg T_z_texam_Normal.jpg T_z_texam_Roughness.jpg
+M_z_tkit,3.0,"vertical, not tileable up and down",0.0,T_z_tkit_BaseColor.jpg T_z_tkit_Normal.jpg T_z_tkit_Roughness.jpg
+M_z_tlat,3.0,"vertical, not tileable up and down",0.0,T_z_tlat_BaseColor.jpg T_z_tlat_Normal.jpg T_z_tlat_Roughness.jpg
+M_z_tlatfar_180,3.0,"vertical, not tileable up and down",0.0,T_z_tlatfar_180_BaseColor.jpg T_z_tlatfar_180_Normal.jpg T_z_tlatfar_180_Roughness.jpg
+M_z_tlatstep,3.0,"vertical, not tileable up and down",0.0,T_z_tlatstep_BaseColor.jpg T_z_tlatstep_Normal.jpg T_z_tlatstep_Roughness.jpg
+M_z_twash,3.0,"vertical, not tileable up and down",0.0,T_z_twash_BaseColor.jpg T_z_twash_Normal.jpg T_z_twash_Roughness.jpg
+M_z_twc,3.0,"vertical, not tileable up and down",0.0,T_z_twc_BaseColor.jpg T_z_twc_Normal.jpg T_z_twc_Roughness.jpg
+M_z_visit_147,3.0,"vertical, not tileable up and down",0.0,T_z_visit_147_BaseColor.jpg T_z_visit_147_Normal.jpg T_z_visit_147_Roughness.jpg
+M_z_waiting_144,3.0,"vertical, not tileable up and down",0.0,T_z_waiting_144_BaseColor.jpg T_z_waiting_144_Normal.jpg T_z_waiting_144_Roughness.jpg
+M_z_wallc,3.0,"vertical, not tileable up and down",0.0,T_z_wallc_BaseColor.jpg T_z_wallc_Normal.jpg T_z_wallc_Roughness.jpg
+M_z_washfar_130,3.0,"vertical, not tileable up and down",0.0,T_z_washfar_130_BaseColor.jpg T_z_washfar_130_Normal.jpg T_z_washfar_130_Roughness.jpg
+M_zinccrush,1.0,tileable,0.0,T_zinccrush_BaseColor.jpg T_zinccrush_Normal.jpg T_zinccrush_Roughness.jpg

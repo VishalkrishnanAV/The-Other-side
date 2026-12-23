@@ -1,0 +1,84 @@
+57|Round hall link, north
+A|Double steel doors, one open; Raised snowy threshold; Pendant shade lamp; Large crate with sack; Window with six panes; Switch box and pipe; Beam and piers; Floodlight mast, wall and lit buildings outside; Conduit
+T|Cream over green wall; Dark scrape marks low on the wall; Rust runs on the doors; Trodden snow and boot prints inside; Snow yard outside; Stained ceiling; Wet floor
+58|Round hall link, centre
+A|Two round columns in the foreground; Notice sheet with red star and curled corner; Plank bench; Radiator; Lagged pipe with bends; Caged lamp and junction box; Floor channel grate; Barred rail and window beyond; Deep opening
+T|White over dark blue wall; Red and grey floor panels; Aged paper; Plaster losses; Peeling column bases; Polished floor; Stained ceiling
+59|Round hall link, stair side
+A|Curved stair with solid balustrade; Radiator with pipe; Shaded caged lamp; Bench with splinted leg; Curved beam; Passage with openings; Conduit with pull switch
+T|Cream over blue wall; Worn stair treads; Plaster stains; Rough balustrade plaster; Rusty radiator; Dusty floor
+60|Round hall link, lift side
+A|Tall bar gate with lock box and brace; Four-pane strip window with icicles; Small crate with snow; Caged pendant lamp; Checker-plate strip in the floor; Pipes and conduit; Piers
+T|Cream over dark green wall; Bar shadows in warm light; Cart tyre tracks; Snow at the wall base; Rusty gate; Icy runs
+61|End link, north-west
+A|Large crate with torn strapping; Small deep window; Caged lamp; Pull switch; Broken pier corner; Open side to the snow; Conduit
+T|Cream over blue wall; Scraped marks on the end wall; Damp runs; Moss at the wall base; Snow drift at the opening; Cracked wet floor
+62|End link, north-east
+A|Steel door with lever and light below; Broken wall corner; Barred full-height window; Caged round lamp; Junction box; Long passage with opening; Conduit
+T|Cream over dark grey wall; Bar shadows on wall and floor; Raw broken plaster; Floor slab patches; Low grazing light; Damp floor
+63|End link, south-west
+A|Warm caged lamp; Switch box; Room beyond: radiator, green glazed door, bench and tube light; Pipe group; Conduit
+T|Cream over dark blue wall; Black damp runs on the left; Scratches on the pier beyond; Warm light on the plaster; Plaster losses; Shiny floor
+64|End link, south-east
+A|Open outside door with glazed panel; Switch box; Ghost of a removed sign with screws; Caged lamp; Opening to the next room; Conduit
+T|White over dark grey wall; Snow blown in along the floor; Peeling at the wall base; Cold light; Damp floor; Peeling ceiling
+65|Workshop
+A|Workbench with bench vice; Wooden plane; Broken clamp with splintered handle; Tool rail with saw, frame saw, mallet, dividers and brace; Long side benches; Wooden trays; Handcart; Stacked timber; Stove with pipe; Steel roof trusses; Corrugated roof; Pendant lamps; Tall barred windows
+T|White over dark green wall; Wood shavings and sawdust; Scarred bench wood; Corrugated metal; Brick or plaster loss on the end wall; Worn concrete floor
+66|Transfer garage
+A|Covered truck from behind; Second covered truck; Tarpaulin with patches; Truck tyres with snow; Two oil drums; Workbench with vice, grease can, tin and rag; Crate under the bench; Large folding doors; Steel trusses and roof; Pendant lamps; Switch box and pipes; Windows
+T|White over green wall; Slush and tyre ruts on the floor; Meltwater reflections; Oil stains; Faded canvas; Rusty drum paint; Rusted doors
+67|Boiler house
+A|Three riveted boilers; Fire doors with glow; Pressure gauges; Lagged steam main; Valves with handwheels; Flues; Coal cart; Coal heap; Shovel; Boiler plinths; Pump with pipework; Steel double door; Trusses with roof lights; Pendant caged lamp; Barred windows
+T|White over dark green wall; Soot and coal dust; Rusted boiler plate; Cracked lagging; Wet concrete floor; Coal
+68|Generator room
+A|Three diesel generator sets; Exhaust pipes with lagging; Concrete plinths; Control cabinets with gauges, lamps and switches; Workbench with toolbox; Oil tray with rag; Fluorescent fittings; Double steel door; Mesh windows; Trusses; Conduit bank
+T|White over green wall; Oil stains and puddle; Chipped green machine paint; Oily metal; Cracked floor; Rusty cabinet edges
+69|Refuse shed
+A|Large skips with sloped lids, both sides; Buckled tin tub; Burst sack with straw; Handcart; Smaller tubs and bucket; Double steel doors, open; Bulkhead lamp; Trusses and corrugated roof; Conduit
+T|Bare block wall; Rusty peeling skip paint; Snow tracked inside; Straw litter; Dirty concrete floor; Cold light shaft
+70|Intake road
+A|Gatehouse with barred window and door; Caged wall lamp; Step; Bucket; Shovel; Gate portal with beam; Tall steel gate leaf; Covered truck; Perimeter wall; Barbed wire on angled posts; Watchtower; Main building; Hills with trees
+T|Stained cement render; Mud ruts with raised edges; Trodden snow; Snow on sills and roofs; Mud on the truck; Bare earth by the step
+71|Visitor approach
+A|Building with barred windows; Entrance canopy with lamp; Double door with fanlight; Steps; Steel double gate with portal; Concrete fence posts with insulators; Chain-link fence with barbed wire; Watchtower; Main building with chimneys; Bare trees; Hills
+T|Stained render with grey base; Slushy wheel ruts; Ploughed snow banks; Icy footpath; Rusty wire; Snow caps
+72|Roll call yard
+A|Gate piers with barred leaves; Lattice floodlight masts; Main building facade with entrance; Speaking stand with steps; Flagpole; Watchtower; Perimeter wall; Low buildings; Hills and trees
+T|Yard earth with rows of foot marks; Trodden snow; Tyre tracks; Weathered render; Rusty mast steel; Overcast sky light
+73|Grave-digging site
+A|Open grave; Earth heap with snow; Timber trestle; Two shovels; Pickaxe; Platform with steps; Flagpole; Gate; Main building; Perimeter wall
+T|Dug earth walls with tool marks; Clods and loose soil; Snow mixed with soil; Worn tool handles; Frosted grass; Trampled mud
+74|Delivery court
+A|Flatbed truck; Spiked gate leaves with piers; Four oil drums; Stacked crates; Coal heap; Handcart; Two sacks; Shovel; Brick chimney; Boiler building with lamp; Overhead steam pipes; Power poles with lines; Main building
+T|Deep mud ruts with puddles; Trodden snow; Coal with snow; Stained render; Block wall; Truck paint with snow
+75|Service track
+A|Three gabled sheds with doors; Shed lamp; Louvre vents; Log stack; Pump unit; Coal skip; Power poles with insulators and lines; Two drums; Shed chimney; Icicles; Main building wall; Watchtower
+T|Curved mud ruts; Snow with clods; Corrugated roofs with snow; Stained render; Blue-grey door paint; Bark and cut wood
+76|Heating main
+A|Two lagged pipes with bends; Concrete pipe supports; Leaking joint with water and icicles; Repaired pipe section; Gate and pier; Power poles with lines; Main building; Boiler building with smoking chimney; Trees
+T|Aged cloth lagging; Rust at the joint; Thawed mud and puddle; Wheel ruts in snow; Stained render; Snow on the pipes
+77|Perimeter lane
+A|Perimeter wall with buttresses; Steel double gate with bolt; Gate piers; Barbed wire and electric fence with insulators; Watchtower; Main building; Dead weeds
+T|Frozen mud lane with puddles; Snow banks; Weathered, stained concrete; Rusty gate; Dry stalks
+78|Watchtower
+A|Round tapered tower; Glazed octagonal cabin; Balcony with railing; Lit searchlight; Tower base block; Perimeter wall with wire; Open gate; Inner fence; Main building; Bare trees
+T|Board-marked concrete with joints; Light pool on the tower; Damp stains; Snow with ruts; Icicles at the roof edge
+79|Light court
+A|Two converging wings; Barred windows with deep reveals; Overhanging eaves; Large icicles; Drain outlet with frozen water; End wall; Hills
+T|Smooth wind-drifted snow; Trodden icy path; Stained render; Dark base band; Ice; Snowy corrugated roof
+80|Workshop apron
+A|Workshop with sliding doors; Machines visible inside; Garage with truck inside; Handcart loaded with roped timber; Two drums; Two crates; Gate; Watchtower; Smoking chimney; Icicles
+T|Tractor-tread tyre marks; Snow bank; Corrugated roof with snow; Peeling render; Cart wood; Rusty drums
+81|Transfer trucks
+A|Garage portal; Covered truck at the door; Second truck inside; Crate; Two drums; Bench with vice; Folding gate leaves; Pendant lamps; Trusses; Perimeter wall; Watchtower; Weeds
+T|Tyre tracks through snow; Wet concrete; Truck paint with frost; Weathered render; Rusty steel
+82|Delivery truck
+A|Truck cab: bonnet, grille, lamps, bumper, hooks, mirror, wipers; Timber flatbed; Tow rope; Tyres packed with snow; Entrance canopy, door and steps; Coal heap; Tarpaulin-covered crates; Gate; Watchtower
+T|Faded green paint with chips; Rusty bumper; Snow on the bonnet; Tyre rubber; Ruts in snow; Weathered planks
+83|Intake truck
+A|Covered truck from behind; Laced tarpaulin with ropes; Tailboard; Rear ladder; Mudguards and exhaust; Twin tyres; Large steel door with lamp; Main building; Gate and piers; Wall with wire
+T|Creased canvas with frost; Dirty planks; Tread marks in slush; Stained plaster; Rusty exhaust; Snow banks
+84|Compound overview
+A|Five forked wings with hub; Link building; Three-storey main building; Three sheds south, two sheds north; Perimeter wall; Eight watchtowers; Main gate and road; Light poles; Yard; Paths between the wings; Forest and hills
+T|Snow with earth showing through; Snowy corrugated roofs; Mud roads; Fields outside the wall; Weathered render; Forest hills

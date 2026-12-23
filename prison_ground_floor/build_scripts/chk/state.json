@@ -1,0 +1,6326 @@
+{
+"1|A|1": {
+"s": "ok",
+"n": ""
+},
+"1|A|2": {
+"s": "ok",
+"n": ""
+},
+"1|A|3": {
+"s": "fix",
+"n": "Bags sit higher and smaller than pictured"
+},
+"1|A|4": {
+"s": "ok",
+"n": ""
+},
+"1|A|5": {
+"s": "ok",
+"n": ""
+},
+"1|A|6": {
+"s": "ok",
+"n": ""
+},
+"1|A|7": {
+"s": "fix",
+"n": "Too small and too dark"
+},
+"1|A|8": {
+"s": "ok",
+"n": ""
+},
+"1|A|9": {
+"s": "fix",
+"n": "Only a pale sky shows, no wall or snow"
+},
+"1|A|10": {
+"s": "ok",
+"n": ""
+},
+"1|A|11": {
+"s": "ok",
+"n": ""
+},
+"1|A|12": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"1|A|13": {
+"s": "fix",
+"n": "Repair not visible"
+},
+"1|A|14": {
+"s": "ok",
+"n": ""
+},
+"1|A|15": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"1|A|16": {
+"s": "ok",
+"n": ""
+},
+"1|A|17": {
+"s": "fix",
+"n": "Stacks too pale, need dark uniforms"
+},
+"1|A|18": {
+"s": "ok",
+"n": ""
+},
+"1|T|1": {
+"s": "fix",
+"n": "Lower colour too grey near the lamp"
+},
+"1|T|2": {
+"s": "ok",
+"n": ""
+},
+"1|T|3": {
+"s": "ok",
+"n": ""
+},
+"1|T|4": {
+"s": "fix",
+"n": "Needs more edge wear"
+},
+"1|T|5": {
+"s": "ok",
+"n": ""
+},
+"1|T|6": {
+"s": "ok",
+"n": ""
+},
+"1|T|7": {
+"s": "ok",
+"n": ""
+},
+"1|T|8": {
+"s": "fix",
+"n": "Frost too faint"
+},
+"1|T|9": {
+"s": "ok",
+"n": ""
+},
+"1|T|10": {
+"s": "fix",
+"n": "Radiator needs rust"
+},
+"2|A|1": {
+"s": "ok",
+"n": ""
+},
+"2|A|2": {
+"s": "ok",
+"n": ""
+},
+"2|A|3": {
+"s": "fix",
+"n": "No wall visible outside"
+},
+"2|A|4": {
+"s": "ok",
+"n": ""
+},
+"2|A|5": {
+"s": "fix",
+"n": "Coiled cord not visible, phone too small"
+},
+"2|A|6": {
+"s": "fix",
+"n": "Lamp should be bent and lit"
+},
+"2|A|7": {
+"s": "ok",
+"n": ""
+},
+"2|A|8": {
+"s": "ok",
+"n": ""
+},
+"2|A|9": {
+"s": "ok",
+"n": ""
+},
+"2|A|10": {
+"s": "ok",
+"n": ""
+},
+"2|A|11": {
+"s": "ok",
+"n": ""
+},
+"2|A|12": {
+"s": "fix",
+"n": "Shown as a bound book, needs loose tied sheets"
+},
+"2|A|13": {
+"s": "fix",
+"n": "Torn veneer missing"
+},
+"2|A|14": {
+"s": "ok",
+"n": ""
+},
+"2|A|15": {
+"s": "ok",
+"n": ""
+},
+"2|A|16": {
+"s": "ok",
+"n": ""
+},
+"2|A|17": {
+"s": "fix",
+"n": "Piles too small"
+},
+"2|A|18": {
+"s": "ok",
+"n": ""
+},
+"2|A|19": {
+"s": "fix",
+"n": "Glazed panel not visible"
+},
+"2|A|20": {
+"s": "ok",
+"n": ""
+},
+"2|A|21": {
+"s": "fix",
+"n": "Shows a lit bulb, picture has an empty holder"
+},
+"2|A|22": {
+"s": "ok",
+"n": ""
+},
+"2|T|1": {
+"s": "ok",
+"n": ""
+},
+"2|T|2": {
+"s": "ok",
+"n": ""
+},
+"2|T|3": {
+"s": "fix",
+"n": "Rust stain missing"
+},
+"2|T|4": {
+"s": "fix",
+"n": "Frost missing"
+},
+"2|T|5": {
+"s": "fix",
+"n": "Too smooth, needs scratches"
+},
+"2|T|6": {
+"s": "fix",
+"n": "Missing"
+},
+"2|T|7": {
+"s": "fix",
+"n": "Chips too faint"
+},
+"2|T|8": {
+"s": "fix",
+"n": "Ruled lines too faint"
+},
+"2|T|9": {
+"s": "ok",
+"n": ""
+},
+"2|T|10": {
+"s": "ok",
+"n": ""
+},
+"2|T|11": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"3|A|1": {
+"s": "ok",
+"n": ""
+},
+"3|A|2": {
+"s": "ok",
+"n": ""
+},
+"3|A|3": {
+"s": "fix",
+"n": "Pipe stub missing"
+},
+"3|A|4": {
+"s": "ok",
+"n": ""
+},
+"3|A|5": {
+"s": "fix",
+"n": "Rag should be darker and shorter"
+},
+"3|A|6": {
+"s": "fix",
+"n": "Rag wrapping not visible"
+},
+"3|A|7": {
+"s": "fix",
+"n": "Runs on the wrong wall"
+},
+"3|A|8": {
+"s": "ok",
+"n": ""
+},
+"3|A|9": {
+"s": "ok",
+"n": ""
+},
+"3|A|10": {
+"s": "ok",
+"n": ""
+},
+"3|A|11": {
+"s": "fix",
+"n": "Bolt and patch block not visible, opens too wide"
+},
+"3|A|12": {
+"s": "ok",
+"n": ""
+},
+"3|A|13": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"3|A|14": {
+"s": "fix",
+"n": "Ribs not visible"
+},
+"3|A|15": {
+"s": "ok",
+"n": ""
+},
+"3|A|16": {
+"s": "fix",
+"n": "Beam missing"
+},
+"3|T|1": {
+"s": "ok",
+"n": ""
+},
+"3|T|2": {
+"s": "ok",
+"n": ""
+},
+"3|T|3": {
+"s": "ok",
+"n": ""
+},
+"3|T|4": {
+"s": "fix",
+"n": "Rust on the basins too faint"
+},
+"3|T|5": {
+"s": "ok",
+"n": ""
+},
+"3|T|6": {
+"s": "fix",
+"n": "Brown staining too faint"
+},
+"3|T|7": {
+"s": "fix",
+"n": "Paint should be darker and peel at the bottom"
+},
+"3|T|8": {
+"s": "ok",
+"n": ""
+},
+"3|T|9": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"3|T|10": {
+"s": "ok",
+"n": ""
+},
+"4|A|1": {
+"s": "ok",
+"n": ""
+},
+"4|A|2": {
+"s": "ok",
+"n": ""
+},
+"4|A|3": {
+"s": "ok",
+"n": ""
+},
+"4|A|4": {
+"s": "fix",
+"n": "Cloth too flat and too pale"
+},
+"4|A|5": {
+"s": "ok",
+"n": ""
+},
+"4|A|6": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"4|A|7": {
+"s": "fix",
+"n": "Too few brown parcels"
+},
+"4|A|8": {
+"s": "ok",
+"n": ""
+},
+"4|A|9": {
+"s": "fix",
+"n": "Walking stick missing"
+},
+"4|A|10": {
+"s": "fix",
+"n": "Crate too small"
+},
+"4|A|11": {
+"s": "ok",
+"n": ""
+},
+"4|A|12": {
+"s": "ok",
+"n": ""
+},
+"4|A|13": {
+"s": "ok",
+"n": ""
+},
+"4|A|14": {
+"s": "ok",
+"n": ""
+},
+"4|A|15": {
+"s": "ok",
+"n": ""
+},
+"4|A|16": {
+"s": "ok",
+"n": ""
+},
+"4|A|17": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"4|A|18": {
+"s": "fix",
+"n": "Hanging rod missing"
+},
+"4|T|1": {
+"s": "ok",
+"n": ""
+},
+"4|T|2": {
+"s": "ok",
+"n": ""
+},
+"4|T|3": {
+"s": "ok",
+"n": ""
+},
+"4|T|4": {
+"s": "fix",
+"n": "Cloth needs folds and darker tones"
+},
+"4|T|5": {
+"s": "ok",
+"n": ""
+},
+"4|T|6": {
+"s": "fix",
+"n": "Table top too pale"
+},
+"4|T|7": {
+"s": "ok",
+"n": ""
+},
+"4|T|8": {
+"s": "fix",
+"n": "Frost missing"
+},
+"4|T|9": {
+"s": "ok",
+"n": ""
+},
+"6|A|1": {
+"s": "ok",
+"n": ""
+},
+"6|A|2": {
+"s": "fix",
+"n": "Splinters should be pale raw wood"
+},
+"6|A|3": {
+"s": "fix",
+"n": "Mesh should be finer"
+},
+"6|A|4": {
+"s": "ok",
+"n": ""
+},
+"6|A|5": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"6|A|6": {
+"s": "ok",
+"n": ""
+},
+"6|A|7": {
+"s": "ok",
+"n": ""
+},
+"6|A|8": {
+"s": "fix",
+"n": "Rail too clean"
+},
+"6|A|9": {
+"s": "fix",
+"n": "Broken seat edge missing"
+},
+"6|A|10": {
+"s": "ok",
+"n": ""
+},
+"6|A|11": {
+"s": "ok",
+"n": ""
+},
+"6|A|12": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"6|A|13": {
+"s": "fix",
+"n": "Visible, but too dark"
+},
+"6|A|14": {
+"s": "ok",
+"n": ""
+},
+"6|A|15": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"6|A|16": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"6|A|17": {
+"s": "ok",
+"n": ""
+},
+"6|A|18": {
+"s": "fix",
+"n": "Office conduit loop not visible"
+},
+"6|T|1": {
+"s": "fix",
+"n": "Office wall too dark"
+},
+"6|T|2": {
+"s": "ok",
+"n": ""
+},
+"6|T|3": {
+"s": "ok",
+"n": ""
+},
+"6|T|4": {
+"s": "fix",
+"n": "Splinters too dark"
+},
+"6|T|5": {
+"s": "fix",
+"n": "Rust too faint"
+},
+"6|T|6": {
+"s": "fix",
+"n": "Chips missing"
+},
+"6|T|7": {
+"s": "ok",
+"n": ""
+},
+"6|T|8": {
+"s": "fix",
+"n": "Cracks missing"
+},
+"6|T|9": {
+"s": "fix",
+"n": "Too faint"
+},
+"7|A|1": {
+"s": "ok",
+"n": ""
+},
+"7|A|2": {
+"s": "ok",
+"n": ""
+},
+"7|A|3": {
+"s": "ok",
+"n": ""
+},
+"7|A|4": {
+"s": "fix",
+"n": "Blankets look like flat sheets"
+},
+"7|A|5": {
+"s": "ok",
+"n": ""
+},
+"7|A|6": {
+"s": "fix",
+"n": "Chair turned the wrong way"
+},
+"7|A|7": {
+"s": "ok",
+"n": ""
+},
+"7|A|8": {
+"s": "fix",
+"n": "String not visible"
+},
+"7|A|9": {
+"s": "ok",
+"n": ""
+},
+"7|A|10": {
+"s": "ok",
+"n": ""
+},
+"7|A|11": {
+"s": "fix",
+"n": "Bench too short"
+},
+"7|A|12": {
+"s": "fix",
+"n": "Bucket too small"
+},
+"7|A|13": {
+"s": "fix",
+"n": "Drain not visible"
+},
+"7|A|14": {
+"s": "ok",
+"n": ""
+},
+"7|A|15": {
+"s": "ok",
+"n": ""
+},
+"7|A|16": {
+"s": "ok",
+"n": ""
+},
+"7|A|17": {
+"s": "fix",
+"n": "Sill too low"
+},
+"7|T|1": {
+"s": "ok",
+"n": ""
+},
+"7|T|2": {
+"s": "fix",
+"n": "Torn plaster missing"
+},
+"7|T|3": {
+"s": "fix",
+"n": "Streak missing"
+},
+"7|T|4": {
+"s": "ok",
+"n": ""
+},
+"7|T|5": {
+"s": "ok",
+"n": ""
+},
+"7|T|6": {
+"s": "fix",
+"n": "Boot prints too faint"
+},
+"7|T|7": {
+"s": "fix",
+"n": "Snow line too smooth"
+},
+"7|T|8": {
+"s": "fix",
+"n": "Bar shadows too faint"
+},
+"7|T|9": {
+"s": "fix",
+"n": "Rust patches too large"
+},
+"9|A|1": {
+"s": "ok",
+"n": ""
+},
+"9|A|2": {
+"s": "fix",
+"n": "Rifles now separate, but too dark and small"
+},
+"9|A|3": {
+"s": "ok",
+"n": ""
+},
+"9|A|4": {
+"s": "ok",
+"n": ""
+},
+"9|A|5": {
+"s": "fix",
+"n": "Trunk fittings not visible"
+},
+"9|A|6": {
+"s": "ok",
+"n": ""
+},
+"9|A|7": {
+"s": "fix",
+"n": "Boarded front hidden, desk sits too low"
+},
+"9|A|8": {
+"s": "ok",
+"n": ""
+},
+"9|A|9": {
+"s": "ok",
+"n": ""
+},
+"9|A|10": {
+"s": "ok",
+"n": ""
+},
+"9|A|11": {
+"s": "fix",
+"n": "Cage not visible"
+},
+"9|A|12": {
+"s": "ok",
+"n": ""
+},
+"9|A|13": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"9|T|1": {
+"s": "ok",
+"n": ""
+},
+"9|T|2": {
+"s": "ok",
+"n": ""
+},
+"9|T|3": {
+"s": "fix",
+"n": "Edge wear missing"
+},
+"9|T|4": {
+"s": "ok",
+"n": ""
+},
+"9|T|5": {
+"s": "fix",
+"n": "Too dark"
+},
+"9|T|6": {
+"s": "ok",
+"n": ""
+},
+"9|T|7": {
+"s": "fix",
+"n": "Pale track missing"
+},
+"9|T|8": {
+"s": "fix",
+"n": "Light should be greener"
+},
+"11|A|1": {
+"s": "fix",
+"n": "Handle and lock plate barely show"
+},
+"11|A|2": {
+"s": "ok",
+"n": ""
+},
+"11|A|3": {
+"s": "fix",
+"n": "Bench too low and dark"
+},
+"11|A|4": {
+"s": "ok",
+"n": ""
+},
+"11|A|5": {
+"s": "ok",
+"n": ""
+},
+"11|A|6": {
+"s": "fix",
+"n": "Bucket slightly small"
+},
+"11|A|7": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"11|A|8": {
+"s": "fix",
+"n": "Lamp mount too large"
+},
+"11|T|1": {
+"s": "ok",
+"n": ""
+},
+"11|T|2": {
+"s": "ok",
+"n": ""
+},
+"11|T|3": {
+"s": "fix",
+"n": "Shiny grease band missing"
+},
+"11|T|4": {
+"s": "fix",
+"n": "Moss too solid"
+},
+"11|T|5": {
+"s": "ok",
+"n": ""
+},
+"11|T|6": {
+"s": "fix",
+"n": "Patches should be sharper"
+},
+"11|T|7": {
+"s": "fix",
+"n": "Pale strip missing"
+},
+"11|T|8": {
+"s": "fix",
+"n": "Rust and chips missing"
+},
+"11|T|9": {
+"s": "ok",
+"n": ""
+},
+"12|A|1": {
+"s": "fix",
+"n": "Cabinet too large in view"
+},
+"12|A|2": {
+"s": "fix",
+"n": "Bottles not clearly visible"
+},
+"12|A|3": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"12|A|4": {
+"s": "ok",
+"n": ""
+},
+"12|A|5": {
+"s": "ok",
+"n": ""
+},
+"12|A|6": {
+"s": "ok",
+"n": ""
+},
+"12|A|7": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"12|A|8": {
+"s": "fix",
+"n": "Springs hard to see"
+},
+"12|A|9": {
+"s": "ok",
+"n": ""
+},
+"12|A|10": {
+"s": "ok",
+"n": ""
+},
+"12|A|11": {
+"s": "fix",
+"n": "Sheet too stiff"
+},
+"12|A|12": {
+"s": "ok",
+"n": ""
+},
+"12|A|13": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"12|A|14": {
+"s": "ok",
+"n": ""
+},
+"12|A|15": {
+"s": "fix",
+"n": "Desk too far left"
+},
+"12|A|16": {
+"s": "fix",
+"n": "Chair covers the desk"
+},
+"12|A|17": {
+"s": "ok",
+"n": ""
+},
+"12|A|18": {
+"s": "ok",
+"n": ""
+},
+"12|A|19": {
+"s": "ok",
+"n": ""
+},
+"12|A|20": {
+"s": "ok",
+"n": ""
+},
+"12|T|1": {
+"s": "ok",
+"n": ""
+},
+"12|T|2": {
+"s": "fix",
+"n": "Rust runs too spread out"
+},
+"12|T|3": {
+"s": "fix",
+"n": "Patch shape wrong"
+},
+"12|T|4": {
+"s": "fix",
+"n": "Rust missing on beds and trolley"
+},
+"12|T|5": {
+"s": "fix",
+"n": "Floor joints too faint"
+},
+"12|T|6": {
+"s": "ok",
+"n": ""
+},
+"12|T|7": {
+"s": "ok",
+"n": ""
+},
+"12|T|8": {
+"s": "fix",
+"n": "Creases missing"
+},
+"12|T|9": {
+"s": "ok",
+"n": ""
+},
+"5|A|1": {
+"s": "ok",
+"n": ""
+},
+"5|A|2": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"5|A|3": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"5|A|4": {
+"s": "ok",
+"n": ""
+},
+"5|A|5": {
+"s": "ok",
+"n": ""
+},
+"5|A|6": {
+"s": "fix",
+"n": "Blanket too thin"
+},
+"5|A|7": {
+"s": "ok",
+"n": ""
+},
+"5|A|8": {
+"s": "ok",
+"n": ""
+},
+"5|A|9": {
+"s": "ok",
+"n": ""
+},
+"5|A|10": {
+"s": "ok",
+"n": ""
+},
+"5|A|11": {
+"s": "ok",
+"n": ""
+},
+"5|T|1": {
+"s": "ok",
+"n": ""
+},
+"5|T|2": {
+"s": "ok",
+"n": ""
+},
+"5|T|3": {
+"s": "ok",
+"n": ""
+},
+"5|T|4": {
+"s": "ok",
+"n": ""
+},
+"5|T|5": {
+"s": "ok",
+"n": ""
+},
+"5|T|6": {
+"s": "fix",
+"n": "Green should be more olive"
+},
+"5|T|7": {
+"s": "fix",
+"n": "Too faint"
+},
+"5|T|8": {
+"s": "fix",
+"n": "Patch is smaller than pictured"
+},
+"5|T|9": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"8|A|1": {
+"s": "ok",
+"n": ""
+},
+"8|A|2": {
+"s": "fix",
+"n": "Card faces washed out"
+},
+"8|A|3": {
+"s": "ok",
+"n": ""
+},
+"8|A|4": {
+"s": "ok",
+"n": ""
+},
+"8|A|5": {
+"s": "fix",
+"n": "Coat too grey, buttons not visible"
+},
+"8|A|6": {
+"s": "ok",
+"n": ""
+},
+"8|A|7": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"8|A|8": {
+"s": "ok",
+"n": ""
+},
+"8|A|9": {
+"s": "ok",
+"n": ""
+},
+"8|A|10": {
+"s": "ok",
+"n": ""
+},
+"8|A|11": {
+"s": "fix",
+"n": "Elbow too low"
+},
+"8|A|12": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"8|A|13": {
+"s": "ok",
+"n": ""
+},
+"8|A|14": {
+"s": "fix",
+"n": "Corridor too narrow, only one lamp shows"
+},
+"8|A|15": {
+"s": "ok",
+"n": ""
+},
+"8|T|1": {
+"s": "ok",
+"n": ""
+},
+"8|T|2": {
+"s": "ok",
+"n": ""
+},
+"8|T|3": {
+"s": "fix",
+"n": "Ash too faint"
+},
+"8|T|4": {
+"s": "fix",
+"n": "Boards still too even, cup ring not visible"
+},
+"8|T|5": {
+"s": "ok",
+"n": ""
+},
+"8|T|6": {
+"s": "fix",
+"n": "Should be brown-green wool"
+},
+"8|T|7": {
+"s": "fix",
+"n": "Lockers should be darker"
+},
+"8|T|8": {
+"s": "ok",
+"n": ""
+},
+"8|T|9": {
+"s": "ok",
+"n": ""
+},
+"10|A|1": {
+"s": "ok",
+"n": ""
+},
+"10|A|2": {
+"s": "ok",
+"n": ""
+},
+"10|A|3": {
+"s": "ok",
+"n": ""
+},
+"10|A|4": {
+"s": "ok",
+"n": ""
+},
+"10|A|5": {
+"s": "ok",
+"n": ""
+},
+"10|A|6": {
+"s": "ok",
+"n": ""
+},
+"10|A|7": {
+"s": "ok",
+"n": ""
+},
+"10|A|8": {
+"s": "ok",
+"n": ""
+},
+"10|A|9": {
+"s": "fix",
+"n": "Bucket too small"
+},
+"10|A|10": {
+"s": "ok",
+"n": ""
+},
+"10|A|11": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"10|A|12": {
+"s": "ok",
+"n": ""
+},
+"10|A|13": {
+"s": "fix",
+"n": "Box is square, should be round"
+},
+"10|A|14": {
+"s": "ok",
+"n": ""
+},
+"10|A|15": {
+"s": "ok",
+"n": ""
+},
+"10|T|1": {
+"s": "ok",
+"n": ""
+},
+"10|T|2": {
+"s": "ok",
+"n": ""
+},
+"10|T|3": {
+"s": "fix",
+"n": "Too pale and small"
+},
+"10|T|4": {
+"s": "ok",
+"n": ""
+},
+"10|T|5": {
+"s": "fix",
+"n": "Wet stain too faint"
+},
+"10|T|6": {
+"s": "fix",
+"n": "Light pool too wide"
+},
+"10|T|7": {
+"s": "ok",
+"n": ""
+},
+"10|T|8": {
+"s": "ok",
+"n": ""
+},
+"10|T|9": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"13|A|1": {
+"s": "fix",
+"n": "Folds softer than pictured, patches missing"
+},
+"13|A|2": {
+"s": "ok",
+"n": ""
+},
+"13|A|3": {
+"s": "ok",
+"n": ""
+},
+"13|A|4": {
+"s": "ok",
+"n": ""
+},
+"13|A|5": {
+"s": "ok",
+"n": ""
+},
+"13|A|6": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"13|A|7": {
+"s": "ok",
+"n": ""
+},
+"13|A|8": {
+"s": "fix",
+"n": "Frayed cloth missing"
+},
+"13|A|9": {
+"s": "ok",
+"n": ""
+},
+"13|A|10": {
+"s": "ok",
+"n": ""
+},
+"13|A|11": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"13|T|1": {
+"s": "ok",
+"n": ""
+},
+"13|T|2": {
+"s": "fix",
+"n": "Peeling flakes too large"
+},
+"13|T|3": {
+"s": "fix",
+"n": "Creases too soft"
+},
+"13|T|4": {
+"s": "fix",
+"n": "Too faint"
+},
+"13|T|5": {
+"s": "fix",
+"n": "Cracks too faint"
+},
+"13|T|6": {
+"s": "ok",
+"n": ""
+},
+"13|T|7": {
+"s": "ok",
+"n": ""
+},
+"13|T|8": {
+"s": "fix",
+"n": "Wood too grey"
+},
+"13|T|9": {
+"s": "fix",
+"n": "Should be green with rust"
+},
+"14|A|1": {
+"s": "fix",
+"n": "Range too far back"
+},
+"14|A|2": {
+"s": "fix",
+"n": "Pots too shallow, no steam"
+},
+"14|A|3": {
+"s": "ok",
+"n": ""
+},
+"14|A|4": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"14|A|5": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"14|A|6": {
+"s": "ok",
+"n": ""
+},
+"14|A|7": {
+"s": "ok",
+"n": ""
+},
+"14|A|8": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"14|A|9": {
+"s": "fix",
+"n": "Lid and dents unclear"
+},
+"14|A|10": {
+"s": "fix",
+"n": "Leaves too smooth"
+},
+"14|A|11": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"14|A|12": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"14|A|13": {
+"s": "ok",
+"n": ""
+},
+"14|A|14": {
+"s": "fix",
+"n": "Lamp glow behind the hatch too weak"
+},
+"14|A|15": {
+"s": "ok",
+"n": ""
+},
+"14|A|16": {
+"s": "fix",
+"n": "Tap not visible"
+},
+"14|A|17": {
+"s": "fix",
+"n": "Drain too short"
+},
+"14|A|18": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"14|A|19": {
+"s": "ok",
+"n": ""
+},
+"14|A|20": {
+"s": "fix",
+"n": "Pipes too dark to see"
+},
+"14|T|1": {
+"s": "fix",
+"n": "Too yellow"
+},
+"14|T|2": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"14|T|3": {
+"s": "fix",
+"n": "Burnt streaks too faint"
+},
+"14|T|4": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"14|T|5": {
+"s": "fix",
+"n": "Knife marks too faint"
+},
+"14|T|6": {
+"s": "ok",
+"n": ""
+},
+"14|T|7": {
+"s": "ok",
+"n": ""
+},
+"14|T|8": {
+"s": "fix",
+"n": "Aluminium too dull"
+},
+"14|T|9": {
+"s": "ok",
+"n": ""
+},
+"15|A|1": {
+"s": "ok",
+"n": ""
+},
+"15|A|2": {
+"s": "ok",
+"n": ""
+},
+"15|A|3": {
+"s": "fix",
+"n": "Rag barely shows"
+},
+"15|A|4": {
+"s": "ok",
+"n": ""
+},
+"15|A|5": {
+"s": "ok",
+"n": ""
+},
+"15|A|6": {
+"s": "ok",
+"n": ""
+},
+"15|A|7": {
+"s": "ok",
+"n": ""
+},
+"15|A|8": {
+"s": "ok",
+"n": ""
+},
+"15|A|9": {
+"s": "fix",
+"n": "Cloth too flat"
+},
+"15|A|10": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"15|A|11": {
+"s": "fix",
+"n": "Only one pot visible"
+},
+"15|A|12": {
+"s": "fix",
+"n": "Tube cover too bright"
+},
+"15|A|13": {
+"s": "ok",
+"n": ""
+},
+"15|A|14": {
+"s": "ok",
+"n": ""
+},
+"15|A|15": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"15|T|1": {
+"s": "ok",
+"n": ""
+},
+"15|T|2": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"15|T|3": {
+"s": "fix",
+"n": "Flaking too faint"
+},
+"15|T|4": {
+"s": "fix",
+"n": "Not wet"
+},
+"15|T|5": {
+"s": "ok",
+"n": ""
+},
+"15|T|6": {
+"s": "fix",
+"n": "Too pale, joints dry"
+},
+"15|T|7": {
+"s": "fix",
+"n": "Should be paler"
+},
+"15|T|8": {
+"s": "fix",
+"n": "Metal too dull"
+},
+"15|T|9": {
+"s": "ok",
+"n": ""
+},
+"16|A|1": {
+"s": "fix",
+"n": "Heads too small"
+},
+"16|A|2": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"16|A|3": {
+"s": "ok",
+"n": ""
+},
+"16|A|4": {
+"s": "fix",
+"n": "Hose coil too narrow, seen edge-on"
+},
+"16|A|5": {
+"s": "ok",
+"n": ""
+},
+"16|A|6": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"16|A|7": {
+"s": "ok",
+"n": ""
+},
+"16|A|8": {
+"s": "ok",
+"n": ""
+},
+"16|A|9": {
+"s": "fix",
+"n": "Handle and hinges not visible"
+},
+"16|A|10": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"16|A|11": {
+"s": "ok",
+"n": ""
+},
+"16|A|12": {
+"s": "ok",
+"n": ""
+},
+"16|T|1": {
+"s": "ok",
+"n": ""
+},
+"16|T|2": {
+"s": "fix",
+"n": "Ochre streaks too faint"
+},
+"16|T|3": {
+"s": "fix",
+"n": "Rust missing"
+},
+"16|T|4": {
+"s": "ok",
+"n": ""
+},
+"16|T|5": {
+"s": "ok",
+"n": ""
+},
+"16|T|6": {
+"s": "fix",
+"n": "Too even"
+},
+"16|T|7": {
+"s": "fix",
+"n": "Sheen too weak"
+},
+"16|T|8": {
+"s": "fix",
+"n": "Salt barely shows"
+},
+"16|T|9": {
+"s": "fix",
+"n": "Chips missing"
+},
+"17|A|1": {
+"s": "ok",
+"n": ""
+},
+"17|A|2": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"17|A|3": {
+"s": "ok",
+"n": ""
+},
+"17|A|4": {
+"s": "ok",
+"n": ""
+},
+"17|A|5": {
+"s": "ok",
+"n": ""
+},
+"17|A|6": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"17|A|7": {
+"s": "ok",
+"n": ""
+},
+"17|A|8": {
+"s": "ok",
+"n": ""
+},
+"17|A|9": {
+"s": "fix",
+"n": "Trough and shower not visible"
+},
+"17|A|10": {
+"s": "ok",
+"n": ""
+},
+"17|A|11": {
+"s": "ok",
+"n": ""
+},
+"17|A|12": {
+"s": "fix",
+"n": "One pipe, should be a pair"
+},
+"17|T|1": {
+"s": "ok",
+"n": ""
+},
+"17|T|2": {
+"s": "fix",
+"n": "Joints not visible"
+},
+"17|T|3": {
+"s": "ok",
+"n": ""
+},
+"17|T|4": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"17|T|5": {
+"s": "ok",
+"n": ""
+},
+"17|T|6": {
+"s": "fix",
+"n": "Rust missing on doors"
+},
+"17|T|7": {
+"s": "ok",
+"n": ""
+},
+"17|T|8": {
+"s": "fix",
+"n": "Too even"
+},
+"18|A|1": {
+"s": "ok",
+"n": ""
+},
+"18|A|2": {
+"s": "fix",
+"n": "Knot looks like handles"
+},
+"18|A|3": {
+"s": "ok",
+"n": ""
+},
+"18|A|4": {
+"s": "ok",
+"n": ""
+},
+"18|A|5": {
+"s": "ok",
+"n": ""
+},
+"18|A|6": {
+"s": "ok",
+"n": ""
+},
+"18|A|7": {
+"s": "fix",
+"n": "Ink set and ledger not visible"
+},
+"18|A|8": {
+"s": "ok",
+"n": ""
+},
+"18|A|9": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"18|A|10": {
+"s": "fix",
+"n": "Clock hands hard to see"
+},
+"18|A|11": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"18|A|12": {
+"s": "fix",
+"n": "Should be longer and closer"
+},
+"18|A|13": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"18|T|1": {
+"s": "ok",
+"n": ""
+},
+"18|T|2": {
+"s": "ok",
+"n": ""
+},
+"18|T|3": {
+"s": "fix",
+"n": "Patches too large"
+},
+"18|T|4": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"18|T|5": {
+"s": "ok",
+"n": ""
+},
+"18|T|6": {
+"s": "fix",
+"n": "Glare patch at right"
+},
+"18|T|7": {
+"s": "fix",
+"n": "Too clean"
+},
+"18|T|8": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"19|A|1": {
+"s": "ok",
+"n": ""
+},
+"19|A|2": {
+"s": "fix",
+"n": "Paper too flat"
+},
+"19|A|3": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"19|A|4": {
+"s": "ok",
+"n": ""
+},
+"19|A|5": {
+"s": "fix",
+"n": "Splintered corner missing"
+},
+"19|A|6": {
+"s": "fix",
+"n": "Leaf hidden behind the frame"
+},
+"19|A|7": {
+"s": "fix",
+"n": "Lamp not visible"
+},
+"19|A|8": {
+"s": "ok",
+"n": ""
+},
+"19|A|9": {
+"s": "fix",
+"n": "One check bundle missing"
+},
+"19|A|10": {
+"s": "ok",
+"n": ""
+},
+"19|A|11": {
+"s": "ok",
+"n": ""
+},
+"19|A|12": {
+"s": "ok",
+"n": ""
+},
+"19|A|13": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"19|T|1": {
+"s": "fix",
+"n": "Yellow stain too faint"
+},
+"19|T|2": {
+"s": "ok",
+"n": ""
+},
+"19|T|3": {
+"s": "fix",
+"n": "Too few"
+},
+"19|T|4": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"19|T|5": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"19|T|6": {
+"s": "fix",
+"n": "Missing"
+},
+"19|T|7": {
+"s": "fix",
+"n": "Too shiny"
+},
+"19|T|8": {
+"s": "ok",
+"n": ""
+},
+"19|T|9": {
+"s": "fix",
+"n": "Not visible"
+},
+"20|A|1": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"20|A|2": {
+"s": "fix",
+"n": "Handle type differs"
+},
+"20|A|3": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"20|A|4": {
+"s": "fix",
+"n": "Dents and rust weak"
+},
+"20|A|5": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"20|A|6": {
+"s": "fix",
+"n": "Barely visible"
+},
+"20|A|7": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"20|A|8": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"20|A|9": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"20|A|10": {
+"s": "ok",
+"n": ""
+},
+"20|A|11": {
+"s": "ok",
+"n": ""
+},
+"20|T|1": {
+"s": "fix",
+"n": "Patches too few"
+},
+"20|T|2": {
+"s": "ok",
+"n": ""
+},
+"20|T|3": {
+"s": "fix",
+"n": "Missing"
+},
+"20|T|4": {
+"s": "fix",
+"n": "Stitching missing"
+},
+"20|T|5": {
+"s": "fix",
+"n": "Too faint"
+},
+"20|T|6": {
+"s": "fix",
+"n": "Too faint"
+},
+"20|T|7": {
+"s": "fix",
+"n": "Too smooth"
+},
+"20|T|8": {
+"s": "fix",
+"n": "Too smooth"
+},
+"21|A|1": {
+"s": "ok",
+"n": ""
+},
+"21|A|2": {
+"s": "fix",
+"n": "Partly hidden by the shelf"
+},
+"21|A|3": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"21|A|4": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"21|A|5": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"21|A|6": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"21|A|7": {
+"s": "fix",
+"n": "Rope runs down one side only"
+},
+"21|A|8": {
+"s": "ok",
+"n": ""
+},
+"21|A|9": {
+"s": "fix",
+"n": "Ice missing"
+},
+"21|A|10": {
+"s": "ok",
+"n": ""
+},
+"21|A|11": {
+"s": "fix",
+"n": "Channel too faint"
+},
+"21|A|12": {
+"s": "fix",
+"n": "Not visible"
+},
+"21|T|1": {
+"s": "ok",
+"n": ""
+},
+"21|T|2": {
+"s": "fix",
+"n": "Slightly too hard-edged"
+},
+"21|T|3": {
+"s": "ok",
+"n": ""
+},
+"21|T|4": {
+"s": "fix",
+"n": "Frost runs missing"
+},
+"21|T|5": {
+"s": "fix",
+"n": "Ice patches look like light spots"
+},
+"21|T|6": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"21|T|7": {
+"s": "fix",
+"n": "Too clean"
+},
+"21|T|8": {
+"s": "fix",
+"n": "Missing"
+},
+"22|A|1": {
+"s": "ok",
+"n": ""
+},
+"22|A|2": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"22|A|3": {
+"s": "ok",
+"n": ""
+},
+"22|A|4": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"22|A|5": {
+"s": "ok",
+"n": ""
+},
+"22|A|6": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"22|A|7": {
+"s": "fix",
+"n": "Wire binding not visible"
+},
+"22|A|8": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"22|A|9": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"22|A|10": {
+"s": "ok",
+"n": ""
+},
+"22|A|11": {
+"s": "ok",
+"n": ""
+},
+"22|A|12": {
+"s": "ok",
+"n": ""
+},
+"22|A|13": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"22|A|14": {
+"s": "ok",
+"n": ""
+},
+"22|T|1": {
+"s": "fix",
+"n": "Brown damp too faint"
+},
+"22|T|2": {
+"s": "fix",
+"n": "Too clean"
+},
+"22|T|3": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"22|T|4": {
+"s": "fix",
+"n": "Puddle missing"
+},
+"22|T|5": {
+"s": "fix",
+"n": "Missing"
+},
+"22|T|6": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"22|T|7": {
+"s": "ok",
+"n": ""
+},
+"22|T|8": {
+"s": "ok",
+"n": ""
+},
+"23|A|1": {
+"s": "ok",
+"n": ""
+},
+"23|A|2": {
+"s": "fix",
+"n": "Taps partly hidden"
+},
+"23|A|3": {
+"s": "ok",
+"n": ""
+},
+"23|A|4": {
+"s": "fix",
+"n": "Missing"
+},
+"23|A|5": {
+"s": "fix",
+"n": "Water not visible"
+},
+"23|A|6": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"23|A|7": {
+"s": "ok",
+"n": ""
+},
+"23|A|8": {
+"s": "fix",
+"n": "Too flat"
+},
+"23|A|9": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"23|A|10": {
+"s": "fix",
+"n": "Too small"
+},
+"23|A|11": {
+"s": "ok",
+"n": ""
+},
+"23|A|12": {
+"s": "ok",
+"n": ""
+},
+"23|A|13": {
+"s": "ok",
+"n": ""
+},
+"23|A|14": {
+"s": "fix",
+"n": "Not visible"
+},
+"23|T|1": {
+"s": "ok",
+"n": ""
+},
+"23|T|2": {
+"s": "fix",
+"n": "Missing"
+},
+"23|T|3": {
+"s": "fix",
+"n": "Flakes too large"
+},
+"23|T|4": {
+"s": "fix",
+"n": "Missing"
+},
+"23|T|5": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"23|T|6": {
+"s": "fix",
+"n": "Missing"
+},
+"23|T|7": {
+"s": "fix",
+"n": "Loose threads missing"
+},
+"23|T|8": {
+"s": "ok",
+"n": ""
+},
+"23|T|9": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"24|A|1": {
+"s": "fix",
+"n": "Edges less broken"
+},
+"24|A|2": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"24|A|3": {
+"s": "ok",
+"n": ""
+},
+"24|A|4": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"24|A|5": {
+"s": "ok",
+"n": ""
+},
+"24|A|6": {
+"s": "fix",
+"n": "Not visible"
+},
+"24|A|7": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"24|A|8": {
+"s": "ok",
+"n": ""
+},
+"24|A|9": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"24|A|10": {
+"s": "ok",
+"n": ""
+},
+"24|A|11": {
+"s": "ok",
+"n": ""
+},
+"24|T|1": {
+"s": "ok",
+"n": ""
+},
+"24|T|2": {
+"s": "ok",
+"n": ""
+},
+"24|T|3": {
+"s": "fix",
+"n": "Missing"
+},
+"24|T|4": {
+"s": "ok",
+"n": ""
+},
+"24|T|5": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"24|T|6": {
+"s": "fix",
+"n": "Not wet enough"
+},
+"24|T|7": {
+"s": "fix",
+"n": "Too clear"
+},
+"24|T|8": {
+"s": "ok",
+"n": ""
+},
+"25|A|1": {
+"s": "fix",
+"n": "Should be pale"
+},
+"25|A|2": {
+"s": "ok",
+"n": ""
+},
+"25|A|3": {
+"s": "ok",
+"n": ""
+},
+"25|A|4": {
+"s": "fix",
+"n": "Stove too small"
+},
+"25|A|5": {
+"s": "ok",
+"n": ""
+},
+"25|A|6": {
+"s": "fix",
+"n": "Hidden behind the desk"
+},
+"25|A|7": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"25|A|8": {
+"s": "ok",
+"n": ""
+},
+"25|A|9": {
+"s": "fix",
+"n": "Reveals too shallow"
+},
+"25|A|10": {
+"s": "ok",
+"n": ""
+},
+"25|A|11": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"25|T|1": {
+"s": "ok",
+"n": ""
+},
+"25|T|2": {
+"s": "fix",
+"n": "Ghost too small"
+},
+"25|T|3": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"25|T|4": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"25|T|5": {
+"s": "fix",
+"n": "Missing"
+},
+"25|T|6": {
+"s": "fix",
+"n": "All three look alike"
+},
+"25|T|7": {
+"s": "fix",
+"n": "Frost missing"
+},
+"25|T|8": {
+"s": "fix",
+"n": "Not visible"
+},
+"26|A|1": {
+"s": "ok",
+"n": ""
+},
+"26|A|2": {
+"s": "fix",
+"n": "Too far left"
+},
+"26|A|3": {
+"s": "ok",
+"n": ""
+},
+"26|A|4": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"26|A|5": {
+"s": "ok",
+"n": ""
+},
+"26|A|6": {
+"s": "ok",
+"n": ""
+},
+"26|A|7": {
+"s": "ok",
+"n": ""
+},
+"26|A|8": {
+"s": "fix",
+"n": "Out of the picture"
+},
+"26|A|9": {
+"s": "fix",
+"n": "New spindle not visible"
+},
+"26|A|10": {
+"s": "fix",
+"n": "Two show, third hidden"
+},
+"26|A|11": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"26|A|12": {
+"s": "fix",
+"n": "Latch not visible"
+},
+"26|A|13": {
+"s": "fix",
+"n": "Tree not visible"
+},
+"26|A|14": {
+"s": "fix",
+"n": "Missing in view"
+},
+"26|A|15": {
+"s": "ok",
+"n": ""
+},
+"26|A|16": {
+"s": "ok",
+"n": ""
+},
+"26|A|17": {
+"s": "ok",
+"n": ""
+},
+"26|A|18": {
+"s": "fix",
+"n": "Corner lies flat"
+},
+"26|A|19": {
+"s": "ok",
+"n": ""
+},
+"26|T|1": {
+"s": "ok",
+"n": ""
+},
+"26|T|2": {
+"s": "fix",
+"n": "Too clean"
+},
+"26|T|3": {
+"s": "fix",
+"n": "One large flake instead of many"
+},
+"26|T|4": {
+"s": "fix",
+"n": "Missing"
+},
+"26|T|5": {
+"s": "fix",
+"n": "Too clean"
+},
+"26|T|6": {
+"s": "fix",
+"n": "Not visible"
+},
+"26|T|7": {
+"s": "fix",
+"n": "Ribs too faint"
+},
+"26|T|8": {
+"s": "fix",
+"n": "Not visible"
+},
+"26|T|9": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"27|A|1": {
+"s": "ok",
+"n": ""
+},
+"27|A|2": {
+"s": "ok",
+"n": ""
+},
+"27|A|3": {
+"s": "fix",
+"n": "Unlit fitting not visible"
+},
+"27|A|4": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"27|A|5": {
+"s": "ok",
+"n": ""
+},
+"27|A|6": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"27|A|7": {
+"s": "ok",
+"n": ""
+},
+"27|T|1": {
+"s": "fix",
+"n": "Peeling lighter at the bases"
+},
+"27|T|2": {
+"s": "fix",
+"n": "Star smaller and pinker"
+},
+"27|T|3": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"27|T|4": {
+"s": "ok",
+"n": ""
+},
+"27|T|5": {
+"s": "ok",
+"n": ""
+},
+"28|A|1": {
+"s": "fix",
+"n": "Fire door glows, picture shows it cold"
+},
+"28|A|2": {
+"s": "ok",
+"n": ""
+},
+"28|A|3": {
+"s": "ok",
+"n": ""
+},
+"28|A|4": {
+"s": "fix",
+"n": "Desk is two parts with a gap"
+},
+"28|A|5": {
+"s": "ok",
+"n": ""
+},
+"28|A|6": {
+"s": "ok",
+"n": ""
+},
+"28|A|7": {
+"s": "fix",
+"n": "Too dark"
+},
+"28|A|8": {
+"s": "ok",
+"n": ""
+},
+"28|A|9": {
+"s": "fix",
+"n": "Partly hidden"
+},
+"28|A|10": {
+"s": "ok",
+"n": ""
+},
+"28|A|11": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"28|A|12": {
+"s": "ok",
+"n": ""
+},
+"28|A|13": {
+"s": "ok",
+"n": ""
+},
+"28|A|14": {
+"s": "ok",
+"n": ""
+},
+"28|A|15": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"28|A|16": {
+"s": "ok",
+"n": ""
+},
+"28|A|17": {
+"s": "ok",
+"n": ""
+},
+"28|T|1": {
+"s": "ok",
+"n": ""
+},
+"28|T|2": {
+"s": "ok",
+"n": ""
+},
+"28|T|3": {
+"s": "fix",
+"n": "Should be golden oak"
+},
+"28|T|4": {
+"s": "fix",
+"n": "Rust missing"
+},
+"28|T|5": {
+"s": "ok",
+"n": ""
+},
+"28|T|6": {
+"s": "fix",
+"n": "Stains too faint"
+},
+"28|T|7": {
+"s": "fix",
+"n": "Reflections missing"
+},
+"29|A|1": {
+"s": "ok",
+"n": ""
+},
+"29|A|2": {
+"s": "ok",
+"n": ""
+},
+"29|A|3": {
+"s": "ok",
+"n": ""
+},
+"29|A|4": {
+"s": "fix",
+"n": "Not clearly visible"
+},
+"29|A|5": {
+"s": "fix",
+"n": "Hard to see"
+},
+"29|A|6": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"29|A|7": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"29|A|8": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"29|A|9": {
+"s": "fix",
+"n": "Hidden"
+},
+"29|A|10": {
+"s": "fix",
+"n": "Hidden"
+},
+"29|A|11": {
+"s": "fix",
+"n": "Looks like folded cloth"
+},
+"29|A|12": {
+"s": "ok",
+"n": ""
+},
+"29|A|13": {
+"s": "ok",
+"n": ""
+},
+"29|A|14": {
+"s": "ok",
+"n": ""
+},
+"29|A|15": {
+"s": "fix",
+"n": "Should be black and dented"
+},
+"29|A|16": {
+"s": "fix",
+"n": "Not visible"
+},
+"29|A|17": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"29|A|18": {
+"s": "fix",
+"n": "Not visible"
+},
+"29|A|19": {
+"s": "ok",
+"n": ""
+},
+"29|A|20": {
+"s": "ok",
+"n": ""
+},
+"29|T|1": {
+"s": "ok",
+"n": ""
+},
+"29|T|2": {
+"s": "fix",
+"n": "Patches missing"
+},
+"29|T|3": {
+"s": "fix",
+"n": "Too solid"
+},
+"29|T|4": {
+"s": "fix",
+"n": "Rust missing"
+},
+"29|T|5": {
+"s": "fix",
+"n": "Too clean"
+},
+"29|T|6": {
+"s": "fix",
+"n": "Too clean"
+},
+"29|T|7": {
+"s": "ok",
+"n": ""
+},
+"29|T|8": {
+"s": "ok",
+"n": ""
+},
+"30|A|1": {
+"s": "ok",
+"n": ""
+},
+"30|A|2": {
+"s": "fix",
+"n": "Only one window in view"
+},
+"30|A|3": {
+"s": "ok",
+"n": ""
+},
+"30|A|4": {
+"s": "ok",
+"n": ""
+},
+"30|A|5": {
+"s": "fix",
+"n": "Beams too dark"
+},
+"30|A|6": {
+"s": "fix",
+"n": "Smaller than pictured"
+},
+"30|A|7": {
+"s": "ok",
+"n": ""
+},
+"30|A|8": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"30|A|9": {
+"s": "fix",
+"n": "Too small"
+},
+"30|A|10": {
+"s": "fix",
+"n": "Too small"
+},
+"30|A|11": {
+"s": "ok",
+"n": ""
+},
+"30|A|12": {
+"s": "ok",
+"n": ""
+},
+"30|T|1": {
+"s": "fix",
+"n": "Olive too green"
+},
+"30|T|2": {
+"s": "fix",
+"n": "Too faint"
+},
+"30|T|3": {
+"s": "fix",
+"n": "Missing"
+},
+"30|T|4": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"30|T|5": {
+"s": "ok",
+"n": ""
+},
+"30|T|6": {
+"s": "fix",
+"n": "Not visible"
+},
+"31|A|1": {
+"s": "ok",
+"n": ""
+},
+"31|A|2": {
+"s": "fix",
+"n": "Rivets too faint"
+},
+"31|A|3": {
+"s": "fix",
+"n": "Too dark"
+},
+"31|A|4": {
+"s": "fix",
+"n": "Openings too faint"
+},
+"31|A|5": {
+"s": "fix",
+"n": "Too thin"
+},
+"31|A|6": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"31|A|7": {
+"s": "ok",
+"n": ""
+},
+"31|A|8": {
+"s": "ok",
+"n": ""
+},
+"31|A|9": {
+"s": "ok",
+"n": ""
+},
+"31|A|10": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"31|T|1": {
+"s": "fix",
+"n": "Should be greyer with rust"
+},
+"31|T|2": {
+"s": "fix",
+"n": "Too faint"
+},
+"31|T|3": {
+"s": "ok",
+"n": ""
+},
+"31|T|4": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"31|T|5": {
+"s": "fix",
+"n": "Snow missing"
+},
+"31|T|6": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"32|A|1": {
+"s": "ok",
+"n": ""
+},
+"32|A|2": {
+"s": "fix",
+"n": "Balusters hidden by the angle"
+},
+"32|A|3": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"32|A|4": {
+"s": "ok",
+"n": ""
+},
+"32|A|5": {
+"s": "fix",
+"n": "Pull switch not visible"
+},
+"32|A|6": {
+"s": "ok",
+"n": ""
+},
+"32|T|1": {
+"s": "fix",
+"n": "Block joints not visible"
+},
+"32|T|2": {
+"s": "ok",
+"n": ""
+},
+"32|T|3": {
+"s": "fix",
+"n": "Cracked rather than worn"
+},
+"32|T|4": {
+"s": "fix",
+"n": "Missing"
+},
+"32|T|5": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"32|T|6": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"48|A|1": {
+"s": "ok",
+"n": ""
+},
+"48|A|2": {
+"s": "ok",
+"n": ""
+},
+"48|A|3": {
+"s": "fix",
+"n": "Break looks like loose stones"
+},
+"48|A|4": {
+"s": "fix",
+"n": "Missing"
+},
+"48|A|5": {
+"s": "ok",
+"n": ""
+},
+"48|A|6": {
+"s": "ok",
+"n": ""
+},
+"48|A|7": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"48|A|8": {
+"s": "fix",
+"n": "Desk and bench not visible"
+},
+"48|T|1": {
+"s": "ok",
+"n": ""
+},
+"48|T|2": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"48|T|3": {
+"s": "fix",
+"n": "Rusty, should be polished"
+},
+"48|T|4": {
+"s": "fix",
+"n": "Cracks instead of stains"
+},
+"48|T|5": {
+"s": "fix",
+"n": "Too weak"
+},
+"48|T|6": {
+"s": "fix",
+"n": "Missing"
+},
+"49|A|1": {
+"s": "ok",
+"n": ""
+},
+"49|A|2": {
+"s": "ok",
+"n": ""
+},
+"49|A|3": {
+"s": "ok",
+"n": ""
+},
+"49|A|4": {
+"s": "fix",
+"n": "Too dark"
+},
+"49|A|5": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"49|A|6": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"49|A|7": {
+"s": "ok",
+"n": ""
+},
+"49|A|8": {
+"s": "fix",
+"n": "Frame of the trolley hidden"
+},
+"49|A|9": {
+"s": "fix",
+"n": "Out of view"
+},
+"49|A|10": {
+"s": "ok",
+"n": ""
+},
+"49|A|11": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"49|T|1": {
+"s": "ok",
+"n": ""
+},
+"49|T|2": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"49|T|3": {
+"s": "fix",
+"n": "Too faint"
+},
+"49|T|4": {
+"s": "fix",
+"n": "Moss missing"
+},
+"49|T|5": {
+"s": "ok",
+"n": ""
+},
+"49|T|6": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"50|A|1": {
+"s": "fix",
+"n": "Handle side hard to read"
+},
+"50|A|2": {
+"s": "ok",
+"n": ""
+},
+"50|A|3": {
+"s": "fix",
+"n": "Cage not visible"
+},
+"50|A|4": {
+"s": "fix",
+"n": "Leaf wider than pictured"
+},
+"50|A|5": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"50|A|6": {
+"s": "fix",
+"n": "Flap differs"
+},
+"50|A|7": {
+"s": "ok",
+"n": ""
+},
+"50|A|8": {
+"s": "ok",
+"n": ""
+},
+"50|A|9": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"50|A|10": {
+"s": "fix",
+"n": "Hidden by the gate"
+},
+"50|T|1": {
+"s": "ok",
+"n": ""
+},
+"50|T|2": {
+"s": "fix",
+"n": "Too weak"
+},
+"50|T|3": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"50|T|4": {
+"s": "ok",
+"n": ""
+},
+"50|T|5": {
+"s": "fix",
+"n": "Chips missing"
+},
+"50|T|6": {
+"s": "fix",
+"n": "Not visible"
+},
+"51|A|1": {
+"s": "fix",
+"n": "Frame too heavy"
+},
+"51|A|2": {
+"s": "fix",
+"n": "Office contents not visible"
+},
+"51|A|3": {
+"s": "ok",
+"n": ""
+},
+"51|A|4": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"51|A|5": {
+"s": "ok",
+"n": ""
+},
+"51|A|6": {
+"s": "ok",
+"n": ""
+},
+"51|A|7": {
+"s": "ok",
+"n": ""
+},
+"51|A|8": {
+"s": "ok",
+"n": ""
+},
+"51|A|9": {
+"s": "fix",
+"n": "Snow too small"
+},
+"51|A|10": {
+"s": "ok",
+"n": ""
+},
+"51|A|11": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"51|A|12": {
+"s": "ok",
+"n": ""
+},
+"51|T|1": {
+"s": "ok",
+"n": ""
+},
+"51|T|2": {
+"s": "fix",
+"n": "Position differs"
+},
+"51|T|3": {
+"s": "fix",
+"n": "Too square"
+},
+"51|T|4": {
+"s": "fix",
+"n": "Reflection too weak"
+},
+"51|T|5": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"51|T|6": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"52|A|1": {
+"s": "ok",
+"n": ""
+},
+"52|A|2": {
+"s": "ok",
+"n": ""
+},
+"52|A|3": {
+"s": "fix",
+"n": "Not visible"
+},
+"52|A|4": {
+"s": "ok",
+"n": ""
+},
+"52|A|5": {
+"s": "ok",
+"n": ""
+},
+"52|A|6": {
+"s": "fix",
+"n": "Bowls too few"
+},
+"52|A|7": {
+"s": "ok",
+"n": ""
+},
+"52|A|8": {
+"s": "ok",
+"n": ""
+},
+"52|A|9": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"52|A|10": {
+"s": "ok",
+"n": ""
+},
+"52|T|1": {
+"s": "ok",
+"n": ""
+},
+"52|T|2": {
+"s": "fix",
+"n": "Not wet enough"
+},
+"52|T|3": {
+"s": "fix",
+"n": "Chips missing"
+},
+"52|T|4": {
+"s": "ok",
+"n": ""
+},
+"52|T|5": {
+"s": "fix",
+"n": "Too faint"
+},
+"52|T|6": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"53|A|1": {
+"s": "ok",
+"n": ""
+},
+"53|A|2": {
+"s": "fix",
+"n": "Not visible"
+},
+"53|A|3": {
+"s": "fix",
+"n": "Bundles and trunk not visible"
+},
+"53|A|4": {
+"s": "ok",
+"n": ""
+},
+"53|A|5": {
+"s": "ok",
+"n": ""
+},
+"53|A|6": {
+"s": "ok",
+"n": ""
+},
+"53|A|7": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"53|A|8": {
+"s": "ok",
+"n": ""
+},
+"53|A|9": {
+"s": "ok",
+"n": ""
+},
+"53|T|1": {
+"s": "ok",
+"n": ""
+},
+"53|T|2": {
+"s": "fix",
+"n": "White losses missing"
+},
+"53|T|3": {
+"s": "fix",
+"n": "Missing"
+},
+"53|T|4": {
+"s": "fix",
+"n": "Too faint"
+},
+"53|T|5": {
+"s": "fix",
+"n": "Missing"
+},
+"53|T|6": {
+"s": "fix",
+"n": "Not visible"
+},
+"54|A|1": {
+"s": "ok",
+"n": ""
+},
+"54|A|2": {
+"s": "fix",
+"n": "Cones point down as pictured but are too smooth"
+},
+"54|A|3": {
+"s": "ok",
+"n": ""
+},
+"54|A|4": {
+"s": "ok",
+"n": ""
+},
+"54|A|5": {
+"s": "ok",
+"n": ""
+},
+"54|A|6": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"54|A|7": {
+"s": "ok",
+"n": ""
+},
+"54|A|8": {
+"s": "ok",
+"n": ""
+},
+"54|A|9": {
+"s": "ok",
+"n": ""
+},
+"54|T|1": {
+"s": "ok",
+"n": ""
+},
+"54|T|2": {
+"s": "fix",
+"n": "Missing"
+},
+"54|T|3": {
+"s": "fix",
+"n": "Missing"
+},
+"54|T|4": {
+"s": "fix",
+"n": "Shadow edge too soft"
+},
+"54|T|5": {
+"s": "ok",
+"n": ""
+},
+"54|T|6": {
+"s": "fix",
+"n": "Too faint"
+},
+"55|A|1": {
+"s": "ok",
+"n": ""
+},
+"55|A|2": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"55|A|3": {
+"s": "ok",
+"n": ""
+},
+"55|A|4": {
+"s": "fix",
+"n": "Crate too narrow"
+},
+"55|A|5": {
+"s": "ok",
+"n": ""
+},
+"55|A|6": {
+"s": "fix",
+"n": "Taps and trough not visible"
+},
+"55|A|7": {
+"s": "fix",
+"n": "Hood and pots too small"
+},
+"55|A|8": {
+"s": "ok",
+"n": ""
+},
+"55|A|9": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"55|T|1": {
+"s": "ok",
+"n": ""
+},
+"55|T|2": {
+"s": "fix",
+"n": "Missing"
+},
+"55|T|3": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"55|T|4": {
+"s": "ok",
+"n": ""
+},
+"55|T|5": {
+"s": "fix",
+"n": "Not tiled"
+},
+"55|T|6": {
+"s": "fix",
+"n": "Missing"
+},
+"56|A|1": {
+"s": "ok",
+"n": ""
+},
+"56|A|2": {
+"s": "ok",
+"n": ""
+},
+"56|A|3": {
+"s": "fix",
+"n": "Hidden behind the door"
+},
+"56|A|4": {
+"s": "ok",
+"n": ""
+},
+"56|A|5": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"56|A|6": {
+"s": "ok",
+"n": ""
+},
+"56|A|7": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"56|A|8": {
+"s": "ok",
+"n": ""
+},
+"56|A|9": {
+"s": "fix",
+"n": "Not visible"
+},
+"56|A|10": {
+"s": "fix",
+"n": "Shed missing, trees too stark"
+},
+"56|T|1": {
+"s": "fix",
+"n": "Peeling too light"
+},
+"56|T|2": {
+"s": "ok",
+"n": ""
+},
+"56|T|3": {
+"s": "fix",
+"n": "Ruts too soft"
+},
+"56|T|4": {
+"s": "ok",
+"n": ""
+},
+"56|T|5": {
+"s": "fix",
+"n": "Weave too faint"
+},
+"56|T|6": {
+"s": "fix",
+"n": "Too dark"
+},
+"57|A|1": {
+"s": "ok",
+"n": ""
+},
+"57|A|2": {
+"s": "ok",
+"n": ""
+},
+"57|A|3": {
+"s": "ok",
+"n": ""
+},
+"57|A|4": {
+"s": "fix",
+"n": "Sack looks like folded cloth"
+},
+"57|A|5": {
+"s": "ok",
+"n": ""
+},
+"57|A|6": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"57|A|7": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"57|A|8": {
+"s": "fix",
+"n": "Mast hidden, lit buildings missing"
+},
+"57|A|9": {
+"s": "ok",
+"n": ""
+},
+"57|T|1": {
+"s": "ok",
+"n": ""
+},
+"57|T|2": {
+"s": "fix",
+"n": "Missing"
+},
+"57|T|3": {
+"s": "fix",
+"n": "Too faint"
+},
+"57|T|4": {
+"s": "fix",
+"n": "Boot prints missing"
+},
+"57|T|5": {
+"s": "fix",
+"n": "Too plain"
+},
+"57|T|6": {
+"s": "ok",
+"n": ""
+},
+"57|T|7": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"58|A|1": {
+"s": "ok",
+"n": ""
+},
+"58|A|2": {
+"s": "ok",
+"n": ""
+},
+"58|A|3": {
+"s": "ok",
+"n": ""
+},
+"58|A|4": {
+"s": "fix",
+"n": "Hidden behind the bench"
+},
+"58|A|5": {
+"s": "fix",
+"n": "Bends hidden"
+},
+"58|A|6": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"58|A|7": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"58|A|8": {
+"s": "ok",
+"n": ""
+},
+"58|A|9": {
+"s": "fix",
+"n": "Opening not deep enough"
+},
+"58|T|1": {
+"s": "ok",
+"n": ""
+},
+"58|T|2": {
+"s": "fix",
+"n": "Panels too faint"
+},
+"58|T|3": {
+"s": "ok",
+"n": ""
+},
+"58|T|4": {
+"s": "fix",
+"n": "Too many small flakes"
+},
+"58|T|5": {
+"s": "ok",
+"n": ""
+},
+"58|T|6": {
+"s": "ok",
+"n": ""
+},
+"58|T|7": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"59|A|1": {
+"s": "fix",
+"n": "Upper turn differs and its underside is open"
+},
+"59|A|2": {
+"s": "ok",
+"n": ""
+},
+"59|A|3": {
+"s": "fix",
+"n": "Shade missing"
+},
+"59|A|4": {
+"s": "ok",
+"n": ""
+},
+"59|A|5": {
+"s": "fix",
+"n": "Beam replaced by the stair curve"
+},
+"59|A|6": {
+"s": "ok",
+"n": ""
+},
+"59|A|7": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"59|T|1": {
+"s": "ok",
+"n": ""
+},
+"59|T|2": {
+"s": "fix",
+"n": "Not visible enough"
+},
+"59|T|3": {
+"s": "fix",
+"n": "Too faint"
+},
+"59|T|4": {
+"s": "fix",
+"n": "Too even"
+},
+"59|T|5": {
+"s": "fix",
+"n": "Too clean"
+},
+"59|T|6": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"60|A|1": {
+"s": "fix",
+"n": "Redder than pictured"
+},
+"60|A|2": {
+"s": "ok",
+"n": ""
+},
+"60|A|3": {
+"s": "fix",
+"n": "Snow on top missing"
+},
+"60|A|4": {
+"s": "ok",
+"n": ""
+},
+"60|A|5": {
+"s": "fix",
+"n": "Out of view"
+},
+"60|A|6": {
+"s": "ok",
+"n": ""
+},
+"60|A|7": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"60|T|1": {
+"s": "ok",
+"n": ""
+},
+"60|T|2": {
+"s": "fix",
+"n": "Bar pattern missing"
+},
+"60|T|3": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"60|T|4": {
+"s": "ok",
+"n": ""
+},
+"60|T|5": {
+"s": "fix",
+"n": "Too red"
+},
+"60|T|6": {
+"s": "fix",
+"n": "Too faint"
+},
+"61|A|1": {
+"s": "ok",
+"n": ""
+},
+"61|A|2": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"61|A|3": {
+"s": "ok",
+"n": ""
+},
+"61|A|4": {
+"s": "ok",
+"n": ""
+},
+"61|A|5": {
+"s": "fix",
+"n": "Broken corner missing"
+},
+"61|A|6": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"61|A|7": {
+"s": "ok",
+"n": ""
+},
+"61|T|1": {
+"s": "ok",
+"n": ""
+},
+"61|T|2": {
+"s": "fix",
+"n": "Missing"
+},
+"61|T|3": {
+"s": "fix",
+"n": "Too faint"
+},
+"61|T|4": {
+"s": "fix",
+"n": "Missing"
+},
+"61|T|5": {
+"s": "fix",
+"n": "Partly out of view"
+},
+"61|T|6": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"62|A|1": {
+"s": "ok",
+"n": ""
+},
+"62|A|2": {
+"s": "fix",
+"n": "Corner is clean"
+},
+"62|A|3": {
+"s": "ok",
+"n": ""
+},
+"62|A|4": {
+"s": "ok",
+"n": ""
+},
+"62|A|5": {
+"s": "ok",
+"n": ""
+},
+"62|A|6": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"62|A|7": {
+"s": "ok",
+"n": ""
+},
+"62|T|1": {
+"s": "ok",
+"n": ""
+},
+"62|T|2": {
+"s": "fix",
+"n": "Shadows on the floor only"
+},
+"62|T|3": {
+"s": "fix",
+"n": "Missing"
+},
+"62|T|4": {
+"s": "fix",
+"n": "Missing"
+},
+"62|T|5": {
+"s": "ok",
+"n": ""
+},
+"62|T|6": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"63|A|1": {
+"s": "ok",
+"n": ""
+},
+"63|A|2": {
+"s": "ok",
+"n": ""
+},
+"63|A|3": {
+"s": "ok",
+"n": ""
+},
+"63|A|4": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"63|A|5": {
+"s": "ok",
+"n": ""
+},
+"63|T|1": {
+"s": "ok",
+"n": ""
+},
+"63|T|2": {
+"s": "fix",
+"n": "Missing"
+},
+"63|T|3": {
+"s": "fix",
+"n": "Missing"
+},
+"63|T|4": {
+"s": "ok",
+"n": ""
+},
+"63|T|5": {
+"s": "fix",
+"n": "Position differs"
+},
+"63|T|6": {
+"s": "fix",
+"n": "Not shiny enough"
+},
+"64|A|1": {
+"s": "ok",
+"n": ""
+},
+"64|A|2": {
+"s": "ok",
+"n": ""
+},
+"64|A|3": {
+"s": "ok",
+"n": ""
+},
+"64|A|4": {
+"s": "ok",
+"n": ""
+},
+"64|A|5": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"64|A|6": {
+"s": "ok",
+"n": ""
+},
+"64|T|1": {
+"s": "ok",
+"n": ""
+},
+"64|T|2": {
+"s": "fix",
+"n": "Patch too solid"
+},
+"64|T|3": {
+"s": "ok",
+"n": ""
+},
+"64|T|4": {
+"s": "fix",
+"n": "Too weak"
+},
+"64|T|5": {
+"s": "ok",
+"n": ""
+},
+"64|T|6": {
+"s": "fix",
+"n": "Missing"
+},
+"65|A|1": {
+"s": "ok",
+"n": ""
+},
+"65|A|2": {
+"s": "fix",
+"n": "Placed further from the edge"
+},
+"65|A|3": {
+"s": "fix",
+"n": "Partly dark"
+},
+"65|A|4": {
+"s": "ok",
+"n": ""
+},
+"65|A|5": {
+"s": "ok",
+"n": ""
+},
+"65|A|6": {
+"s": "fix",
+"n": "One tray"
+},
+"65|A|7": {
+"s": "ok",
+"n": ""
+},
+"65|A|8": {
+"s": "fix",
+"n": "Stacks too small"
+},
+"65|A|9": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"65|A|10": {
+"s": "ok",
+"n": ""
+},
+"65|A|11": {
+"s": "ok",
+"n": ""
+},
+"65|A|12": {
+"s": "fix",
+"n": "Too small"
+},
+"65|A|13": {
+"s": "fix",
+"n": "Bars too dark"
+},
+"65|T|1": {
+"s": "ok",
+"n": ""
+},
+"65|T|2": {
+"s": "ok",
+"n": ""
+},
+"65|T|3": {
+"s": "fix",
+"n": "Too dark"
+},
+"65|T|4": {
+"s": "ok",
+"n": ""
+},
+"65|T|5": {
+"s": "fix",
+"n": "Missing"
+},
+"65|T|6": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"66|A|1": {
+"s": "ok",
+"n": ""
+},
+"66|A|2": {
+"s": "fix",
+"n": "Faces another way than pictured"
+},
+"66|A|3": {
+"s": "fix",
+"n": "Folds too regular"
+},
+"66|A|4": {
+"s": "ok",
+"n": ""
+},
+"66|A|5": {
+"s": "ok",
+"n": ""
+},
+"66|A|6": {
+"s": "fix",
+"n": "Out of view"
+},
+"66|A|7": {
+"s": "fix",
+"n": "Out of view"
+},
+"66|A|8": {
+"s": "fix",
+"n": "Panels stand apart"
+},
+"66|A|9": {
+"s": "ok",
+"n": ""
+},
+"66|A|10": {
+"s": "fix",
+"n": "Too small"
+},
+"66|A|11": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"66|A|12": {
+"s": "ok",
+"n": ""
+},
+"66|T|1": {
+"s": "ok",
+"n": ""
+},
+"66|T|2": {
+"s": "fix",
+"n": "Ruts too faint"
+},
+"66|T|3": {
+"s": "ok",
+"n": ""
+},
+"66|T|4": {
+"s": "ok",
+"n": ""
+},
+"66|T|5": {
+"s": "fix",
+"n": "Too dark"
+},
+"66|T|6": {
+"s": "fix",
+"n": "Too clean"
+},
+"66|T|7": {
+"s": "fix",
+"n": "Too clean"
+},
+"67|A|1": {
+"s": "ok",
+"n": ""
+},
+"67|A|2": {
+"s": "fix",
+"n": "Glow too strong"
+},
+"67|A|3": {
+"s": "ok",
+"n": ""
+},
+"67|A|4": {
+"s": "fix",
+"n": "Seams look like fins"
+},
+"67|A|5": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"67|A|6": {
+"s": "ok",
+"n": ""
+},
+"67|A|7": {
+"s": "ok",
+"n": ""
+},
+"67|A|8": {
+"s": "ok",
+"n": ""
+},
+"67|A|9": {
+"s": "fix",
+"n": "Out of view"
+},
+"67|A|10": {
+"s": "ok",
+"n": ""
+},
+"67|A|11": {
+"s": "fix",
+"n": "Too small"
+},
+"67|A|12": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"67|A|13": {
+"s": "fix",
+"n": "Roof lights missing"
+},
+"67|A|14": {
+"s": "fix",
+"n": "Out of view"
+},
+"67|A|15": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"67|T|1": {
+"s": "ok",
+"n": ""
+},
+"67|T|2": {
+"s": "ok",
+"n": ""
+},
+"67|T|3": {
+"s": "fix",
+"n": "Too clean"
+},
+"67|T|4": {
+"s": "fix",
+"n": "Cracks missing"
+},
+"67|T|5": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"67|T|6": {
+"s": "ok",
+"n": ""
+},
+"68|A|1": {
+"s": "ok",
+"n": ""
+},
+"68|A|2": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"68|A|3": {
+"s": "ok",
+"n": ""
+},
+"68|A|4": {
+"s": "ok",
+"n": ""
+},
+"68|A|5": {
+"s": "fix",
+"n": "Mostly out of view"
+},
+"68|A|6": {
+"s": "fix",
+"n": "Out of view"
+},
+"68|A|7": {
+"s": "ok",
+"n": ""
+},
+"68|A|8": {
+"s": "fix",
+"n": "Too dark"
+},
+"68|A|9": {
+"s": "fix",
+"n": "Mesh missing"
+},
+"68|A|10": {
+"s": "ok",
+"n": ""
+},
+"68|A|11": {
+"s": "ok",
+"n": ""
+},
+"68|T|1": {
+"s": "ok",
+"n": ""
+},
+"68|T|2": {
+"s": "fix",
+"n": "Missing"
+},
+"68|T|3": {
+"s": "fix",
+"n": "Chips too few"
+},
+"68|T|4": {
+"s": "ok",
+"n": ""
+},
+"68|T|5": {
+"s": "fix",
+"n": "Too faint"
+},
+"68|T|6": {
+"s": "fix",
+"n": "Missing"
+},
+"69|A|1": {
+"s": "ok",
+"n": ""
+},
+"69|A|2": {
+"s": "fix",
+"n": "Not buckled enough"
+},
+"69|A|3": {
+"s": "fix",
+"n": "Looks like a full sack"
+},
+"69|A|4": {
+"s": "fix",
+"n": "Lies flat, picture shows it upright"
+},
+"69|A|5": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"69|A|6": {
+"s": "fix",
+"n": "One leaf open"
+},
+"69|A|7": {
+"s": "ok",
+"n": ""
+},
+"69|A|8": {
+"s": "ok",
+"n": ""
+},
+"69|A|9": {
+"s": "fix",
+"n": "Not visible"
+},
+"69|T|1": {
+"s": "ok",
+"n": ""
+},
+"69|T|2": {
+"s": "fix",
+"n": "Too dark"
+},
+"69|T|3": {
+"s": "fix",
+"n": "Too faint"
+},
+"69|T|4": {
+"s": "ok",
+"n": ""
+},
+"69|T|5": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"69|T|6": {
+"s": "fix",
+"n": "Too narrow"
+},
+"70|A|1": {
+"s": "ok",
+"n": ""
+},
+"70|A|2": {
+"s": "ok",
+"n": ""
+},
+"70|A|3": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"70|A|4": {
+"s": "ok",
+"n": ""
+},
+"70|A|5": {
+"s": "fix",
+"n": "Shovel missing in view"
+},
+"70|A|6": {
+"s": "ok",
+"n": ""
+},
+"70|A|7": {
+"s": "ok",
+"n": ""
+},
+"70|A|8": {
+"s": "ok",
+"n": ""
+},
+"70|A|9": {
+"s": "ok",
+"n": ""
+},
+"70|A|10": {
+"s": "fix",
+"n": "Wire not visible"
+},
+"70|A|11": {
+"s": "fix",
+"n": "Only the edge shows"
+},
+"70|A|12": {
+"s": "ok",
+"n": ""
+},
+"70|A|13": {
+"s": "ok",
+"n": ""
+},
+"70|T|1": {
+"s": "ok",
+"n": ""
+},
+"70|T|2": {
+"s": "fix",
+"n": "Ruts not in clear lines"
+},
+"70|T|3": {
+"s": "ok",
+"n": ""
+},
+"70|T|4": {
+"s": "ok",
+"n": ""
+},
+"70|T|5": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"70|T|6": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"71|A|1": {
+"s": "ok",
+"n": ""
+},
+"71|A|2": {
+"s": "ok",
+"n": ""
+},
+"71|A|3": {
+"s": "fix",
+"n": "Fanlight not visible"
+},
+"71|A|4": {
+"s": "ok",
+"n": ""
+},
+"71|A|5": {
+"s": "ok",
+"n": ""
+},
+"71|A|6": {
+"s": "fix",
+"n": "Insulators too small"
+},
+"71|A|7": {
+"s": "ok",
+"n": ""
+},
+"71|A|8": {
+"s": "fix",
+"n": "Mostly hidden"
+},
+"71|A|9": {
+"s": "fix",
+"n": "Sits lower"
+},
+"71|A|10": {
+"s": "fix",
+"n": "Few"
+},
+"71|A|11": {
+"s": "ok",
+"n": ""
+},
+"71|T|1": {
+"s": "ok",
+"n": ""
+},
+"71|T|2": {
+"s": "fix",
+"n": "Ruts too few"
+},
+"71|T|3": {
+"s": "ok",
+"n": ""
+},
+"71|T|4": {
+"s": "fix",
+"n": "Too brown"
+},
+"71|T|5": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"71|T|6": {
+"s": "ok",
+"n": ""
+},
+"72|A|1": {
+"s": "ok",
+"n": ""
+},
+"72|A|2": {
+"s": "ok",
+"n": ""
+},
+"72|A|3": {
+"s": "ok",
+"n": ""
+},
+"72|A|4": {
+"s": "fix",
+"n": "Too dark"
+},
+"72|A|5": {
+"s": "fix",
+"n": "Too thin to see"
+},
+"72|A|6": {
+"s": "ok",
+"n": ""
+},
+"72|A|7": {
+"s": "ok",
+"n": ""
+},
+"72|A|8": {
+"s": "fix",
+"n": "Not visible"
+},
+"72|A|9": {
+"s": "ok",
+"n": ""
+},
+"72|T|1": {
+"s": "fix",
+"n": "Foot marks missing"
+},
+"72|T|2": {
+"s": "ok",
+"n": ""
+},
+"72|T|3": {
+"s": "fix",
+"n": "Curved tracks missing"
+},
+"72|T|4": {
+"s": "ok",
+"n": ""
+},
+"72|T|5": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"72|T|6": {
+"s": "ok",
+"n": ""
+},
+"73|A|1": {
+"s": "ok",
+"n": ""
+},
+"73|A|2": {
+"s": "ok",
+"n": ""
+},
+"73|A|3": {
+"s": "ok",
+"n": ""
+},
+"73|A|4": {
+"s": "ok",
+"n": ""
+},
+"73|A|5": {
+"s": "ok",
+"n": ""
+},
+"73|A|6": {
+"s": "fix",
+"n": "Steps missing"
+},
+"73|A|7": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"73|A|8": {
+"s": "ok",
+"n": ""
+},
+"73|A|9": {
+"s": "ok",
+"n": ""
+},
+"73|A|10": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"73|T|1": {
+"s": "fix",
+"n": "Tool marks missing"
+},
+"73|T|2": {
+"s": "fix",
+"n": "Clods too round"
+},
+"73|T|3": {
+"s": "fix",
+"n": "Too even"
+},
+"73|T|4": {
+"s": "ok",
+"n": ""
+},
+"73|T|5": {
+"s": "fix",
+"n": "Missing"
+},
+"73|T|6": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"74|A|1": {
+"s": "ok",
+"n": ""
+},
+"74|A|2": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"74|A|3": {
+"s": "fix",
+"n": "Hidden behind the truck"
+},
+"74|A|4": {
+"s": "ok",
+"n": ""
+},
+"74|A|5": {
+"s": "ok",
+"n": ""
+},
+"74|A|6": {
+"s": "ok",
+"n": ""
+},
+"74|A|7": {
+"s": "fix",
+"n": "Merged with the cart"
+},
+"74|A|8": {
+"s": "fix",
+"n": "Not visible"
+},
+"74|A|9": {
+"s": "ok",
+"n": ""
+},
+"74|A|10": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"74|A|11": {
+"s": "fix",
+"n": "Too low to see"
+},
+"74|A|12": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"74|A|13": {
+"s": "ok",
+"n": ""
+},
+"74|T|1": {
+"s": "ok",
+"n": ""
+},
+"74|T|2": {
+"s": "ok",
+"n": ""
+},
+"74|T|3": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"74|T|4": {
+"s": "ok",
+"n": ""
+},
+"74|T|5": {
+"s": "fix",
+"n": "Blocks too faint"
+},
+"74|T|6": {
+"s": "fix",
+"n": "Snow too little"
+},
+"75|A|1": {
+"s": "ok",
+"n": ""
+},
+"75|A|2": {
+"s": "ok",
+"n": ""
+},
+"75|A|3": {
+"s": "fix",
+"n": "Too large"
+},
+"75|A|4": {
+"s": "ok",
+"n": ""
+},
+"75|A|5": {
+"s": "fix",
+"n": "Too dark"
+},
+"75|A|6": {
+"s": "fix",
+"n": "Hidden"
+},
+"75|A|7": {
+"s": "ok",
+"n": ""
+},
+"75|A|8": {
+"s": "ok",
+"n": ""
+},
+"75|A|9": {
+"s": "ok",
+"n": ""
+},
+"75|A|10": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"75|A|11": {
+"s": "ok",
+"n": ""
+},
+"75|A|12": {
+"s": "fix",
+"n": "Closer than pictured"
+},
+"75|T|1": {
+"s": "fix",
+"n": "One deep rut instead of several"
+},
+"75|T|2": {
+"s": "fix",
+"n": "Clods missing"
+},
+"75|T|3": {
+"s": "fix",
+"n": "Too smooth"
+},
+"75|T|4": {
+"s": "ok",
+"n": ""
+},
+"75|T|5": {
+"s": "fix",
+"n": "Too dark"
+},
+"75|T|6": {
+"s": "fix",
+"n": "Too uniform"
+},
+"76|A|1": {
+"s": "ok",
+"n": ""
+},
+"76|A|2": {
+"s": "ok",
+"n": ""
+},
+"76|A|3": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"76|A|4": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"76|A|5": {
+"s": "ok",
+"n": ""
+},
+"76|A|6": {
+"s": "ok",
+"n": ""
+},
+"76|A|7": {
+"s": "ok",
+"n": ""
+},
+"76|A|8": {
+"s": "ok",
+"n": ""
+},
+"76|A|9": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"76|T|1": {
+"s": "fix",
+"n": "Wrapping too smooth"
+},
+"76|T|2": {
+"s": "fix",
+"n": "Too red"
+},
+"76|T|3": {
+"s": "fix",
+"n": "Water missing"
+},
+"76|T|4": {
+"s": "fix",
+"n": "Ruts too faint"
+},
+"76|T|5": {
+"s": "ok",
+"n": ""
+},
+"76|T|6": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"77|A|1": {
+"s": "ok",
+"n": ""
+},
+"77|A|2": {
+"s": "ok",
+"n": ""
+},
+"77|A|3": {
+"s": "ok",
+"n": ""
+},
+"77|A|4": {
+"s": "fix",
+"n": "Wire only partly visible"
+},
+"77|A|5": {
+"s": "ok",
+"n": ""
+},
+"77|A|6": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"77|A|7": {
+"s": "ok",
+"n": ""
+},
+"77|T|1": {
+"s": "fix",
+"n": "Puddles missing"
+},
+"77|T|2": {
+"s": "ok",
+"n": ""
+},
+"77|T|3": {
+"s": "fix",
+"n": "Stains too light"
+},
+"77|T|4": {
+"s": "fix",
+"n": "Too clean"
+},
+"77|T|5": {
+"s": "ok",
+"n": ""
+},
+"78|A|1": {
+"s": "ok",
+"n": ""
+},
+"78|A|2": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"78|A|3": {
+"s": "ok",
+"n": ""
+},
+"78|A|4": {
+"s": "ok",
+"n": ""
+},
+"78|A|5": {
+"s": "ok",
+"n": ""
+},
+"78|A|6": {
+"s": "ok",
+"n": ""
+},
+"78|A|7": {
+"s": "ok",
+"n": ""
+},
+"78|A|8": {
+"s": "fix",
+"n": "Hidden from this side"
+},
+"78|A|9": {
+"s": "ok",
+"n": ""
+},
+"78|A|10": {
+"s": "fix",
+"n": "One tree only"
+},
+"78|T|1": {
+"s": "fix",
+"n": "Joints too faint"
+},
+"78|T|2": {
+"s": "fix",
+"n": "Missing"
+},
+"78|T|3": {
+"s": "ok",
+"n": ""
+},
+"78|T|4": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"78|T|5": {
+"s": "ok",
+"n": ""
+},
+"79|A|1": {
+"s": "ok",
+"n": ""
+},
+"79|A|2": {
+"s": "fix",
+"n": "Reveals too shallow"
+},
+"79|A|3": {
+"s": "ok",
+"n": ""
+},
+"79|A|4": {
+"s": "fix",
+"n": "Too evenly spread"
+},
+"79|A|5": {
+"s": "fix",
+"n": "Out of view"
+},
+"79|A|6": {
+"s": "ok",
+"n": ""
+},
+"79|A|7": {
+"s": "ok",
+"n": ""
+},
+"79|T|1": {
+"s": "fix",
+"n": "Too rough, no wind ridges"
+},
+"79|T|2": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"79|T|3": {
+"s": "ok",
+"n": ""
+},
+"79|T|4": {
+"s": "fix",
+"n": "Too dark"
+},
+"79|T|5": {
+"s": "ok",
+"n": ""
+},
+"79|T|6": {
+"s": "fix",
+"n": "Roof surface hidden"
+},
+"80|A|1": {
+"s": "ok",
+"n": ""
+},
+"80|A|2": {
+"s": "fix",
+"n": "Only a bench is visible"
+},
+"80|A|3": {
+"s": "fix",
+"n": "Truck not visible"
+},
+"80|A|4": {
+"s": "ok",
+"n": ""
+},
+"80|A|5": {
+"s": "fix",
+"n": "Hidden behind the cart"
+},
+"80|A|6": {
+"s": "ok",
+"n": ""
+},
+"80|A|7": {
+"s": "fix",
+"n": "Too far right"
+},
+"80|A|8": {
+"s": "ok",
+"n": ""
+},
+"80|A|9": {
+"s": "fix",
+"n": "Hidden"
+},
+"80|A|10": {
+"s": "ok",
+"n": ""
+},
+"80|T|1": {
+"s": "fix",
+"n": "Tread pattern missing"
+},
+"80|T|2": {
+"s": "fix",
+"n": "Missing"
+},
+"80|T|3": {
+"s": "fix",
+"n": "Corrugation hidden by snow"
+},
+"80|T|4": {
+"s": "ok",
+"n": ""
+},
+"80|T|5": {
+"s": "ok",
+"n": ""
+},
+"80|T|6": {
+"s": "fix",
+"n": "Out of view"
+},
+"81|A|1": {
+"s": "ok",
+"n": ""
+},
+"81|A|2": {
+"s": "ok",
+"n": ""
+},
+"81|A|3": {
+"s": "ok",
+"n": ""
+},
+"81|A|4": {
+"s": "fix",
+"n": "Partly hidden"
+},
+"81|A|5": {
+"s": "ok",
+"n": ""
+},
+"81|A|6": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"81|A|7": {
+"s": "fix",
+"n": "Darker than pictured"
+},
+"81|A|8": {
+"s": "ok",
+"n": ""
+},
+"81|A|9": {
+"s": "fix",
+"n": "Partly hidden"
+},
+"81|A|10": {
+"s": "ok",
+"n": ""
+},
+"81|A|11": {
+"s": "ok",
+"n": ""
+},
+"81|A|12": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"81|T|1": {
+"s": "ok",
+"n": ""
+},
+"81|T|2": {
+"s": "fix",
+"n": "Too pale"
+},
+"81|T|3": {
+"s": "fix",
+"n": "Frost too little"
+},
+"81|T|4": {
+"s": "ok",
+"n": ""
+},
+"81|T|5": {
+"s": "fix",
+"n": "Too blue"
+},
+"82|A|1": {
+"s": "fix",
+"n": "Windscreen opaque, lamps lack glass detail"
+},
+"82|A|2": {
+"s": "ok",
+"n": ""
+},
+"82|A|3": {
+"s": "fix",
+"n": "Missing"
+},
+"82|A|4": {
+"s": "ok",
+"n": ""
+},
+"82|A|5": {
+"s": "fix",
+"n": "Steps too few"
+},
+"82|A|6": {
+"s": "ok",
+"n": ""
+},
+"82|A|7": {
+"s": "fix",
+"n": "Drape too stiff"
+},
+"82|A|8": {
+"s": "ok",
+"n": ""
+},
+"82|A|9": {
+"s": "ok",
+"n": ""
+},
+"82|T|1": {
+"s": "fix",
+"n": "Chips too few"
+},
+"82|T|2": {
+"s": "ok",
+"n": ""
+},
+"82|T|3": {
+"s": "fix",
+"n": "Missing on the bonnet"
+},
+"82|T|4": {
+"s": "ok",
+"n": ""
+},
+"82|T|5": {
+"s": "ok",
+"n": ""
+},
+"82|T|6": {
+"s": "fix",
+"n": "Too clean"
+},
+"83|A|1": {
+"s": "ok",
+"n": ""
+},
+"83|A|2": {
+"s": "fix",
+"n": "Lacing too regular"
+},
+"83|A|3": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"83|A|4": {
+"s": "ok",
+"n": ""
+},
+"83|A|5": {
+"s": "fix",
+"n": "Exhaust sticks out too far"
+},
+"83|A|6": {
+"s": "ok",
+"n": ""
+},
+"83|A|7": {
+"s": "ok",
+"n": ""
+},
+"83|A|8": {
+"s": "ok",
+"n": ""
+},
+"83|A|9": {
+"s": "ok",
+"n": ""
+},
+"83|A|10": {
+"s": "fix",
+"n": "Wire missing"
+},
+"83|T|1": {
+"s": "fix",
+"n": "Creases and frost too weak"
+},
+"83|T|2": {
+"s": "fix",
+"n": "Too clean"
+},
+"83|T|3": {
+"s": "fix",
+"n": "Tread pattern missing"
+},
+"83|T|4": {
+"s": "ok",
+"n": ""
+},
+"83|T|5": {
+"s": "fix",
+"n": "Too red"
+},
+"83|T|6": {
+"s": "ok",
+"n": ""
+},
+"84|A|1": {
+"s": "fix",
+"n": "Model has five wings and the picture four, kept for the 200 cells"
+},
+"84|A|2": {
+"s": "ok",
+"n": ""
+},
+"84|A|3": {
+"s": "ok",
+"n": ""
+},
+"84|A|4": {
+"s": "ok",
+"n": ""
+},
+"84|A|5": {
+"s": "ok",
+"n": ""
+},
+"84|A|6": {
+"s": "ok",
+"n": ""
+},
+"84|A|7": {
+"s": "ok",
+"n": ""
+},
+"84|A|8": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"84|A|9": {
+"s": "fix",
+"n": "Too small"
+},
+"84|A|10": {
+"s": "ok",
+"n": ""
+},
+"84|A|11": {
+"s": "ok",
+"n": ""
+},
+"84|T|1": {
+"s": "fix",
+"n": "Too patchy"
+},
+"84|T|2": {
+"s": "fix",
+"n": "Snow patches too large"
+},
+"84|T|3": {
+"s": "fix",
+"n": "Too straight"
+},
+"84|T|4": {
+"s": "fix",
+"n": "Field rows missing"
+},
+"84|T|5": {
+"s": "ok",
+"n": ""
+},
+"84|T|6": {
+"s": "ok",
+"n": ""
+},
+"33|A|1": {
+"s": "fix",
+"n": "Out of view on the left"
+},
+"33|A|2": {
+"s": "fix",
+"n": "Out of view"
+},
+"33|A|3": {
+"s": "fix",
+"n": "Seen as a plain box"
+},
+"33|A|4": {
+"s": "ok",
+"n": ""
+},
+"33|A|5": {
+"s": "fix",
+"n": "Darker than pictured"
+},
+"33|A|6": {
+"s": "fix",
+"n": "Out of view"
+},
+"33|A|7": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"33|A|8": {
+"s": "ok",
+"n": ""
+},
+"33|A|9": {
+"s": "fix",
+"n": "Fewer lamps show"
+},
+"33|A|10": {
+"s": "ok",
+"n": ""
+},
+"33|T|1": {
+"s": "ok",
+"n": ""
+},
+"33|T|2": {
+"s": "fix",
+"n": "Missing"
+},
+"33|T|3": {
+"s": "fix",
+"n": "Too faint"
+},
+"33|T|4": {
+"s": "fix",
+"n": "Corridors too light"
+},
+"33|T|5": {
+"s": "fix",
+"n": "Out of view"
+},
+"33|T|6": {
+"s": "ok",
+"n": ""
+},
+"33|T|7": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"34|A|1": {
+"s": "ok",
+"n": ""
+},
+"34|A|2": {
+"s": "fix",
+"n": "Partly out of view"
+},
+"34|A|3": {
+"s": "fix",
+"n": "Closer to the camera than pictured"
+},
+"34|A|4": {
+"s": "ok",
+"n": ""
+},
+"34|A|5": {
+"s": "fix",
+"n": "Out of view"
+},
+"34|A|6": {
+"s": "ok",
+"n": ""
+},
+"34|A|7": {
+"s": "ok",
+"n": ""
+},
+"34|A|8": {
+"s": "ok",
+"n": ""
+},
+"34|A|9": {
+"s": "ok",
+"n": ""
+},
+"34|A|10": {
+"s": "fix",
+"n": "Out of view"
+},
+"34|A|11": {
+"s": "fix",
+"n": "Hard to see at the far end"
+},
+"34|A|12": {
+"s": "ok",
+"n": ""
+},
+"34|A|13": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"34|A|14": {
+"s": "ok",
+"n": ""
+},
+"34|A|15": {
+"s": "ok",
+"n": ""
+},
+"34|T|1": {
+"s": "ok",
+"n": ""
+},
+"34|T|2": {
+"s": "fix",
+"n": "Missing"
+},
+"34|T|3": {
+"s": "fix",
+"n": "Too strong"
+},
+"34|T|4": {
+"s": "ok",
+"n": ""
+},
+"34|T|5": {
+"s": "ok",
+"n": ""
+},
+"34|T|6": {
+"s": "fix",
+"n": "Too faint"
+},
+"35|A|1": {
+"s": "ok",
+"n": ""
+},
+"35|A|2": {
+"s": "ok",
+"n": ""
+},
+"35|A|3": {
+"s": "fix",
+"n": "Out of view"
+},
+"35|A|4": {
+"s": "fix",
+"n": "Straw weave too coarse"
+},
+"35|A|5": {
+"s": "ok",
+"n": ""
+},
+"35|A|6": {
+"s": "ok",
+"n": ""
+},
+"35|A|7": {
+"s": "ok",
+"n": ""
+},
+"35|A|8": {
+"s": "ok",
+"n": ""
+},
+"35|A|9": {
+"s": "ok",
+"n": ""
+},
+"35|A|10": {
+"s": "ok",
+"n": ""
+},
+"35|A|11": {
+"s": "ok",
+"n": ""
+},
+"35|A|12": {
+"s": "ok",
+"n": ""
+},
+"35|A|13": {
+"s": "ok",
+"n": ""
+},
+"35|A|14": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"35|A|15": {
+"s": "ok",
+"n": ""
+},
+"35|T|1": {
+"s": "ok",
+"n": ""
+},
+"35|T|2": {
+"s": "fix",
+"n": "Missing"
+},
+"35|T|3": {
+"s": "ok",
+"n": ""
+},
+"35|T|4": {
+"s": "fix",
+"n": "Too few"
+},
+"35|T|5": {
+"s": "fix",
+"n": "Too smooth"
+},
+"35|T|6": {
+"s": "fix",
+"n": "Missing"
+},
+"35|T|7": {
+"s": "ok",
+"n": ""
+},
+"36|A|1": {
+"s": "ok",
+"n": ""
+},
+"36|A|2": {
+"s": "ok",
+"n": ""
+},
+"36|A|3": {
+"s": "ok",
+"n": ""
+},
+"36|A|4": {
+"s": "fix",
+"n": "Out of view"
+},
+"36|A|5": {
+"s": "fix",
+"n": "Out of view"
+},
+"36|A|6": {
+"s": "fix",
+"n": "Partly out of view"
+},
+"36|A|7": {
+"s": "ok",
+"n": ""
+},
+"36|A|8": {
+"s": "ok",
+"n": ""
+},
+"36|A|9": {
+"s": "ok",
+"n": ""
+},
+"36|A|10": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"36|T|1": {
+"s": "ok",
+"n": ""
+},
+"36|T|2": {
+"s": "fix",
+"n": "A dark stain instead of lost plaster"
+},
+"36|T|3": {
+"s": "fix",
+"n": "Out of view"
+},
+"36|T|4": {
+"s": "ok",
+"n": ""
+},
+"36|T|5": {
+"s": "fix",
+"n": "Cracks too faint"
+},
+"36|T|6": {
+"s": "ok",
+"n": ""
+},
+"36|T|7": {
+"s": "fix",
+"n": "Too weak"
+},
+"37|A|1": {
+"s": "ok",
+"n": ""
+},
+"37|A|2": {
+"s": "ok",
+"n": ""
+},
+"37|A|3": {
+"s": "fix",
+"n": "Out of view"
+},
+"37|A|4": {
+"s": "fix",
+"n": "Out of view"
+},
+"37|A|5": {
+"s": "ok",
+"n": ""
+},
+"37|A|6": {
+"s": "ok",
+"n": ""
+},
+"37|A|7": {
+"s": "ok",
+"n": ""
+},
+"37|A|8": {
+"s": "ok",
+"n": ""
+},
+"37|A|9": {
+"s": "ok",
+"n": ""
+},
+"37|A|10": {
+"s": "fix",
+"n": "Out of view"
+},
+"37|A|11": {
+"s": "ok",
+"n": ""
+},
+"37|A|12": {
+"s": "fix",
+"n": "Not visible"
+},
+"37|A|13": {
+"s": "ok",
+"n": ""
+},
+"37|A|14": {
+"s": "fix",
+"n": "End wall is closed for the plan"
+},
+"37|A|15": {
+"s": "ok",
+"n": ""
+},
+"37|A|16": {
+"s": "ok",
+"n": ""
+},
+"37|T|1": {
+"s": "ok",
+"n": ""
+},
+"37|T|2": {
+"s": "fix",
+"n": "Out of view"
+},
+"37|T|3": {
+"s": "fix",
+"n": "Out of view"
+},
+"37|T|4": {
+"s": "fix",
+"n": "Missing"
+},
+"37|T|5": {
+"s": "ok",
+"n": ""
+},
+"37|T|6": {
+"s": "fix",
+"n": "Frost missing"
+},
+"38|A|1": {
+"s": "ok",
+"n": ""
+},
+"38|A|2": {
+"s": "ok",
+"n": ""
+},
+"38|A|3": {
+"s": "ok",
+"n": ""
+},
+"38|A|4": {
+"s": "ok",
+"n": ""
+},
+"38|A|5": {
+"s": "fix",
+"n": "Hidden behind the stove"
+},
+"38|A|6": {
+"s": "fix",
+"n": "Open legs instead of a solid front"
+},
+"38|A|7": {
+"s": "ok",
+"n": ""
+},
+"38|A|8": {
+"s": "ok",
+"n": ""
+},
+"38|A|9": {
+"s": "ok",
+"n": ""
+},
+"38|A|10": {
+"s": "ok",
+"n": ""
+},
+"38|A|11": {
+"s": "ok",
+"n": ""
+},
+"38|A|12": {
+"s": "ok",
+"n": ""
+},
+"38|A|13": {
+"s": "fix",
+"n": "Weaker than pictured"
+},
+"38|A|14": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"38|T|1": {
+"s": "fix",
+"n": "Too much paint lost near the camera"
+},
+"38|T|2": {
+"s": "fix",
+"n": "Runs too faint"
+},
+"38|T|3": {
+"s": "fix",
+"n": "Too weak"
+},
+"38|T|4": {
+"s": "ok",
+"n": ""
+},
+"38|T|5": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"38|T|6": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"39|A|1": {
+"s": "fix",
+"n": "Bends too tight"
+},
+"39|A|2": {
+"s": "ok",
+"n": ""
+},
+"39|A|3": {
+"s": "ok",
+"n": ""
+},
+"39|A|4": {
+"s": "fix",
+"n": "Out of view"
+},
+"39|A|5": {
+"s": "fix",
+"n": "Blue instead of dark brown"
+},
+"39|A|6": {
+"s": "ok",
+"n": ""
+},
+"39|A|7": {
+"s": "fix",
+"n": "Small high windows instead of tall ones"
+},
+"39|T|1": {
+"s": "fix",
+"n": "Green slightly light"
+},
+"39|T|2": {
+"s": "fix",
+"n": "Out of view"
+},
+"39|T|3": {
+"s": "fix",
+"n": "Missing"
+},
+"39|T|4": {
+"s": "fix",
+"n": "Too light"
+},
+"39|T|5": {
+"s": "fix",
+"n": "Cracks missing"
+},
+"39|T|6": {
+"s": "fix",
+"n": "Out of view"
+},
+"39|T|7": {
+"s": "fix",
+"n": "Not silver enough"
+},
+"40|A|1": {
+"s": "ok",
+"n": ""
+},
+"40|A|2": {
+"s": "ok",
+"n": ""
+},
+"40|A|3": {
+"s": "ok",
+"n": ""
+},
+"40|A|4": {
+"s": "ok",
+"n": ""
+},
+"40|A|5": {
+"s": "fix",
+"n": "Shade missing"
+},
+"40|A|6": {
+"s": "ok",
+"n": ""
+},
+"40|A|7": {
+"s": "ok",
+"n": ""
+},
+"40|A|8": {
+"s": "ok",
+"n": ""
+},
+"40|A|9": {
+"s": "ok",
+"n": ""
+},
+"40|A|10": {
+"s": "ok",
+"n": ""
+},
+"40|A|11": {
+"s": "ok",
+"n": ""
+},
+"40|A|12": {
+"s": "fix",
+"n": "Mostly out of view"
+},
+"40|A|13": {
+"s": "ok",
+"n": ""
+},
+"40|A|14": {
+"s": "ok",
+"n": ""
+},
+"40|A|15": {
+"s": "ok",
+"n": ""
+},
+"40|A|16": {
+"s": "ok",
+"n": ""
+},
+"40|A|17": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"40|T|1": {
+"s": "ok",
+"n": ""
+},
+"40|T|2": {
+"s": "fix",
+"n": "Missing"
+},
+"40|T|3": {
+"s": "fix",
+"n": "Rust spots too few"
+},
+"40|T|4": {
+"s": "fix",
+"n": "Wear too light"
+},
+"40|T|5": {
+"s": "fix",
+"n": "Too faint"
+},
+"40|T|6": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"41|A|1": {
+"s": "ok",
+"n": ""
+},
+"41|A|2": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"41|A|3": {
+"s": "ok",
+"n": ""
+},
+"41|A|4": {
+"s": "fix",
+"n": "Hard to see beside the bolt"
+},
+"41|A|5": {
+"s": "ok",
+"n": ""
+},
+"41|A|6": {
+"s": "ok",
+"n": ""
+},
+"41|A|7": {
+"s": "ok",
+"n": ""
+},
+"41|A|8": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"41|A|9": {
+"s": "ok",
+"n": ""
+},
+"41|A|10": {
+"s": "ok",
+"n": ""
+},
+"41|T|1": {
+"s": "fix",
+"n": "Slightly greener"
+},
+"41|T|2": {
+"s": "fix",
+"n": "Chips too few"
+},
+"41|T|3": {
+"s": "fix",
+"n": "Missing"
+},
+"41|T|4": {
+"s": "ok",
+"n": ""
+},
+"41|T|5": {
+"s": "fix",
+"n": "Scrapes missing"
+},
+"41|T|6": {
+"s": "ok",
+"n": ""
+},
+"42|A|1": {
+"s": "fix",
+"n": "White section missing"
+},
+"42|A|2": {
+"s": "ok",
+"n": ""
+},
+"42|A|3": {
+"s": "ok",
+"n": ""
+},
+"42|A|4": {
+"s": "ok",
+"n": ""
+},
+"42|A|5": {
+"s": "fix",
+"n": "Reads as a plain box"
+},
+"42|A|6": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"42|A|7": {
+"s": "ok",
+"n": ""
+},
+"42|A|8": {
+"s": "fix",
+"n": "Only one shows"
+},
+"42|A|9": {
+"s": "ok",
+"n": ""
+},
+"42|T|1": {
+"s": "ok",
+"n": ""
+},
+"42|T|2": {
+"s": "fix",
+"n": "A dark stain instead of cement"
+},
+"42|T|3": {
+"s": "fix",
+"n": "Contrast too weak"
+},
+"42|T|4": {
+"s": "fix",
+"n": "Too smooth"
+},
+"42|T|5": {
+"s": "fix",
+"n": "Missing"
+},
+"42|T|6": {
+"s": "ok",
+"n": ""
+},
+"43|A|1": {
+"s": "ok",
+"n": ""
+},
+"43|A|2": {
+"s": "ok",
+"n": ""
+},
+"43|A|3": {
+"s": "ok",
+"n": ""
+},
+"43|A|4": {
+"s": "fix",
+"n": "Out of view"
+},
+"43|A|5": {
+"s": "fix",
+"n": "Out of view"
+},
+"43|A|6": {
+"s": "fix",
+"n": "Out of view"
+},
+"43|A|7": {
+"s": "fix",
+"n": "Out of view"
+},
+"43|A|8": {
+"s": "ok",
+"n": ""
+},
+"43|A|9": {
+"s": "fix",
+"n": "Hidden by the stove pipe"
+},
+"43|A|10": {
+"s": "ok",
+"n": ""
+},
+"43|A|11": {
+"s": "ok",
+"n": ""
+},
+"43|A|12": {
+"s": "ok",
+"n": ""
+},
+"43|A|13": {
+"s": "ok",
+"n": ""
+},
+"43|T|1": {
+"s": "fix",
+"n": "Greener than ochre"
+},
+"43|T|2": {
+"s": "fix",
+"n": "Missing"
+},
+"43|T|3": {
+"s": "fix",
+"n": "Missing"
+},
+"43|T|4": {
+"s": "fix",
+"n": "Missing"
+},
+"43|T|5": {
+"s": "fix",
+"n": "Too even"
+},
+"43|T|6": {
+"s": "ok",
+"n": ""
+},
+"44|A|1": {
+"s": "fix",
+"n": "Dome lid too flat"
+},
+"44|A|2": {
+"s": "ok",
+"n": ""
+},
+"44|A|3": {
+"s": "ok",
+"n": ""
+},
+"44|A|4": {
+"s": "ok",
+"n": ""
+},
+"44|A|5": {
+"s": "fix",
+"n": "Mostly out of view"
+},
+"44|A|6": {
+"s": "ok",
+"n": ""
+},
+"44|A|7": {
+"s": "ok",
+"n": ""
+},
+"44|A|8": {
+"s": "ok",
+"n": ""
+},
+"44|A|9": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"44|A|10": {
+"s": "fix",
+"n": "Out of view"
+},
+"44|A|11": {
+"s": "fix",
+"n": "Square box instead"
+},
+"44|A|12": {
+"s": "ok",
+"n": ""
+},
+"44|A|13": {
+"s": "ok",
+"n": ""
+},
+"44|A|14": {
+"s": "ok",
+"n": ""
+},
+"44|A|15": {
+"s": "ok",
+"n": ""
+},
+"44|A|16": {
+"s": "ok",
+"n": ""
+},
+"44|T|1": {
+"s": "ok",
+"n": ""
+},
+"44|T|2": {
+"s": "fix",
+"n": "Missing"
+},
+"44|T|3": {
+"s": "fix",
+"n": "Missing"
+},
+"44|T|4": {
+"s": "fix",
+"n": "Too faint"
+},
+"44|T|5": {
+"s": "ok",
+"n": ""
+},
+"45|A|1": {
+"s": "ok",
+"n": ""
+},
+"45|A|2": {
+"s": "fix",
+"n": "Reads as a plain box"
+},
+"45|A|3": {
+"s": "ok",
+"n": ""
+},
+"45|A|4": {
+"s": "fix",
+"n": "Light on the wall too weak"
+},
+"45|A|5": {
+"s": "ok",
+"n": ""
+},
+"45|A|6": {
+"s": "ok",
+"n": ""
+},
+"45|A|7": {
+"s": "ok",
+"n": ""
+},
+"45|A|8": {
+"s": "fix",
+"n": "Out of view"
+},
+"45|A|9": {
+"s": "ok",
+"n": ""
+},
+"45|A|10": {
+"s": "ok",
+"n": ""
+},
+"45|T|1": {
+"s": "ok",
+"n": ""
+},
+"45|T|2": {
+"s": "fix",
+"n": "Missing"
+},
+"45|T|3": {
+"s": "fix",
+"n": "Too faint"
+},
+"45|T|4": {
+"s": "fix",
+"n": "Missing"
+},
+"45|T|5": {
+"s": "fix",
+"n": "Missing"
+},
+"45|T|6": {
+"s": "fix",
+"n": "Missing"
+},
+"46|A|1": {
+"s": "fix",
+"n": "Stand out of view"
+},
+"46|A|2": {
+"s": "ok",
+"n": ""
+},
+"46|A|3": {
+"s": "ok",
+"n": ""
+},
+"46|A|4": {
+"s": "ok",
+"n": ""
+},
+"46|A|5": {
+"s": "ok",
+"n": ""
+},
+"46|A|6": {
+"s": "ok",
+"n": ""
+},
+"46|A|7": {
+"s": "ok",
+"n": ""
+},
+"46|A|8": {
+"s": "ok",
+"n": ""
+},
+"46|A|9": {
+"s": "ok",
+"n": ""
+},
+"46|A|10": {
+"s": "ok",
+"n": ""
+},
+"46|A|11": {
+"s": "ok",
+"n": ""
+},
+"46|A|12": {
+"s": "ok",
+"n": ""
+},
+"46|A|13": {
+"s": "ok",
+"n": ""
+},
+"46|A|14": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"46|T|1": {
+"s": "ok",
+"n": ""
+},
+"46|T|2": {
+"s": "fix",
+"n": "Missing"
+},
+"46|T|3": {
+"s": "fix",
+"n": "Missing"
+},
+"46|T|4": {
+"s": "fix",
+"n": "Enamel too clean"
+},
+"46|T|5": {
+"s": "fix",
+"n": "Missing"
+},
+"46|T|6": {
+"s": "ok",
+"n": ""
+},
+"47|A|1": {
+"s": "ok",
+"n": ""
+},
+"47|A|2": {
+"s": "ok",
+"n": ""
+},
+"47|A|3": {
+"s": "fix",
+"n": "Hidden by the stove"
+},
+"47|A|4": {
+"s": "ok",
+"n": ""
+},
+"47|A|5": {
+"s": "fix",
+"n": "Cord hard to see"
+},
+"47|A|6": {
+"s": "ok",
+"n": ""
+},
+"47|A|7": {
+"s": "ok",
+"n": ""
+},
+"47|A|8": {
+"s": "ok",
+"n": ""
+},
+"47|A|9": {
+"s": "ok",
+"n": ""
+},
+"47|A|10": {
+"s": "ok",
+"n": ""
+},
+"47|A|11": {
+"s": "fix",
+"n": "Missing"
+},
+"47|A|12": {
+"s": "ok",
+"n": ""
+},
+"47|A|13": {
+"s": "ok",
+"n": ""
+},
+"47|T|1": {
+"s": "ok",
+"n": ""
+},
+"47|T|2": {
+"s": "fix",
+"n": "Missing"
+},
+"47|T|3": {
+"s": "fix",
+"n": "Too faint"
+},
+"47|T|4": {
+"s": "built",
+"n": "Built, but hard to judge in this render"
+},
+"47|T|5": {
+"s": "ok",
+"n": ""
+},
+"47|T|6": {
+"s": "fix",
+"n": "Rust too light"
+}
+}

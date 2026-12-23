@@ -1,49 +1,39 @@
-# The Other Side: prison ground floor, version 2 (after the 22 December QA report)
+# The Other Side: prison ground floor, version 3 (rebuilt from the visual atlas)
 
-**First:** extract `Prison_GroundFloor_Part1.zip`, `Prison_GroundFloor_Part2.zip` and `Prison_GroundFloor_Assets.zip` into the same new folder and let them merge. Do not extract over version 1. Part 2 holds the normal and height maps, and the scene needs them.
+**First:** extract all the `Prison_GroundFloor_*.zip` files into the same new folder and let them merge. Do not extract over version 1 or 2.
 
-Then open `Prison_GroundFloor/Prison_GroundFloor.blend` in Blender 5.1 or newer. Keep the `textures` folder beside it.
-
-`QA_RESPONSE.md` lists every point in the QA report and what was done about it.
+Then open `Prison_GroundFloor/Prison_GroundFloor.blend` in Blender 5.1 or newer. Keep the `textures` folder beside it. The file is heavy (about 23 million triangles before repeats), so hide the collections you are not working on.
 
 ## What is in each folder
-- `Prison_GroundFloor/Prison_GroundFloor.blend`: the whole floor, lit, with 40 cameras.
-- `Prison_GroundFloor/Prison_AssetLibrary.blend`: 670 reusable models laid out in rows and marked as assets.
-- `Prison_GroundFloor/textures/`: the maps the scene uses. Most now come from the TOS packs, enlarged to 2048 px with fine detail added.
-- `Prison_GroundFloor_Assets/`: 835 FBX files in `Props`, `Structure` and `Signs_Decals`.
-  - `asset_list.csv`: size, triangles and use count.
-  - `material_textures.csv`: which textures belong to each material.
-  - `material_overrides.csv`: objects that wear a different material in the scene than on the FBX, such as the wing colours on shared cell shells.
+- `Prison_GroundFloor/Prison_GroundFloor.blend`: everything. The scene `Prison ground floor` is the joined floor (atlas views 1 to 64). Views 65 to 84 (service buildings and grounds) are separate scenes named after their view, such as `V65 Workshop`.
+- `Prison_GroundFloor/textures/`: the image maps the scene uses.
+- `Prison_GroundFloor_Assets/Props` and `Structure`: every distinct model as its own FBX. `asset_list.csv` gives size, triangles, use count and materials.
+- `Prison_GroundFloor_Assets/Textures`: baked PBR maps, `T_<material>_BaseColor`, `_Roughness`, `_Normal` and, where needed, `_Metallic` and `_Opacity`, at 1024 px. `material_list.csv` says which ones tile and how many metres one tile covers.
+- `Atlas_Checklist.xlsx`: every asset and texture in the 84 pictures, with its state.
+- `side_by_side/`: atlas picture above, render below, one image per view.
+
+On GitHub the same scenes are split into several .blend files, because GitHub refuses files over 100 MB.
+
+## Cameras
+There is one camera per atlas view, named `V01_...` to `V84_...`.
+
+## Collections in the joined floor
+01 cell arms, 02 hub, 03 east rooms, 04 halls and links, 05 doorways, 06 roofs and ground (hide it to look in from above), 07 cells, 08 story states.
 
 ## Story states (collection 08_STORY_STATES)
-Each group holds alternatives. Show one per group and hide the others with both the eye and camera icons. The file opens in the arrival state.
-
-| Group | States |
-|---|---|
-| A107_Wall | 01_Bare (default), 02_KeyDrawing_Early, 03_KeyDrawing_Finished |
-| A107_Food | 01_Arrival_EmptyBowl (default), 02_FirstMeal_Spilled, 03_FirstMeal_Dried |
-| A107_Bedding | 01_Made (default), 02_AfterInjury_Disturbed |
-| GateA | 01_Closed (default), 02_Escort_NorthLeafOpen, 03_Alarm_BothLeavesAjar |
-| GuardRoom | 01_CardGame (default), 02_AlarmHeard_HandsDown, 03_Abandoned |
-| Visiting | 01_FirstVisit_TableClear (default), 02_SecondVisit_WrappedDish, 03_AfterVisit_EmptyPlace |
-| Yard | 01_Undisturbed (default), 02_Digging, 03_Filled |
-| Block_A | 01_Arrival_UnclaimedMat (default on, hide after arrival) |
-
-The three A107 groups are separate on purpose, so a change can persist into the next chapter without resetting the others.
-
-## Test poses and actions
-- `09_BLOCKING_TESTS` (hidden) has simple stand-in figures for the handshake, card game and digging.
-- Six short actions named `TEST_...` are saved in the file but not assigned: A107 latch, flap, bolt and door, the Gate A leaf, and the playable card. Pick them in the Action editor on the matching object. They are motion tests, not finished animation.
+Each group holds alternatives. Show one per group and hide the others with both the eye and camera icons.
 
 ## Conventions
-- Metres, Z up, +Y is north. The centre of Post 01 is (0, 0, 0).
-- Normal maps are OpenGL (+Y). The TOS packs are DirectX, so their green channel was flipped.
-- Height maps are 16-bit at half the size of the other maps.
+- Metres, Z up. The hub centre is (0, 0, 0).
+- Normal maps are OpenGL (+Y).
 - FBX files carry geometry, UVs and material names, not texture links.
-- Cell doors are `Cell_001_Door_LOCKED` to `Cell_200_Door_LOCKED`. The flap, latch, bolt and number are children of the door. Cell A-107 is `Cell_107`.
+- `M_Smoke` (chimney smoke) is a volume effect, so it has no baked maps.
+- Cell doors are `Cell_001_Door_LOCKED` to `Cell_200_Door_LOCKED`. The flap, latch, bolt and number are children of the door.
+- Damage, wear and grime on walls and props are procedural in Blender. The baked maps repeat, so they do not carry the exact placement of every stain.
 
-## Collections
-01 cell wings, 02 hub and Block A, 03 east building, 04 grounds, 05 roofs and ceilings (hide it to see the plan from above), 06 lights, 07 cameras, 08 story states, 09 blocking tests.
-
-## Remove when the second floor is built
-`SM_East_RoofSlab_until_floor2`, `SM_TEMP_S1_ShaftCap_until_floor2`, `SM_TEMP_S2_ShaftCap_until_floor2`.
+## Known differences from the atlas
+- Five cell arms, where picture 84 shows four, because the 200 cells need five.
+- Corridors in the arms keep the 2.7 m width and the fork angle of the plan. At the angle in the pictures, the cells would overlap.
+- Door 107 stands near the start of its corridor, as in picture 41, so 107 and 101 swapped places.
+- Rooms resized to the pictures make the east building about 80 m long, with closed gaps between some rooms.
+- `Atlas_Checklist.xlsx` lists the remaining differences item by item.

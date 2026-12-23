@@ -1,0 +1,84 @@
+29|Hub store
+A|Steel door in the foreground with lever and keyhole; Left plank rack; Right plank rack; Rope coil; Folded sacks; Tin of brushes; Small wooden box; Metal tin box; Twine spool; Long metal toolbox; Folded stitched tarpaulin; Large plank crate; Smaller crate on top; Galvanised bucket with handle; Black dented drum; Tin basin; Coiled hose tied with rope; Box on the right rack; Bare bulb; Conduit with box
+T|White block over grey wall; Cement patches; Chalk outline on the floor; Rusty drum paint; Dark rough timber; Chipped door paint; Smooth dusty floor; Stained ceiling
+30|Central hub
+A|Eight-sided guard post; Three barred post windows; Steel post door with barred opening and bolt; Pendant lamp and desk inside the post; Radial steel ceiling beams with bolts; Hung fluorescent fittings; Caged wall lamps; Horn loudspeaker with switch; Radiator with pipe; Bench; Pipe runs with brackets; Openings to the arms
+T|Cream over olive wall, chipped; Curved scuff tracks on the floor; Rust at the door foot; Dark painted steel beams; Stained concrete ceiling; Dark skirting
+31|Gate A passage
+A|Riveted steel gate frame; Two riveted gate leaves; Four strap hinges; Two barred peep openings; Two pull handles; Kick plates; White caged lamp; Red caged lamp; Two high barred windows with snow; Pipe and conduit runs both sides
+T|Dark green gate paint with rust; Curved scratches on the leaves; Cream over dark green wall with runs; Tyre marks on the floor; Snow blown in at the edges; Board-marked ceiling
+32|Block A stairs
+A|Concrete stair flight with steel nosings; Tube handrail with balusters; Upper flight soffit; Caged wall lamp; Conduit with pull switch; Space under the stair
+T|Cream block over grey wall, peeling; Paint line that follows the stair; Worn dirty treads; Bare handrail metal at the bend; Board-marked soffit; Damp floor stains
+33|A1 fork
+A|Window with six panes; Plank bench; Speaker box; Caged wall lamp; Tied wooden crate; Radiator with tall pipe; Lagged ceiling pipes with bends; Blue steel doors; Ceiling lamps down both corridors; Conduit
+T|Cream over pale green wall; White plaster patch on the nose; Scattered floor wear; Dark corridor ends; Frosted window; Galvanised lagging; Chipped radiator paint
+34|Corridor A1a
+A|Speaker intercom box; Push-button switch; Drum stove on a slab; Stove pipe with elbow; Coal pail with coal; Cell doors with bars, flap and bolt; Guard table; Bakelite phone; Open ledger; Square stool; Red fire pail; Caged lamps, one unlit; Drain grates in a centre channel; High barred end window; Conduit
+T|Cream over pale green wall; Grey cement patch; Soot by the stove; Blue door paint; Polished damp floor; Peeling at the wall base
+35|Corridor A1b
+A|Drum stove on a steel plate; Stove pipe; Coal pail with scoop; Tied straw mat roll; Cell doors with bars, flap and bolt; Guard table; Phone; Open ledger; Stool; Crate at the far end; Caged lamps, one unlit; Drain grates; End window; Junction box, switches and cable; Ceiling pipe with brackets
+T|Cream over sage wall; Boot prints on the wall; Warm lamp colour; Large plaster losses; Woven straw; Rusty door foot; Damp floor
+36|A2 fork
+A|Pipe runs round the nose; Speaker box; Caged wall lamp; Valve pipe with handwheel and wet rag; Radiator with valve; Plank bench; Blue steel doors; Square floor drain; Corridor lamps; End window
+T|Cream over blue wall; Plaster loss on the nose; Moss runs below the valve; Damp stains; Cracked floor; Rusty pipes; Blue moonlight at the end
+37|Corridor A2a
+A|Drum stove on a slab; Long stove pipe; Square coal box with coal; Shovel; Guard table; Phone; Open ledger; Stool; Cell doors with bars, flap and bolt; High barred window with ice; Drain grates; Cone fire pail; Far bench; Doorway at the end; Caged lamps; Conduit and switches
+T|White over blue wall, badly peeled; Green-brown run with icicles below the window; Window light on the wall; Ash on the slab; Rusty pipe; Damp floor with frost at the edge
+38|Corridor A2b
+A|Drum stove on a slab; Stove pipe; Square coal box; Shovel; Lit plank bench; Guard table, solid front; Phone; Open ledger; Stool; Cell doors with bars, flap and bolt; Barred end window; Drain grates; Warm wall lamp; Three unlit caged lamps
+T|Cream over blue-grey wall; Frozen runs below the end window; Warm patch of light; Peeling between the doors; Damp puddle by the stove; Blackened wall by the stove
+39|A3 fork
+A|Large lagged pipe with two bends; Caged wall lamp on the nose; Plank bench; Rusty radiator with pipe; Dark timber-look doors; Square floor drain; Two end windows
+T|Cream over dark green wall; Long grey plaster repair on the left; Rust runs; Heavy peeling at the wall base; Cracked wet floor; Rust-streaked radiator; Silver lagging
+40|Corridor A3a
+A|Drum stove on a slab; Stove pipe; Coal box; Shovel; Bracket lamp with shade; Horn loudspeaker with box and cable; Yellow trunk with battens; Guard table; Phone; Open ledger; Stool; Plank bench in the foreground; Cell doors with bars, flap and bolt; Drain grates; Ceiling pipe; End window; Unlit caged lamps
+T|Cream over green wall; White scrape on the wall; Rust spots on the near door; Yellow worn paint; Dark wet channel in the floor; Soot by the stove
+41|Corridor A3b with door 107
+A|Door 107 with stencilled number; Mesh viewing panel with bolted frame; Food flap with latch; Door pull; Heavy hinges; Rows of cell doors; Caged and unlit ceiling lamps; New section of pipe with elbow; Conduit run; Barred end window
+T|Cream over olive wall; Blue-grey door paint with rust chips; Fresh cement at the new pipe; Plaster chip beside the door; Clean scraped floor; Stained ceiling
+42|A4 fork
+A|Pipe with white wrapped section; Pipe elbows and brackets; Caged wall lamp; White junction box; Speaker on the ceiling; Slatted crate with sack; Blue steel doors; Two end windows; Corridor lamps
+T|Cream over olive wall; Large cement patch on the nose; Warm light on the left, cold dark on the right; Worn cracked floor; Chipped paint at the nose; Rusty pipe
+43|Corridor A4a
+A|Slim stove on a plate; Stove pipe; Coal pail with shovel; Guard table; Phone; Open ledger; Stool; Broken drain pipe with new elbow; Switch box with cable; Cell doors with bars, flap and bolt; Drain grates; Hung caged lamps; End window
+T|Cream over ochre wall; White lime run below the pipe; Heavy paint loss; Rust at the door foot; Warm to dark light; Damp floor
+44|Corridor A4b
+A|Drum stove with dome lid on a slab; Stove pipe; Coal box; Shovel; Crate in the foreground; Guard table; Phone with cord; Open ledger; Tin mug; Stool; Round wall socket with cable; Cell doors with bars, flap and bolt; Drain grates; Caged lamps; End window; Ceiling beams
+T|Cream over olive wall; Row of old fixing holes and a white line; Cement patch at the end wall; Peeling at the wall base; Damp floor
+45|A5 fork
+A|Pipe runs round the nose; Ceiling speaker; Caged lamp on the nose; Warm shaded lamp; Two long crates; Large crate in the foreground; Blue steel doors; Wall pull handle; Square floor drain; Corridor lamps
+T|Cream over ochre wall; Curved cart tracks; Large wet and pale floor patches; Rust runs below the pipes; Plaster loss on the left; Cracked floor
+46|Corridor A5a
+A|Red pail on a wooden stand; Drum stove on a slab; Stove pipe; Coal pail; Cell doors with bars, flap and bolt; Guard table; Phone; Open ledger; Stool; Plank bench; Drain grates; Caged lamps, one unlit; End window; Switch box
+T|White over red-brown wall; Deep plaster loss at the near corner; Cart tracks on the floor; Chipped red enamel; Tar-black wall foot; Damp floor
+47|Corridor A5b
+A|Drum stove on a slab; Stove pipe; Coal pail; Guard table; Phone with cord; Closed ledger; Stool; Cell doors with bars, flap and bolt; Drain grates; Caged lamps, one unlit; Sagging cable; Ceiling pipe; End window
+T|Cream over dusty red wall; Salt at the wall base; Old plaster patches; Wet stain round the near drain; Pale smooth floor; Rusty door edges
+48|East stairs
+A|Concrete stair flight with rubber nosings; Tube handrail, two rails; Broken stair edge; Lower steps; Open timber door; Fluorescent fitting; Conduit and switch; Room beyond with window, radiator, desk and bench
+T|Cream over blue-green wall, peeling; Raw broken concrete; Worn shiny handrail; Stained treads; Blue light on the floor; Dark sloped skirting
+49|Freight lift
+A|Riveted lift frame; Folding lattice gate; Gate latch box; Lift car with mesh walls; Loaded pallet crate; Checker-plate threshold; Two-button control box; Platform trolley; Pendant lamp; Conduit; Side passage with window and lamp
+T|White over green wall, peeled; Worn bright tracks on the steel plate; Rust on the frame; Damp and moss at the pier base; Wet floor; Dark greased steel
+50|Central east passage
+A|Steel gate leaf and frame in the foreground; Concrete ceiling beams; Caged fluorescent fittings; Open ochre door with warm light; Second door; Serving hatch with raised flap and pot; Kitchen trolley; Piers and openings down the passage; Columns of the round hall beyond; Conduit and switch
+T|Cream over blue wall; Warm light wedge on the floor; Polished worn floor with tracks; Paint loss by the hatch; Chipped door paint; Dark skirting
+51|North hall
+A|Office window with glazed frame; Office behind: cabinet, papers, chair and lamp; Grey steel door; Lattice wall vent; Plank bench; Brown timber door; Radiator; Doorway with cold light; Open far doorway with snow; Beams; Caged ceiling lamps; Pipes and conduit
+T|Cream over blue-green wall; Large plaster loss below the window; Pale floor repair; Cracked reflective floor; Brown peeling wood paint; Snow view
+52|South hall
+A|Radiator with tall pipes; Plank bench; Far bench; Long slotted floor channel; Open steel door; Wash-up room beyond: sink, tap and bowls; Fluorescent fittings; Steel ceiling beams; Pipes, conduit and switch; Doors down the hall
+T|Cream over teal wall; Wheel tracks and wet floor; Paint chips on the door; Warm tiled room; Peeling at the wall base; Stained ceiling
+53|West link, north outer
+A|Two side doorways; Basin and pipe in the left room; Shelves with bundles and trunk in the right room; Pipe with elbows across the beam; Hung caged lamp; Four-pane high window; Slatted crate; Switch box; Conduit
+T|Cream over green wall; White plaster losses on the piers; Diagonal repair stripe on the end wall; Floor with pale worn patches; Rust at the corner; Dark skirting
+54|West link, north inner
+A|Red pail stand; Two cone fire pails; Caged round ceiling lamp; Beam; Square drain in a frame; Pipes and conduit; Opening to the next bay; Four-pane window; Second lamp
+T|Cream over blue wall; Large whitewashed patch; Rust stain on the beam; Warm light and long shadows; Smooth damp floor; Plaster loss at the wall base
+55|West link, south inner
+A|Large pipe with wheel valve; Cluster of lagged pipes; Rusty steel beam; Plank crate; Square drain; Wash room beyond: taps and trough; Kitchen beyond: hood, range, pots, window and radiator; Caged lamp; Cables
+T|Cream over green wall, heavily peeled; Water trail to the drain; Rusty beam; Wet reflections; White tiles beyond; Pale tide line on the right wall
+56|West link, south outer
+A|Handcart with shafts; Double steel doors, one open; Two stacked crates; Two full sacks; Riveted steel posts and beam; Caged lamp; Pipe run; Swagged cables; Switch box; Snow yard, shed and trees outside
+T|Cream over green wall, peeled; Snow and slush tracks inside; Wet wheel ruts; Rusty steel; Burlap; Snow outside with ruts
